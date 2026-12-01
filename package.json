@@ -1,0 +1,53 @@
+{
+  "name": "fcp-factory",
+  "productName": "FCP Factory",
+  "version": "0.2.0",
+  "description": "FCP Factory – Feliciano Chiriaco Plugins · free hub to download and update all FCP software (prototype)",
+  "author": "Feliciano Chiriaco",
+  "license": "AGPL-3.0-only",
+  "main": "main.js",
+  "build": {
+    "appId": "it.felicianochiriaco.fcpfactory",
+    "productName": "FCP Factory",
+    "files": [
+      "main.js",
+      "preload.js",
+      "app/**/*",
+      "package.json",
+      "!scripts/**"
+    ],
+    "directories": {
+      "buildResources": "build",
+      "output": "dist"
+    },
+    "mac": {
+      "category": "public.app-category.utilities",
+      "icon": "build/icon.png",
+      "target": [
+        {
+          "target": "dmg"
+        }
+      ],
+      "identity": null,
+      "artifactName": "FCP-Factory-mac-${arch}.${ext}"
+    },
+    "win": {
+      "icon": "build/icon.png",
+      "target": [
+        "nsis"
+      ],
+      "artifactName": "FCP-Factory-win-setup.${ext}"
+    },
+    "linux": {
+      "icon": "build/icon.png",
+      "target": [
+        "AppImage"
+      ],
+      "category": "Utility",
+      "artifactName": "FCP-Factory-linux-${arch}.${ext}"
+    },
+    "afterPack": "../FCP-VIXER-app/scripts/adhoc-sign.js",
+    "electronVersion": "33.4.11",
+    "npmRebuild": false
+  }
+}

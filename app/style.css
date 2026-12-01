@@ -1,0 +1,45 @@
+/* FCP Factory · palette del brand kit (brand/factory): Amber #E8A935, Ember #C8512E, Ink #1D1A1B, Night #141112, Cream #F3EFE8, Stone #A9A19A */
+:root{--amber:#E8A935;--ember:#C8512E;--ink:#1D1A1B;--night:#141112;--cream:#F3EFE8;--stone:#A9A19A;--line:#3A3436}
+*{box-sizing:border-box}
+body{margin:0;background:var(--night);color:var(--cream);font:14px/1.5 Inter,-apple-system,"Segoe UI",Helvetica,Arial,sans-serif;-webkit-font-smoothing:antialiased}
+header{display:flex;align-items:center;gap:28px;padding:16px 28px;border-bottom:1px solid var(--line);background:var(--ink);-webkit-app-region:drag}
+header button,header a,header input{-webkit-app-region:no-drag}
+.brand{display:flex;align-items:center;gap:14px}.mark{height:30px;width:auto}
+.name b{display:block;font:600 17px Inter,Helvetica,Arial,sans-serif}.name small{display:block;font:700 9px Raleway,Helvetica,Arial,sans-serif;letter-spacing:.28em;text-transform:uppercase;color:var(--stone)}
+nav{display:flex;gap:4px}nav button{background:none;border:0;color:var(--stone);font:600 13px inherit;padding:7px 14px;border-radius:8px;cursor:pointer}
+nav button.on{background:#2A2527;color:var(--cream)}
+.acct{margin-left:auto;display:flex;align-items:center;gap:10px;color:var(--stone);font-size:13px}
+button{font:600 13px Inter,Helvetica,Arial,sans-serif;border:0;border-radius:8px;padding:8px 14px;background:var(--amber);color:var(--ink);cursor:pointer}
+button:hover{filter:brightness(1.08)}button.ghost{background:transparent;border:1.5px solid var(--line);color:var(--cream)}
+button.out{background:transparent;border:1.5px solid var(--amber);color:var(--amber)}button:disabled{opacity:.45;cursor:default}
+main{padding:24px 28px 40px;max-width:1180px}
+h1{font:600 24px Inter,Helvetica,Arial,sans-serif;margin:30px 0 8px}h2{font:700 11px Raleway,Helvetica,Arial,sans-serif;letter-spacing:.28em;text-transform:uppercase;color:var(--stone);margin:26px 0 12px}
+.login{max-width:520px}.login p{color:var(--stone)}.login form{display:flex;gap:8px;margin-top:16px}
+input{flex:1;background:var(--ink);border:1.5px solid var(--line);color:var(--cream);border-radius:8px;padding:9px 12px;font:14px inherit}input:focus{outline:none;border-color:var(--amber)}
+.err{color:#E87B5A;margin-top:8px;min-height:20px}
+.status{border:1px solid var(--line);border-radius:12px;padding:14px 18px;background:var(--ink);display:flex;align-items:center;gap:14px}
+.status .dot{width:10px;height:10px;border-radius:50%;background:var(--stone);flex:none}.status.donor .dot{background:var(--amber)}.status.fluid .dot{background:linear-gradient(135deg,var(--amber),var(--ember))}
+.status b{display:block}.status span{color:var(--stone)}.status button{margin-left:auto}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:14px}
+.card{background:var(--ink);border:1px solid var(--line);border-radius:14px;padding:18px;display:flex;flex-direction:column;gap:10px}
+.card .top{display:flex;align-items:center;gap:12px}.card .tile{width:44px;height:44px;border-radius:11px;background:#2A2527;display:grid;place-items:center;font:700 14px Inter,sans-serif;color:var(--stone);flex:none}
+.card.available .tile{background:linear-gradient(135deg,var(--amber),var(--ember));color:var(--ink)}
+.card h3{margin:0;font:600 16px Inter,Helvetica,Arial,sans-serif}.card .meta{color:var(--stone);font-size:12px}
+.card p{margin:0;color:#D8D2CA}.card .price{color:var(--amber);font-size:12px;font-weight:600}
+.card .acts{display:flex;gap:8px;margin-top:auto;padding-top:4px}
+.coming .card{opacity:.72}.badge{font:700 10px Inter,sans-serif;letter-spacing:.06em;text-transform:uppercase;padding:3px 8px;border-radius:20px;border:1px solid var(--line);color:var(--stone)}
+.badge.inst{border-color:var(--amber);color:var(--amber)}
+.foot{color:var(--stone);margin-top:26px;font-size:12px}.foot a,.news a{color:var(--amber)}
+.news{display:flex;flex-direction:column;gap:12px;max-width:760px}.news .n{background:var(--ink);border:1px solid var(--line);border-radius:12px;padding:14px 18px}
+.news .n small{color:var(--stone)}.news .n b{display:block;margin:2px 0 4px;font-size:15px}.news .n p{margin:0 0 6px;color:#D8D2CA}
+/* 0.2: copia offline, messaggi di Feliciano, pagina dell'email, licenza per prodotto, Patches */
+.offline{background:#2A2527;color:var(--stone);font-size:12px;padding:6px 28px;border-bottom:1px solid var(--line)}
+#msgs{padding:0 28px}.msg{display:flex;align-items:center;gap:12px;margin-top:16px;border:1px solid var(--amber);border-radius:12px;padding:12px 16px;background:linear-gradient(135deg,rgba(232,169,53,.12),rgba(200,81,46,.06))}
+.msg div{flex:1}.msg small{display:block;font:700 9px Raleway,Helvetica,Arial,sans-serif;letter-spacing:.28em;text-transform:uppercase;color:var(--stone)}.msg b{display:block;font-size:15px}.msg p{margin:2px 0 0;color:#D8D2CA}
+.mine{font-size:18px;margin:4px 0 14px}.lic{color:var(--amber);font-size:12px;font-weight:700}
+.intro{color:var(--stone);max-width:760px}.plist{display:flex;flex-direction:column;gap:10px;max-width:900px}
+.prow{display:flex;align-items:center;gap:14px;background:var(--ink);border:1px solid var(--line);border-radius:12px;padding:12px 16px}
+.prow div{flex:1}.prow b{display:block}.prow span{display:block;color:#D8D2CA;font-size:13px}.prow small{color:var(--stone);font:11px ui-monospace,monospace}
+.pst{font-style:normal;font-size:12px;color:var(--stone)}.pst.ok{color:#8FCB7A}.pst.bad{color:#E87B5A}
+.grp{font:700 11px Raleway,Helvetica,Arial,sans-serif;letter-spacing:.24em;text-transform:uppercase;margin:18px 0 2px;color:var(--amber)}
+.grp.fluid{background:linear-gradient(90deg,#b79cff,#ff6fa3 55%,#ffd27a);-webkit-background-clip:text;background-clip:text;color:transparent}

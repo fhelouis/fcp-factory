@@ -1,0 +1,136 @@
+{
+ "format": 1,
+ "products": [
+  {
+   "id": "vixer",
+   "name": "VIXER",
+   "tagline": "Audio-reactive live video mixer: layers, effects, mapping, timeline, 4 outputs. FLUID included.",
+   "state": "available",
+   "version": "2.3.0",
+   "page": "https://felicianochiriaco.it/software-vixer.html",
+   "price": "30 € · FLUID included",
+   "appName": "FCP-VIXER",
+   "mac": true,
+   "win": true,
+   "linux": true
+  },
+  {
+   "id": "fluid",
+   "name": "FLUID Standalone",
+   "tagline": "The FLUID light synth as an app of its own: 4 layers, one output, audio, MIDI and OSC.",
+   "state": "available",
+   "version": "1.0 beta",
+   "page": "https://felicianochiriaco.it/software-fluid.html",
+   "price": "10 € · included in VIXER",
+   "appName": "FCP-FLUID",
+   "mac": true,
+   "win": true,
+   "linux": true
+  },
+  {
+   "id": "touchr",
+   "name": "FCP TouchR Bridge",
+   "tagline": "REAPER and Behringer X-Touch working as one control surface.",
+   "state": "coming",
+   "page": "https://felicianochiriaco.it/software.html",
+   "price": "",
+   "mac": true,
+   "win": true
+  },
+  {
+   "id": "virtualdac",
+   "name": "VIRTUAL DAC",
+   "tagline": "Virtual audio router between apps on macOS.",
+   "state": "coming",
+   "page": "https://felicianochiriaco.it/software.html",
+   "price": "",
+   "mac": true
+  },
+  {
+   "id": "body",
+   "name": "BODY",
+   "tagline": "Body tracking and sensors that drive VIXER, FLUID and HUMAN.",
+   "state": "coming",
+   "page": "https://felicianochiriaco.it/software.html",
+   "price": ""
+  },
+  {
+   "id": "human",
+   "name": "HUMAN",
+   "tagline": "Generation and transformation of the human figure, 2D and 3D.",
+   "state": "coming",
+   "page": "https://felicianochiriaco.it/software.html",
+   "price": ""
+  }
+ ],
+ "support": "https://felicianochiriaco.it/software-vixer.html",
+ "site": "https://felicianochiriaco.it/software.html",
+ "docs": [
+  {
+   "product": "VIXER",
+   "title": "VIXER manual",
+   "what": "English · PDF",
+   "url": "https://felicianochiriaco.it/doc/FCP-VIXER_Manual_Beta2.3.pdf",
+   "kind": "pdf"
+  },
+  {
+   "product": "VIXER",
+   "title": "Manuale di VIXER",
+   "what": "Italiano · PDF",
+   "url": "https://felicianochiriaco.it/doc/FCP-VIXER_Manuale_Beta2.3.pdf",
+   "kind": "pdf"
+  },
+  {
+   "product": "VIXER",
+   "title": "VIXER video tutorial",
+   "what": "YouTube · English and Italian captions",
+   "url": "https://felicianochiriaco.it/go/vixer-tutorial",
+   "kind": "video"
+  },
+  {
+   "product": "FLUID",
+   "title": "FLUID manual",
+   "what": "English · PDF",
+   "url": "https://felicianochiriaco.it/doc/FCP-FLUID_Manual.pdf",
+   "kind": "pdf"
+  },
+  {
+   "product": "FCP",
+   "title": "All FCP videos",
+   "what": "YouTube channel · tutorials coming",
+   "url": "https://felicianochiriaco.it/go/youtube",
+   "kind": "video"
+  }
+ ],
+ "github": {
+  "profile": "https://felicianochiriaco.it/go/github",
+  "note": "Source code of the FCP software (GNU AGPL-3.0). The repositories become public one by one; meanwhile VIXER and FLUID include their full source code (menu About › Download Source Code).",
+  "repos": [
+   {
+    "name": "VIXER",
+    "what": "Audio-reactive video mixer (Electron, WebGL)",
+    "state": "soon"
+   },
+   {
+    "name": "FLUID",
+    "what": "Fluid light synth (extension and standalone)",
+    "state": "soon"
+   },
+   {
+    "name": "FCP Factory",
+    "what": "This app: shell + remote interface",
+    "state": "soon"
+   },
+   {
+    "name": "FCP TouchR Bridge",
+    "what": "REAPER + X-Touch",
+    "state": "soon"
+   },
+   {
+    "name": "VIRTUAL DAC",
+    "what": "Virtual audio router for macOS",
+    "state": "soon"
+   }
+  ]
+ }
+}

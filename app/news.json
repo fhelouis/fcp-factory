@@ -1,0 +1,7 @@
+{
+  "items": [
+    { "date": "2026-12-01", "title": "FCP Factory prototype", "text": "One free app to find, download and update all Feliciano Chiriaco Plugins software. Direct downloads from the site stay available.", "url": "https://felicianochiriaco.it/software.html" },
+    { "date": "2026-12-01", "title": "VIXER 2.4 in development", "text": "Virtual Camera, OSC on up to 6 ports, macro pages, MIDI Program Change and FLUID 1.9.1 inside VIXER.", "url": "https://felicianochiriaco.it/software-vixer.html" },
+    { "date": "2026-12-01", "title": "FLUID Standalone beta", "text": "The FLUID light synth as an app of its own. Included with VIXER, or on its own with a 10 € donation.", "url": "https://felicianochiriaco.it/software-fluid.html" }
+  ]
+}

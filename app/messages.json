@@ -1,0 +1,10 @@
+{
+ "format": 1,
+ "_come": "Messaggi di Feliciano agli utenti. Si modifica questo file e si carica in /www/factory/ (FileZilla). products: vixer, fluid, factory. until: ultimo giorno (AAAA-MM-GG). minVersion/maxVersion: facoltativi. Ogni id si mostra una volta.",
+ "messages": [
+  { "id": "2026-12-01-factory", "products": ["vixer", "fluid", "factory"], "until": "2027-01-31",
+    "title": "FCP Factory is here",
+    "text": "One free app to download and update all FCP software and patches. Direct downloads from the site stay available.",
+    "url": "https://felicianochiriaco.it/software-factory.html", "button": "Discover FCP Factory" }
+ ]
+}
