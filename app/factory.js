@@ -43,10 +43,10 @@ function lic(p) {
   const prods = Array.isArray(st.products) ? st.products : st.fluidDonor ? ['fluid'] : [];
   const all = allFCP(st); // 30 € in una donazione (o il proprietario): tutti i software FCP
   if (all) return 'FCP supporter ✓ · everything included'; // 10/12/2026 (Feliciano): chi ha tutto e' sostenitore FCP, non "di VIXER"
-  if (p.id === 'vixer') return st.donor ? 'FCP supporter ✓' : '';
+  if (p.id === 'vixer') return st.donor ? 'Supporter ✓' : ''; // 11/12/2026: 20 € = sostenitore di VIXER, non FCP supporter
   const fam = ['fluid', 'shapez', 'dhron', 'body', 'human'].includes(p.id); // inclusi in VIXER (20 €)
-  if (st.donor && fam) return 'FCP supporter ✓ · with VIXER';
-  return prods.includes(p.id) ? 'FCP supporter ✓' : '';
+  if (st.donor && fam) return 'Supporter ✓ · with VIXER';
+  return prods.includes(p.id) ? 'Supporter ✓' : '';
 }
 function card(p) {
   const inst = S.installed[p.id], l = lic(p);
@@ -70,10 +70,10 @@ function statusBox() {
   if (!st.ok) return set('', S.email, st.error === 'unknown_action' ? 'Supporter status not available yet (server update pending).' : st.error === 'offline' ? 'Offline: supporter status not available. Downloads still work.' : 'Supporter status not available.');
   if (!st.known) return set('', 'This email is not in the FCP list yet', 'Download VIXER or FLUID from the site with this email, or start one of the apps with it.', '<button class="out" data-open="site">Open the site</button>');
   if (allFCP(st)) return set('donor', 'FCP supporter — every FCP software included', 'Thank you for supporting MID SIDE APS.'); // 30 € in una donazione
-  if (st.donor) return set('donor', 'FCP supporter — VIXER and FLUID included', 'Thank you for supporting MID SIDE APS.', '<button class="out" data-open="support">Support</button>'); // 20 €
+  if (st.donor) return set('donor', 'VIXER supporter — VIXER and FLUID included', 'Thank you for supporting MID SIDE APS.', '<button class="out" data-open="support">Support</button>'); // 20 €
   const own = (Array.isArray(st.products) ? st.products : st.fluidDonor ? ['fluid'] : []).map(id => (S.catalog.products.find(p => p.id === id) || { name: id.toUpperCase() }).name);
-  if (own.length) return set('fluid', 'FLUID supporter', 'VIXER includes FLUID: support VIXER to have both.', '<button class="out" data-open="support">Support VIXER</button>');
-  return set('', 'Free user', 'Donations go to MID SIDE APS and unlock nothing.', '<button class="out" data-open="support">Support</button>');
+  if (own.length) return set('donor', 'Supporter of ' + own.join(', '), 'Thank you for supporting MID SIDE APS.', '<button class="out" data-open="support">Support</button>'); // 11/12/2026: "supporter PRECISION, SATH..."
+  return set('', 'Free user', 'Every FCP software is free and complete. Donations go to MID SIDE APS.', '<button class="out" data-open="support">Support</button>');
 }
 
 function render() {
@@ -85,7 +85,10 @@ function render() {
   $('#mine').hidden = !S.email; $('#mine').textContent = S.email ? 'Your page' : '';
   statusBox();
 }
-async function refreshStatus() { S.status = null; delete document.body.dataset.st; render(); if (S.email) { S.status = await F.status(); render(); document.body.dataset.st = S.email; } }
+// 11/12/2026: la shell 0.2.0 (gia' distribuita) non passa "all" e con donor perde i software: il proprietario si riconosce qui come nei plugin (stesso hash)
+const OWNER_H = 'b4addd78e48686c38d096d9bbe0eb2fe59643d9ff2ea73c2535a062d78a8405c';
+async function isOwner(e) { try { const b = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(String(e || '').trim().toLowerCase())); return [...new Uint8Array(b)].map(x => x.toString(16).padStart(2, '0')).join('') === OWNER_H; } catch (x) { return false; } }
+async function refreshStatus() { S.status = null; delete document.body.dataset.st; render(); if (S.email) { const st = await F.status(); if (st && st.ok && await isOwner(S.email)) Object.assign(st, { known: true, donor: true, all: true }); S.status = st; render(); document.body.dataset.st = S.email; } }
 /* 03/12/2026 (decisione dell'utente): l'email e' obbligatoria. Senza email si vede solo l'accesso (body[data-gate] nasconde menu,
    ricerca, messaggi e sezioni) e non c'e' modo di saltarlo; anche il guscio senza email non da' catalogo, patch ne' avvio delle app. */
 function showLogin(on) { if (on) { document.body.dataset.gate = '1'; spotClose(); ['soft', 'detail', 'patches', 'docs', 'tuts', 'github', 'news', 'settings'].forEach(k => { $('#' + k).hidden = true; }); $('#login').hidden = false; $('#email').focus(); }

@@ -62,7 +62,7 @@
     ],
     "license": {
      "name": "GNU AGPL-3.0",
-     "text": "Free and open source. Attribution to Feliciano Chiriaco stays visible; the names and logos FCP and NAVATA are not licensed as trademarks. The VST3 SDK (Steinberg, MIT), Electron (MIT), miniaudio (MIT-0) and, on Windows, Microsoft WebView2 (Microsoft terms) keep their licences, included in the plug-ins and the app. Donations to MID SIDE APS are voluntary and unlock nothing.",
+     "text": "Free and open source. Attribution to Feliciano Chiriaco stays visible; the names and logos FCP and NAVATA are not licensed as trademarks. The VST3 SDK (Steinberg, MIT), Electron (MIT), miniaudio (MIT-0) and, on Windows, Microsoft WebView2 (Microsoft terms) keep their licences, included in the plug-ins and the app. Donations to MID SIDE APS are voluntary.",
      "url": "https://felicianochiriaco.it/go/github"
     },
     "links": [
@@ -107,16 +107,17 @@
   },
   {
    "id": "sissy",
-   "name": "FCP SISSY",
-   "tagline": "De-esser for vocals, AU / VST3: tames the esses without a lisp and without eating the t's. Target level, T Guard for t, k and p, the whole ess lowered like a fader, Delta to hear the cut, up to 7.1.4. Mac 1.0.0; Windows and Linux 1.0.0 Beta (VST3).",
+   "name": "FCP DESY",
+   "tagline": "De-esser for vocals, AU / VST3: tames the esses without a lisp and without eating the t's. Target level, T Guard for t, k and p, the whole ess lowered like a fader, Delta to hear the cut, up to 7.1.4. Mac 1.0.1; Windows and Linux 1.0.1 Beta (VST3).",
    "state": "available",
-   "version": "1.0.0",
-   "page": "https://felicianochiriaco.it/software-sissy.html",
+   "version": "1.0.1",
+   "page": "https://felicianochiriaco.it/software-desy.html",
+   "price": "Suggested donation 10 € · every FCP software 30 €",
    "plugin": true,
    "mac": true,
    "win": true,
    "linux": true,
-   "icon": "icons/sissy.svg",
+   "icon": "icons/desy.svg",
    "dl": {
     "mac_arm64": "https://drive.usercontent.google.com/download?id=1H7EJfLjgjVn70qddkoV6lHM-0dkSpdds&export=download&confirm=t",
     "mac_x64": "https://drive.usercontent.google.com/download?id=1kMeCxrt-N6gf9kK7csseu6D9h_blzdV7&export=download&confirm=t",
@@ -125,9 +126,9 @@
    },
    "detail": {
     "about": [
-     "FCP SISSY is a de-esser for vocals: it turns down esses that are too loud and leaves everything else alone. It recognises every ess 8 ms ahead, brings it to a target level relative to the voice and lowers it as a whole, like a fader, so the ess keeps its colour and does not lisp.",
-     "It was born on a rap vocal with very loud esses around 10 kHz: to tame them, classic de-essers turned the s into \"sh\" and ate the t's of \"stare\", \"strano\", \"artisti\". SISSY protects the bursts of t, k and p (T Guard), limits the cut with Range (5 dB, set with listening tests) and with Delta lets you hear only what it removes.",
-     "AU and VST3 plug-in with 12 ms of latency (lookahead), mono, stereo and multichannel up to 16 channels (5.1, 7.1, 7.1.4) with the input and output channel order, the SISSY SCOPE meters, 9 factory presets and memories A B C D. Mac (Apple Silicon and Intel); Windows (VST3 with the full window) and Linux (VST3 with the controls of the DAW) as a Beta."
+     "FCP DESY is a de-esser for vocals: it turns down esses that are too loud and leaves everything else alone. It recognises every ess 8 ms ahead, brings it to a target level relative to the voice and lowers it as a whole, like a fader, so the ess keeps its colour and does not lisp.",
+     "It was born on a rap vocal with very loud esses around 10 kHz: to tame them, classic de-essers turned the s into \"sh\" and ate the t's of \"stare\", \"strano\", \"artisti\". DESY protects the bursts of t, k and p (T Guard), limits the cut with Range (5 dB, set with listening tests) and with Delta lets you hear only what it removes.",
+     "AU and VST3 plug-in with 12 ms of latency (lookahead), mono, stereo and multichannel up to 16 channels (5.1, 7.1, 7.1.4) with the input and output channel order, the DESY SCOPE meters, 9 factory presets and memories A B C D. Mac (Apple Silicon and Intel); Windows (VST3 with the full window) and Linux (VST3 with the controls of the DAW) as a Beta."
     ],
     "features": [
      "Detection in 1 ms frames with 8 ms of lookahead: the cut starts before the ess and closes within 3 ms",
@@ -136,73 +137,73 @@
      "VOICE mode: the whole ess goes down like a fader, no change of colour; MIX mode for mix and master",
      "Shape and Lisp Guard for a single harsh band",
      "Delta to hear only the cut, S and T LEDs, last ess in dB and cut per band",
-     "SISSY SCOPE: goniometer, waveform, spectrogram and sonogram, from IN, OUT or DELTA",
+     "DESY SCOPE: goniometer, waveform, spectrogram and sonogram, from IN, OUT or DELTA",
      "Multichannel up to 7.1.4 with the channel order selector, LFE never cut",
      "9 factory presets (Rap vocal, Rap vocal hard esses, Sung vocal, Podcast voice, Mix bus esses…) and your own presets"
     ],
     "images": [
      {
-      "src": "https://felicianochiriaco.it/img/sissy/sissy-window-en.jpg",
-      "caption": "SISSY 1.0"
+      "src": "https://felicianochiriaco.it/img/desy/desy-window-en.jpg",
+      "caption": "DESY 1.0"
      },
      {
-      "src": "https://felicianochiriaco.it/img/sissy/sissy-delta-en.jpg",
+      "src": "https://felicianochiriaco.it/img/desy/desy-delta-en.jpg",
       "caption": "DELTA: only the cut"
      },
      {
-      "src": "https://felicianochiriaco.it/img/sissy/sissy-presets-en.jpg",
+      "src": "https://felicianochiriaco.it/img/desy/desy-presets-en.jpg",
       "caption": "The preset menu"
      },
      {
-      "src": "https://felicianochiriaco.it/img/sissy/sissy-help-en.jpg",
+      "src": "https://felicianochiriaco.it/img/desy/desy-help-en.jpg",
       "caption": "The help line"
      }
     ],
     "requirements": [
      "macOS 11+ (Apple Silicon and Intel), a DAW that loads AU or VST3",
-     "SISSY 1.0.0 Beta: Windows 10 / 11 (64 bit, WebView2) or Linux (64 bit, glibc 2.28+), VST3",
+     "DESY 1.0.1 Beta: Windows 10 / 11 (64 bit, WebView2) or Linux (64 bit, glibc 2.28+), VST3",
      "An email at first launch (taken from FCP Factory or PRECISION if you already gave it)"
     ],
     "license": {
      "name": "GNU AGPL-3.0",
-     "text": "Free and open source. Attribution to Feliciano Chiriaco stays visible; the names and logos FCP and SISSY are not licensed as trademarks. The VST3 SDK (Steinberg, MIT) and, on Windows, Microsoft WebView2 (Microsoft terms) keep their licences, included in the plug-ins. Donations to MID SIDE APS are voluntary and unlock nothing.",
+     "text": "Free and open source. Attribution to Feliciano Chiriaco stays visible; the names and logos FCP and DESY are not licensed as trademarks. The VST3 SDK (Steinberg, MIT) and, on Windows, Microsoft WebView2 (Microsoft terms) keep their licences, included in the plug-ins. Donations to MID SIDE APS are voluntary and unlock nothing.",
      "url": "https://felicianochiriaco.it/go/github"
     },
     "links": [
      {
-      "title": "SISSY page",
-      "url": "https://felicianochiriaco.it/software-sissy.html"
+      "title": "DESY page",
+      "url": "https://felicianochiriaco.it/software-desy.html"
      },
      {
       "title": "Manual (English, PDF)",
-      "url": "https://felicianochiriaco.it/doc/FCP-SISSY_Manual.pdf"
+      "url": "https://felicianochiriaco.it/doc/FCP-DESY_Manual.pdf"
      },
      {
       "title": "Manuale (italiano, PDF)",
-      "url": "https://felicianochiriaco.it/doc/FCP-SISSY_Manuale.pdf"
+      "url": "https://felicianochiriaco.it/doc/FCP-DESY_Manuale.pdf"
      },
      {
       "title": "Quick guide (English, PDF)",
-      "url": "https://felicianochiriaco.it/doc/FCP-SISSY_Quick-Guide.pdf"
+      "url": "https://felicianochiriaco.it/doc/FCP-DESY_Quick-Guide.pdf"
      },
      {
       "title": "Guida rapida (italiano, PDF)",
-      "url": "https://felicianochiriaco.it/doc/FCP-SISSY_Guida-Rapida.pdf"
+      "url": "https://felicianochiriaco.it/doc/FCP-DESY_Guida-Rapida.pdf"
      },
      {
-      "title": "Download 1.0.0 for Apple Silicon Mac (macOS 11+) · .pkg with AU / VST3 and FCP Factory · 88 MB",
+      "title": "Download 1.0.1 for Apple Silicon Mac (macOS 11+) · .pkg with AU / VST3 and FCP Factory · 88 MB",
       "url": "https://drive.usercontent.google.com/download?id=1H7EJfLjgjVn70qddkoV6lHM-0dkSpdds&export=download&confirm=t"
      },
      {
-      "title": "Download 1.0.0 for Intel Mac (macOS 11+) · .pkg with AU / VST3 and FCP Factory · 94 MB",
+      "title": "Download 1.0.1 for Intel Mac (macOS 11+) · .pkg with AU / VST3 and FCP Factory · 94 MB",
       "url": "https://drive.usercontent.google.com/download?id=1kMeCxrt-N6gf9kK7csseu6D9h_blzdV7&export=download&confirm=t"
      },
      {
-      "title": "Download 1.0.0 Beta for Windows 10 / 11 · setup with VST3 and FCP Factory · 83 MB",
+      "title": "Download 1.0.1 Beta for Windows 10 / 11 · setup with VST3 and FCP Factory · 83 MB",
       "url": "https://drive.usercontent.google.com/download?id=1CXHVi0pVDxdsu0LR_JO0HR1NnxA8T7uT&export=download&confirm=t"
      },
      {
-      "title": "Download 1.0.0 Beta for Linux (64 bit) · .tar.gz with VST3, install.sh and FCP Factory · 108 MB",
+      "title": "Download 1.0.1 Beta for Linux (64 bit) · .tar.gz with VST3, install.sh and FCP Factory · 108 MB",
       "url": "https://drive.usercontent.google.com/download?id=1t65U5mNd8Gjkpo4zp1uEVZa1J4LDbZW0&export=download&confirm=t"
      }
     ]
@@ -268,7 +269,7 @@
     ],
     "license": {
      "name": "GNU AGPL-3.0",
-     "text": "Free and open source. Attribution to Feliciano Chiriaco stays visible; the names and logos FCP and SATH are not licensed as trademarks. The VST3 SDK (Steinberg, MIT) and, on Windows, Microsoft WebView2 (Microsoft terms) keep their licences, included in the plug-ins. Donations to MID SIDE APS are voluntary and unlock nothing.",
+     "text": "Free and open source. Attribution to Feliciano Chiriaco stays visible; the names and logos FCP and SATH are not licensed as trademarks. The VST3 SDK (Steinberg, MIT) and, on Windows, Microsoft WebView2 (Microsoft terms) keep their licences, included in the plug-ins. Donations to MID SIDE APS are voluntary.",
      "url": "https://felicianochiriaco.it/go/github"
     },
     "links": [
@@ -372,7 +373,7 @@
     ],
     "license": {
      "name": "GNU AGPL-3.0",
-     "text": "Free and open source. Attribution to Feliciano Chiriaco stays visible; the names and logos FCP and NASTRO are not licensed as trademarks. The VST3 SDK (Steinberg, MIT) and, on Windows, Microsoft WebView2 (Microsoft terms) keep their licences, included in the plug-ins. Donations to MID SIDE APS are voluntary and unlock nothing.",
+     "text": "Free and open source. Attribution to Feliciano Chiriaco stays visible; the names and logos FCP and NASTRO are not licensed as trademarks. The VST3 SDK (Steinberg, MIT) and, on Windows, Microsoft WebView2 (Microsoft terms) keep their licences, included in the plug-ins. Donations to MID SIDE APS are voluntary.",
      "url": "https://felicianochiriaco.it/go/github"
     },
     "links": [
@@ -475,7 +476,7 @@
     ],
     "license": {
      "name": "GNU AGPL-3.0",
-     "text": "Free and open source. Attribution to Feliciano Chiriaco stays visible; the names and logos FCP and HOMER are not licensed as trademarks. The VST3 SDK (Steinberg, MIT) and, on Windows, Microsoft WebView2 (Microsoft terms) keep their licences, included in the plug-ins. Donations to MID SIDE APS are voluntary and unlock nothing.",
+     "text": "Free and open source. Attribution to Feliciano Chiriaco stays visible; the names and logos FCP and HOMER are not licensed as trademarks. The VST3 SDK (Steinberg, MIT) and, on Windows, Microsoft WebView2 (Microsoft terms) keep their licences, included in the plug-ins. Donations to MID SIDE APS are voluntary.",
      "url": "https://felicianochiriaco.it/go/github"
     },
     "links": [
@@ -619,7 +620,7 @@
     ],
     "license": {
      "name": "GNU AGPL-3.0",
-     "text": "Free and open source. Attribution to Feliciano Chiriaco stays visible; the names and logos FCP and PRECISION are not licensed as trademarks. YAMNet (Google, Apache 2.0), HTDemucs (Meta, MIT), the VST3 SDK (Steinberg, MIT), Eigen (MPL 2.0), miniaudio (MIT-0) and, on Windows, Microsoft WebView2 (Microsoft terms) keep their licences, included in the app and plug-ins. Donations to MID SIDE APS are voluntary and unlock nothing.",
+     "text": "Free and open source. Attribution to Feliciano Chiriaco stays visible; the names and logos FCP and PRECISION are not licensed as trademarks. YAMNet (Google, Apache 2.0), HTDemucs (Meta, MIT), the VST3 SDK (Steinberg, MIT), Eigen (MPL 2.0), miniaudio (MIT-0) and, on Windows, Microsoft WebView2 (Microsoft terms) keep their licences, included in the app and plug-ins. Donations to MID SIDE APS are voluntary.",
      "url": "https://felicianochiriaco.it/go/github"
     },
     "links": [
@@ -836,7 +837,7 @@
     ],
     "license": {
      "name": "GNU AGPL-3.0",
-     "text": "Free and open source. Attribution to Feliciano Chiriaco stays visible; the names and logos FCP, VIXER and FLUID are not licensed as trademarks. Donations to MID SIDE APS are voluntary and unlock nothing.",
+     "text": "Free and open source. Attribution to Feliciano Chiriaco stays visible; the names and logos FCP, VIXER and FLUID are not licensed as trademarks. Donations to MID SIDE APS are voluntary.",
      "url": "https://felicianochiriaco.it/go/github-fluid"
     },
     "code": [
@@ -934,7 +935,7 @@
     ],
     "license": {
      "name": "GNU AGPL-3.0",
-     "text": "Free and open source. Attribution to Feliciano Chiriaco stays visible; the names and logos FCP, VIXER and FLUID are not licensed as trademarks. Donations to MID SIDE APS are voluntary and unlock nothing.",
+     "text": "Free and open source. Attribution to Feliciano Chiriaco stays visible; the names and logos FCP, VIXER and FLUID are not licensed as trademarks. Donations to MID SIDE APS are voluntary.",
      "url": "https://felicianochiriaco.it/go/github-vixer"
     },
     "code": [
@@ -976,7 +977,7 @@
     ],
     "license": {
      "name": "GNU AGPL-3.0",
-     "text": "Free and open source. Attribution to Feliciano Chiriaco stays visible; the names and logos FCP, VIXER and FLUID are not licensed as trademarks. Donations to MID SIDE APS are voluntary and unlock nothing.",
+     "text": "Free and open source. Attribution to Feliciano Chiriaco stays visible; the names and logos FCP, VIXER and FLUID are not licensed as trademarks. Donations to MID SIDE APS are voluntary.",
      "url": "https://felicianochiriaco.it/go/github"
     }
    },
@@ -1719,31 +1720,31 @@
    "kind": "pdf"
   },
   {
-   "product": "SISSY",
-   "title": "SISSY · Manual (English)",
+   "product": "DESY",
+   "title": "DESY · Manual (English)",
    "what": "Every control, why an ess lisps, T Guard, meters, SCOPE, presets, multichannel, DAWs and recipes",
-   "url": "https://felicianochiriaco.it/doc/FCP-SISSY_Manual.pdf",
+   "url": "https://felicianochiriaco.it/doc/FCP-DESY_Manual.pdf",
    "kind": "pdf"
   },
   {
-   "product": "SISSY",
-   "title": "SISSY · Manuale (italiano)",
+   "product": "DESY",
+   "title": "DESY · Manuale (italiano)",
    "what": "Ogni comando, perché la s scialenga, T Guard, misuratori, SCOPE, preset, multicanale, DAW e ricette",
-   "url": "https://felicianochiriaco.it/doc/FCP-SISSY_Manuale.pdf",
+   "url": "https://felicianochiriaco.it/doc/FCP-DESY_Manuale.pdf",
    "kind": "pdf"
   },
   {
-   "product": "SISSY",
-   "title": "SISSY · Quick guide (English)",
+   "product": "DESY",
+   "title": "DESY · Quick guide (English)",
    "what": "Six steps and every control in two pages",
-   "url": "https://felicianochiriaco.it/doc/FCP-SISSY_Quick-Guide.pdf",
+   "url": "https://felicianochiriaco.it/doc/FCP-DESY_Quick-Guide.pdf",
    "kind": "pdf"
   },
   {
-   "product": "SISSY",
-   "title": "SISSY · Guida rapida (italiano)",
+   "product": "DESY",
+   "title": "DESY · Guida rapida (italiano)",
    "what": "Sei passi e tutti i comandi in due pagine",
-   "url": "https://felicianochiriaco.it/doc/FCP-SISSY_Guida-Rapida.pdf",
+   "url": "https://felicianochiriaco.it/doc/FCP-DESY_Guida-Rapida.pdf",
    "kind": "pdf"
   },
   {
@@ -1792,10 +1793,10 @@
     "url": "https://felicianochiriaco.it/go/github-navata"
    },
    {
-    "name": "FCP SISSY",
+    "name": "FCP DESY",
     "what": "De-esser for vocals (AU / VST3, C++)",
     "state": "public",
-    "url": "https://felicianochiriaco.it/go/github-sissy"
+    "url": "https://felicianochiriaco.it/go/github-desy"
    },
    {
     "name": "FCP SATH",

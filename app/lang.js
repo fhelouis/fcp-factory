@@ -29,6 +29,9 @@
     '← All software': '← Tutti i software', 'Download': 'Scarica', 'Downloading…': 'Scarico…', 'Open': 'Apri', 'Details': 'Dettagli', 'Web page': 'Pagina web', 'More': 'Altro', 'Read more': 'Leggi di più',
     'About': 'Che cos’è', 'Video tutorials': 'Video tutorial', 'Manuals and guides': 'Manuali e guide', 'Extensions': 'Estensioni', 'Extension': 'Estensione', 'Requirements': 'Requisiti',
     'License': 'Licenza', 'Read the license': 'Leggi la licenza', 'Source code': 'Codice sorgente', 'Links': 'Link', 'Watch': 'Guarda', 'Manual': 'Manuale', 'Video': 'Video', 'Section': 'Sezione',
+    '. Every FCP software is free and open source: donations go to MID SIDE APS.': '. Ogni software FCP è gratuito e open source: le donazioni vanno a MID SIDE APS.',
+    'Every FCP software is free and complete. Donations go to MID SIDE APS.': 'Ogni software FCP è gratuito e completo. Le donazioni vanno a MID SIDE APS.',
+    'VIXER supporter — VIXER and FLUID included': 'Sostenitore di VIXER — VIXER e FLUID inclusi',
     'Free user': 'Utente gratuito', 'Donations go to MID SIDE APS and unlock nothing.': 'Le donazioni vanno a MID SIDE APS e non sbloccano niente.',
     'FCP supporter ✓': 'Sostenitore FCP ✓', 'FCP supporter ✓ · everything included': 'Sostenitore FCP ✓ · tutto incluso', 'FCP supporter ✓ · with VIXER': 'Sostenitore FCP ✓ · con VIXER',
     'FCP supporter — every FCP software included': 'Sostenitore FCP — tutti i software FCP inclusi', 'FCP supporter — VIXER and FLUID included': 'Sostenitore FCP — VIXER e FLUID inclusi', 'everything included': 'tutto incluso',
@@ -100,8 +103,8 @@
     'Layers, effects and the bar': 'Layer, effetti e la barra', 'Mapping with letters': 'Mapping con lettere', 'Timeline with automation': 'Timeline con automation',
     'Fluid light synth (included)': 'Synth di luce fluida (incluso)', 'Body tracking, human figures, shape synth, sound synth (coming)': 'Body tracking, figure umane, shape synth, sound synth (in arrivo)',
     'A GPU with WebGL; an audio interface is optional': 'Una GPU con WebGL; la scheda audio è facoltativa',
-    'Free and open source. Attribution to Feliciano Chiriaco stays visible; the names and logos FCP, VIXER and FLUID are not licensed as trademarks. Donations to MID SIDE APS are voluntary and unlock nothing.':
-      'Gratuito e open source. L’attribuzione a Feliciano Chiriaco resta visibile; i nomi e i loghi FCP, VIXER e FLUID non sono concessi in licenza come marchi. Le donazioni a MID SIDE APS sono volontarie e non sbloccano niente.',
+    'Free and open source. Attribution to Feliciano Chiriaco stays visible; the names and logos FCP, VIXER and FLUID are not licensed as trademarks. Donations to MID SIDE APS are voluntary.':
+      'Gratuito e open source. L’attribuzione a Feliciano Chiriaco resta visibile; i nomi e i loghi FCP, VIXER e FLUID non sono concessi in licenza come marchi. Le donazioni a MID SIDE APS sono volontarie.',
     /* FLUID */
     'Synthesizer of light, shapes, figures and sound: SMOKE, SHAPEZ, HUMAN, DHRON and BODY, alone or together. 2 layers, 8 clips, one output. Included in VIXER.':
       'Synth di luce, forme, figure e suono: SMOKE, SHAPEZ, HUMAN, DHRON e BODY, da soli o insieme. 2 layer, 8 clip, un output. Incluso in VIXER.',
@@ -157,8 +160,8 @@
     'The AU / VST3 plug-in': 'Il plug-in AU / VST3', 'Listen, Stop, Analyse and master inside the DAW': 'Listen, Stop, Analyse e mastering dentro la DAW',
     'macOS 11+ (Apple Silicon and Intel)': 'macOS 11+ (Apple Silicon e Intel)', 'For the plug-in: a DAW that loads AU or VST3': 'Per il plug-in: una DAW che carica AU o VST3',
     'An email at first launch (the same for app and plug-in)': 'Un’email al primo avvio (la stessa per app e plug-in)',
-    'Free and open source. Attribution to Feliciano Chiriaco stays visible; the names and logos FCP and PRECISION are not licensed as trademarks. YAMNet (Google, Apache 2.0), HTDemucs (Meta, MIT), the VST3 SDK (Steinberg, MIT), Eigen (MPL 2.0) and miniaudio (MIT-0) keep their licences, included in the app and plug-ins. Donations to MID SIDE APS are voluntary and unlock nothing.':
-      'Gratuito e open source. L’attribuzione a Feliciano Chiriaco resta visibile; i nomi e i loghi FCP e PRECISION non sono concessi in licenza come marchi. YAMNet (Google, Apache 2.0), HTDemucs (Meta, MIT), il VST3 SDK (Steinberg, MIT), Eigen (MPL 2.0) e miniaudio (MIT-0) mantengono le loro licenze, incluse nell’app e nei plug-in. Le donazioni a MID SIDE APS sono volontarie e non sbloccano niente.',
+    'Free and open source. Attribution to Feliciano Chiriaco stays visible; the names and logos FCP and PRECISION are not licensed as trademarks. YAMNet (Google, Apache 2.0), HTDemucs (Meta, MIT), the VST3 SDK (Steinberg, MIT), Eigen (MPL 2.0) and miniaudio (MIT-0) keep their licences, included in the app and plug-ins. Donations to MID SIDE APS are voluntary.':
+      'Gratuito e open source. L’attribuzione a Feliciano Chiriaco resta visibile; i nomi e i loghi FCP e PRECISION non sono concessi in licenza come marchi. YAMNet (Google, Apache 2.0), HTDemucs (Meta, MIT), il VST3 SDK (Steinberg, MIT), Eigen (MPL 2.0) e miniaudio (MIT-0) mantengono le loro licenze, incluse nell’app e nei plug-in. Le donazioni a MID SIDE APS sono volontarie.',
     'Download for Apple Silicon Mac (macOS 11+) · .pkg with app, AU, VST3 and FCP Factory · 290 MB': 'Scarica per Mac Apple Silicon (macOS 11+) · .pkg con app, AU, VST3 e FCP Factory · 290 MB',
     'Download for Intel Mac (macOS 11+) · .pkg with app, AU, VST3 and FCP Factory · 302 MB': 'Scarica per Mac Intel (macOS 11+) · .pkg con app, AU, VST3 e FCP Factory · 302 MB',
     /* 04/12/2026: PRECISION anche per Windows e Linux */
@@ -228,8 +231,8 @@
       'Per il multicanale: una traccia o un bus quad, 5.1, 7.1 o 7.1.4 nella DAW',
     'An email at first launch (the same for the app, the plug-in and the whole Suite)':
       'Un’email al primo avvio (la stessa per l’app, il plug-in e tutta la Suite)',
-    'Free and open source. Attribution to Feliciano Chiriaco stays visible; the names and logos FCP and PRECISION are not licensed as trademarks. YAMNet (Google, Apache 2.0), HTDemucs (Meta, MIT), the VST3 SDK (Steinberg, MIT), Eigen (MPL 2.0), miniaudio (MIT-0) and, on Windows, Microsoft WebView2 (Microsoft terms) keep their licences, included in the app and plug-ins. Donations to MID SIDE APS are voluntary and unlock nothing.':
-      'Gratuito e open source. L’attribuzione a Feliciano Chiriaco resta visibile; i nomi e i loghi FCP e PRECISION non sono concessi in licenza come marchi. YAMNet (Google, Apache 2.0), HTDemucs (Meta, MIT), il VST3 SDK (Steinberg, MIT), Eigen (MPL 2.0), miniaudio (MIT-0) e, su Windows, Microsoft WebView2 (termini Microsoft) mantengono le loro licenze, incluse nell’app e nei plug-in. Le donazioni a MID SIDE APS sono volontarie e non sbloccano nulla.',
+    'Free and open source. Attribution to Feliciano Chiriaco stays visible; the names and logos FCP and PRECISION are not licensed as trademarks. YAMNet (Google, Apache 2.0), HTDemucs (Meta, MIT), the VST3 SDK (Steinberg, MIT), Eigen (MPL 2.0), miniaudio (MIT-0) and, on Windows, Microsoft WebView2 (Microsoft terms) keep their licences, included in the app and plug-ins. Donations to MID SIDE APS are voluntary.':
+      'Gratuito e open source. L’attribuzione a Feliciano Chiriaco resta visibile; i nomi e i loghi FCP e PRECISION non sono concessi in licenza come marchi. YAMNet (Google, Apache 2.0), HTDemucs (Meta, MIT), il VST3 SDK (Steinberg, MIT), Eigen (MPL 2.0), miniaudio (MIT-0) e, su Windows, Microsoft WebView2 (termini Microsoft) mantengono le loro licenze, incluse nell’app e nei plug-in. Le donazioni a MID SIDE APS sono volontarie.',
     'Quick guide (English, PDF)':
       'Guida rapida (inglese, PDF)',
     'Download 1.6.0 for Apple Silicon Mac (macOS 11+) · .pkg with app, AU / VST3, Suite and FCP Factory · 402 MB':
@@ -349,8 +352,8 @@
       'macOS 11+ (Apple Silicon e Intel), una DAW che carica AU o VST3',
     'An email at first launch (taken from FCP Factory or PRECISION if you already gave it)':
       'Un’email al primo avvio (la prende da FCP Factory o PRECISION se l’hai già data)',
-    'Free and open source. Attribution to Feliciano Chiriaco stays visible; the names and logos FCP and HOMER are not licensed as trademarks. The VST3 SDK (Steinberg, MIT) and, on Windows, Microsoft WebView2 (Microsoft terms) keep their licences, included in the plug-ins. Donations to MID SIDE APS are voluntary and unlock nothing.':
-      'Gratuito e open source. L’attribuzione a Feliciano Chiriaco resta visibile; i nomi e i loghi FCP e HOMER non sono concessi in licenza come marchi. Il VST3 SDK (Steinberg, MIT) e, su Windows, Microsoft WebView2 (termini Microsoft) mantengono le loro licenze, incluse nei plug-in. Le donazioni a MID SIDE APS sono volontarie e non sbloccano niente.',
+    'Free and open source. Attribution to Feliciano Chiriaco stays visible; the names and logos FCP and HOMER are not licensed as trademarks. The VST3 SDK (Steinberg, MIT) and, on Windows, Microsoft WebView2 (Microsoft terms) keep their licences, included in the plug-ins. Donations to MID SIDE APS are voluntary.':
+      'Gratuito e open source. L’attribuzione a Feliciano Chiriaco resta visibile; i nomi e i loghi FCP e HOMER non sono concessi in licenza come marchi. Il VST3 SDK (Steinberg, MIT) e, su Windows, Microsoft WebView2 (termini Microsoft) mantengono le loro licenze, incluse nei plug-in. Le donazioni a MID SIDE APS sono volontarie.',
     'HOMER page':
       'Pagina di HOMER',
     'Download 1.0.0 for Apple Silicon Mac (macOS 11+) · .pkg with AU / VST3 and FCP Factory · 88 MB':
@@ -408,8 +411,8 @@
       "SATH 1.0.0 Beta: Windows 10 / 11 (64 bit, WebView2) o Linux (64 bit, glibc 2.28+), VST3",
     "An email at first launch (taken from FCP Factory, PRECISION or HOMER if you already gave it)":
       "Un’email al primo avvio (la prende da FCP Factory, PRECISION o HOMER se l’hai già data)",
-    "Free and open source. Attribution to Feliciano Chiriaco stays visible; the names and logos FCP and SATH are not licensed as trademarks. The VST3 SDK (Steinberg, MIT) and, on Windows, Microsoft WebView2 (Microsoft terms) keep their licences, included in the plug-ins. Donations to MID SIDE APS are voluntary and unlock nothing.":
-      "Gratuito e open source. L’attribuzione a Feliciano Chiriaco resta visibile; i nomi e i loghi FCP e SATH non sono concessi in licenza come marchi. Il VST3 SDK (Steinberg, MIT) e, su Windows, Microsoft WebView2 (termini Microsoft) mantengono le loro licenze, incluse nei plug-in. Le donazioni a MID SIDE APS sono volontarie e non sbloccano nulla.",
+    "Free and open source. Attribution to Feliciano Chiriaco stays visible; the names and logos FCP and SATH are not licensed as trademarks. The VST3 SDK (Steinberg, MIT) and, on Windows, Microsoft WebView2 (Microsoft terms) keep their licences, included in the plug-ins. Donations to MID SIDE APS are voluntary.":
+      "Gratuito e open source. L’attribuzione a Feliciano Chiriaco resta visibile; i nomi e i loghi FCP e SATH non sono concessi in licenza come marchi. Il VST3 SDK (Steinberg, MIT) e, su Windows, Microsoft WebView2 (termini Microsoft) mantengono le loro licenze, incluse nei plug-in. Le donazioni a MID SIDE APS sono volontarie.",
     "SATH page":
       "Pagina di SATH",
     "SATH · Manual (English)":
@@ -463,8 +466,8 @@
       "NASTRO 1.0.0 Beta: Windows 10 / 11 (64 bit, WebView2) o Linux (64 bit, glibc 2.28+), VST3",
     "An email at first launch (taken from FCP Factory, PRECISION or HOMER if you already gave it)":
       "Un’email al primo avvio (la prende da FCP Factory, PRECISION o HOMER se l’hai già data)",
-    "Free and open source. Attribution to Feliciano Chiriaco stays visible; the names and logos FCP and NASTRO are not licensed as trademarks. The VST3 SDK (Steinberg, MIT) and, on Windows, Microsoft WebView2 (Microsoft terms) keep their licences, included in the plug-ins. Donations to MID SIDE APS are voluntary and unlock nothing.":
-      "Gratuito e open source. L’attribuzione a Feliciano Chiriaco resta visibile; i nomi e i loghi FCP e NASTRO non sono concessi in licenza come marchi. Il VST3 SDK (Steinberg, MIT) e, su Windows, Microsoft WebView2 (termini Microsoft) mantengono le loro licenze, incluse nei plug-in. Le donazioni a MID SIDE APS sono volontarie e non sbloccano niente.",
+    "Free and open source. Attribution to Feliciano Chiriaco stays visible; the names and logos FCP and NASTRO are not licensed as trademarks. The VST3 SDK (Steinberg, MIT) and, on Windows, Microsoft WebView2 (Microsoft terms) keep their licences, included in the plug-ins. Donations to MID SIDE APS are voluntary.":
+      "Gratuito e open source. L’attribuzione a Feliciano Chiriaco resta visibile; i nomi e i loghi FCP e NASTRO non sono concessi in licenza come marchi. Il VST3 SDK (Steinberg, MIT) e, su Windows, Microsoft WebView2 (termini Microsoft) mantengono le loro licenze, incluse nei plug-in. Le donazioni a MID SIDE APS sono volontarie.",
     "NASTRO page":
       "Pagina di NASTRO",
     "NASTRO · Manual (English)":
@@ -483,69 +486,6 @@
       "Un nuovo plug-in gratuito, AU e VST3: un registratore a nastro con sette macchine tarate, Drive, Bias, wow & flutter, un EQ da console e un compressore prima o dopo il nastro, e il multicanale fino al 7.1.4. Scaricalo dal sito o da FCP Factory.",
     "Discover NASTRO":
       "Scopri NASTRO",
-    "Download 1.0.0 for Apple Silicon Mac (macOS 11+) · .pkg with AU / VST3 and FCP Factory · 88 MB":
-      "Scarica la 1.0.0 per Mac Apple Silicon (macOS 11+) · .pkg con AU / VST3 e FCP Factory · 88 MB",
-    "Download 1.0.0 for Intel Mac (macOS 11+) · .pkg with AU / VST3 and FCP Factory · 94 MB":
-      "Scarica la 1.0.0 per Mac Intel (macOS 11+) · .pkg con AU / VST3 e FCP Factory · 94 MB",
-    "Download 1.0.0 Beta for Windows 10 / 11 · setup with VST3 and FCP Factory · 83 MB":
-      "Scarica la 1.0.0 Beta per Windows 10 / 11 · setup con VST3 e FCP Factory · 83 MB",
-    "Download 1.0.0 Beta for Linux (64 bit) · .tar.gz with VST3, install.sh and FCP Factory · 108 MB":
-      "Scarica la 1.0.0 Beta per Linux (64 bit) · .tar.gz con VST3, install.sh e FCP Factory · 108 MB",
-    /* 10/12/2026: FCP SISSY 1.0 (catalog.json, news.json, messages.json; SISSY/tools/factory-sissy.py) */
-    "De-esser for vocals, AU / VST3: tames the esses without a lisp and without eating the t's. Target level, T Guard for t, k and p, the whole ess lowered like a fader, Delta to hear the cut, up to 7.1.4. Mac 1.0.0; Windows and Linux 1.0.0 Beta (VST3).":
-      "De-esser per la voce, AU / VST3: doma le esse senza renderle scialenghe e senza mangiare le t. Livello obiettivo, T Guard per t, k e p, tutta la esse abbassata come un fader, Delta per sentire il taglio, fino al 7.1.4. Mac 1.0.0; Windows e Linux 1.0.0 Beta (VST3).",
-    "FCP SISSY is a de-esser for vocals: it turns down esses that are too loud and leaves everything else alone. It recognises every ess 8 ms ahead, brings it to a target level relative to the voice and lowers it as a whole, like a fader, so the ess keeps its colour and does not lisp.":
-      "FCP SISSY è un de-esser per la voce: abbassa le esse troppo forti e lascia stare tutto il resto. Riconosce ogni esse con 8 ms di anticipo, la porta a un livello obiettivo rispetto alla voce e la abbassa tutta insieme, come un fader, così la s non cambia colore e non diventa scialenga.",
-    "It was born on a rap vocal with very loud esses around 10 kHz: to tame them, classic de-essers turned the s into \"sh\" and ate the t's of \"stare\", \"strano\", \"artisti\". SISSY protects the bursts of t, k and p (T Guard), limits the cut with Range (5 dB, set with listening tests) and with Delta lets you hear only what it removes.":
-      "Nasce su una voce rap con esse fortissime intorno ai 10 kHz: i de-esser classici, per domarle, rendevano la s una «sh» e si mangiavano le t di «stare», «strano», «artisti». SISSY protegge gli scoppi di t, k e p (T Guard), limita il taglio con Range (5 dB, tarato con le prove d’ascolto) e con Delta fa sentire solo quello che toglie.",
-    "AU and VST3 plug-in with 12 ms of latency (lookahead), mono, stereo and multichannel up to 16 channels (5.1, 7.1, 7.1.4) with the input and output channel order, the SISSY SCOPE meters, 9 factory presets and memories A B C D. Mac (Apple Silicon and Intel); Windows (VST3 with the full window) and Linux (VST3 with the controls of the DAW) as a Beta.":
-      "Plug-in AU e VST3 con 12 ms di latenza (lookahead), mono, stereo e multicanale fino a 16 canali (5.1, 7.1, 7.1.4) con l’ordine dei canali in ingresso e in uscita, i misuratori SISSY SCOPE, 9 preset di fabbrica e le memorie A B C D. Mac (Apple Silicon e Intel); Windows (VST3 con la finestra completa) e Linux (VST3 con i controlli della DAW) in Beta.",
-    "Detection in 1 ms frames with 8 ms of lookahead: the cut starts before the ess and closes within 3 ms":
-      "Rilevazione a fotogrammi di 1 ms con 8 ms di anticipo: il taglio parte prima della esse e si chiude in 3 ms",
-    "T Guard: the bursts of t, k and p are never cut":
-      "T Guard: gli scoppi di t, k e p non vengono mai tagliati",
-    "Target level instead of a threshold: Target, Amount and Range (5 dB, the anti-lisp limit)":
-      "Livello obiettivo invece della soglia: Target, Amount e Range (5 dB, il limite anti-lisp)",
-    "VOICE mode: the whole ess goes down like a fader, no change of colour; MIX mode for mix and master":
-      "Modo VOICE: tutta la esse scende come un fader, senza cambiare colore; modo MIX per mix e master",
-    "Shape and Lisp Guard for a single harsh band":
-      "Shape e Lisp Guard per una sola banda dura",
-    "Delta to hear only the cut, S and T LEDs, last ess in dB and cut per band":
-      "Delta per sentire solo il taglio, LED S e T, ultima esse in dB e taglio per banda",
-    "SISSY SCOPE: goniometer, waveform, spectrogram and sonogram, from IN, OUT or DELTA":
-      "SISSY SCOPE: goniometro, forma d’onda, spettrogramma e sonogramma, da IN, OUT o DELTA",
-    "Multichannel up to 7.1.4 with the channel order selector, LFE never cut":
-      "Multicanale fino al 7.1.4 con il selettore dell’ordine dei canali, LFE mai tagliato",
-    "9 factory presets (Rap vocal, Rap vocal hard esses, Sung vocal, Podcast voice, Mix bus esses…) and your own presets":
-      "9 preset di fabbrica (Rap vocal, Rap vocal hard esses, Sung vocal, Podcast voice, Mix bus esses…) e i tuoi preset",
-    "DELTA: only the cut":
-      "DELTA: solo il taglio",
-    "The help line":
-      "La riga d’aiuto",
-    "SISSY 1.0.0 Beta: Windows 10 / 11 (64 bit, WebView2) or Linux (64 bit, glibc 2.28+), VST3":
-      "SISSY 1.0.0 Beta: Windows 10 / 11 (64 bit, WebView2) o Linux (64 bit, glibc 2.28+), VST3",
-    "An email at first launch (taken from FCP Factory or PRECISION if you already gave it)":
-      "Un’email al primo avvio (la prende da FCP Factory o PRECISION se l’hai già data)",
-    "Free and open source. Attribution to Feliciano Chiriaco stays visible; the names and logos FCP and SISSY are not licensed as trademarks. The VST3 SDK (Steinberg, MIT) and, on Windows, Microsoft WebView2 (Microsoft terms) keep their licences, included in the plug-ins. Donations to MID SIDE APS are voluntary and unlock nothing.":
-      "Gratuito e open source. L’attribuzione a Feliciano Chiriaco resta visibile; i nomi e i loghi FCP e SISSY non sono concessi in licenza come marchi. Il VST3 SDK (Steinberg, MIT) e, su Windows, Microsoft WebView2 (termini Microsoft) mantengono le loro licenze, incluse nei plug-in. Le donazioni a MID SIDE APS sono volontarie e non sbloccano niente.",
-    "Every control, why an ess lisps, T Guard, meters, SCOPE, presets, multichannel, DAWs and recipes":
-      "Ogni comando, perché la s scialenga, T Guard, misuratori, SCOPE, preset, multicanale, DAW e ricette",
-    "SISSY page":
-      "Pagina di SISSY",
-    "SISSY · Manual (English)":
-      "SISSY · Manuale (inglese)",
-    "SISSY · Quick guide (English)":
-      "SISSY · Guida rapida (inglese)",
-    "FCP SISSY 1.0: a new de-esser plug-in":
-      "FCP SISSY 1.0: un nuovo de-esser",
-    "SISSY is a new AU / VST3 plug-in: a de-esser for vocals that turns down esses that are too loud without making them lisp and without eating the t's. It recognises every ess 8 ms ahead, brings it to a target level relative to the voice and lowers it as a whole, like a fader; T Guard protects t, k and p, Delta plays only what it removes. Multichannel up to 7.1.4. Mac, Windows and Linux (Beta). Manual and quick guide in English and Italian.":
-      "SISSY è un nuovo plug-in AU / VST3: un de-esser per la voce che abbassa le esse troppo forti senza renderle scialenghe e senza mangiare le t. Riconosce ogni esse con 8 ms di anticipo, la porta a un livello obiettivo rispetto alla voce e la abbassa tutta insieme, come un fader; T Guard protegge t, k e p, Delta fa sentire solo quello che toglie. Multicanale fino al 7.1.4. Mac, Windows e Linux (Beta). Manuale e guida rapida in inglese e italiano.",
-    "New: FCP SISSY 1.0":
-      "Novità: FCP SISSY 1.0",
-    "A new free plug-in, AU and VST3: a de-esser for vocals that tames the esses without a lisp and without eating the t's, with a target level, T Guard, Delta and multichannel up to 7.1.4. Download it from the site or from FCP Factory.":
-      "Un nuovo plug-in gratuito, AU e VST3: un de-esser per la voce che doma le esse senza renderle scialenghe e senza mangiare le t, con livello obiettivo, T Guard, Delta e il multicanale fino al 7.1.4. Scaricalo dal sito o da FCP Factory.",
-    "Discover SISSY":
-      "Scopri SISSY",
     "Download 1.0.0 for Apple Silicon Mac (macOS 11+) · .pkg with AU / VST3 and FCP Factory · 88 MB":
       "Scarica la 1.0.0 per Mac Apple Silicon (macOS 11+) · .pkg con AU / VST3 e FCP Factory · 88 MB",
     "Download 1.0.0 for Intel Mac (macOS 11+) · .pkg with AU / VST3 and FCP Factory · 94 MB":
@@ -593,8 +533,8 @@
       "NAVATA 1.0.0 Beta: Windows 10 / 11 (64 bit, WebView2) o Linux (64 bit, glibc 2.28+), VST3 e app di misura",
     "An email at first launch (taken from FCP Factory or PRECISION if you already gave it)":
       "Un’email al primo avvio (la prende da FCP Factory o PRECISION se l’hai già data)",
-    "Free and open source. Attribution to Feliciano Chiriaco stays visible; the names and logos FCP and NAVATA are not licensed as trademarks. The VST3 SDK (Steinberg, MIT), Electron (MIT), miniaudio (MIT-0) and, on Windows, Microsoft WebView2 (Microsoft terms) keep their licences, included in the plug-ins and the app. Donations to MID SIDE APS are voluntary and unlock nothing.":
-      "Gratuito e open source. L’attribuzione a Feliciano Chiriaco resta visibile; i nomi e i loghi FCP e NAVATA non sono concessi in licenza come marchi. Il VST3 SDK (Steinberg, MIT), Electron (MIT), miniaudio (MIT-0) e, su Windows, Microsoft WebView2 (termini Microsoft) mantengono le loro licenze, incluse nei plug-in e nell’app. Le donazioni a MID SIDE APS sono volontarie e non sbloccano niente.",
+    "Free and open source. Attribution to Feliciano Chiriaco stays visible; the names and logos FCP and NAVATA are not licensed as trademarks. The VST3 SDK (Steinberg, MIT), Electron (MIT), miniaudio (MIT-0) and, on Windows, Microsoft WebView2 (Microsoft terms) keep their licences, included in the plug-ins and the app. Donations to MID SIDE APS are voluntary.":
+      "Gratuito e open source. L’attribuzione a Feliciano Chiriaco resta visibile; i nomi e i loghi FCP e NAVATA non sono concessi in licenza come marchi. Il VST3 SDK (Steinberg, MIT), Electron (MIT), miniaudio (MIT-0) e, su Windows, Microsoft WebView2 (termini Microsoft) mantengono le loro licenze, incluse nei plug-in e nell’app. Le donazioni a MID SIDE APS sono volontarie.",
     "NAVATA page":
       "Pagina di NAVATA",
     "NAVATA · Manual (English)":
@@ -623,6 +563,73 @@
       "Scarica la 1.0.0 Beta per Windows 10 / 11 · setup con VST3, app e FCP Factory · 165 MB",
     "Download 1.0.0 Beta for Linux (64 bit) · .tar.gz with VST3, app, install.sh and FCP Factory · 217 MB":
       "Scarica la 1.0.0 Beta per Linux (64 bit) · .tar.gz con VST3, app, install.sh e FCP Factory · 217 MB",
+    /* 10/12/2026: FCP DESY 1.0 (catalog.json, news.json, messages.json; DESY/tools/factory-desy.py) */
+    "FCP DESY 1.0.1: a new name for the de-esser":
+      "FCP DESY 1.0.1: il de-esser ha un nome nuovo",
+    "The de-esser for vocals is now called DESY, thanks to the person who pointed it out. With 1.0.1, projects you already saved open with the same settings and the installer removes the previous version. Donations and supporters stay valid.":
+      "Il de-esser per la voce ora si chiama DESY, grazie a chi me l’ha fatto notare. Con la 1.0.1 i progetti già salvati si aprono con le stesse impostazioni e l’installer toglie la versione precedente. Donazioni e sostenitori restano validi.",
+    "De-esser for vocals, AU / VST3: tames the esses without a lisp and without eating the t's. Target level, T Guard for t, k and p, the whole ess lowered like a fader, Delta to hear the cut, up to 7.1.4. Mac 1.0.1; Windows and Linux 1.0.1 Beta (VST3).":
+      "De-esser per la voce, AU / VST3: doma le esse senza renderle scialenghe e senza mangiare le t. Livello obiettivo, T Guard per t, k e p, tutta la esse abbassata come un fader, Delta per sentire il taglio, fino al 7.1.4. Mac 1.0.1; Windows e Linux 1.0.1 Beta (VST3).",
+    "FCP DESY is a de-esser for vocals: it turns down esses that are too loud and leaves everything else alone. It recognises every ess 8 ms ahead, brings it to a target level relative to the voice and lowers it as a whole, like a fader, so the ess keeps its colour and does not lisp.":
+      "FCP DESY è un de-esser per la voce: abbassa le esse troppo forti e lascia stare tutto il resto. Riconosce ogni esse con 8 ms di anticipo, la porta a un livello obiettivo rispetto alla voce e la abbassa tutta insieme, come un fader, così la s non cambia colore e non diventa scialenga.",
+    "It was born on a rap vocal with very loud esses around 10 kHz: to tame them, classic de-essers turned the s into \"sh\" and ate the t's of \"stare\", \"strano\", \"artisti\". DESY protects the bursts of t, k and p (T Guard), limits the cut with Range (5 dB, set with listening tests) and with Delta lets you hear only what it removes.":
+      "Nasce su una voce rap con esse fortissime intorno ai 10 kHz: i de-esser classici, per domarle, rendevano la s una «sh» e si mangiavano le t di «stare», «strano», «artisti». DESY protegge gli scoppi di t, k e p (T Guard), limita il taglio con Range (5 dB, tarato con le prove d’ascolto) e con Delta fa sentire solo quello che toglie.",
+    "AU and VST3 plug-in with 12 ms of latency (lookahead), mono, stereo and multichannel up to 16 channels (5.1, 7.1, 7.1.4) with the input and output channel order, the DESY SCOPE meters, 9 factory presets and memories A B C D. Mac (Apple Silicon and Intel); Windows (VST3 with the full window) and Linux (VST3 with the controls of the DAW) as a Beta.":
+      "Plug-in AU e VST3 con 12 ms di latenza (lookahead), mono, stereo e multicanale fino a 16 canali (5.1, 7.1, 7.1.4) con l’ordine dei canali in ingresso e in uscita, i misuratori DESY SCOPE, 9 preset di fabbrica e le memorie A B C D. Mac (Apple Silicon e Intel); Windows (VST3 con la finestra completa) e Linux (VST3 con i controlli della DAW) in Beta.",
+    "Detection in 1 ms frames with 8 ms of lookahead: the cut starts before the ess and closes within 3 ms":
+      "Rilevazione a fotogrammi di 1 ms con 8 ms di anticipo: il taglio parte prima della esse e si chiude in 3 ms",
+    "T Guard: the bursts of t, k and p are never cut":
+      "T Guard: gli scoppi di t, k e p non vengono mai tagliati",
+    "Target level instead of a threshold: Target, Amount and Range (5 dB, the anti-lisp limit)":
+      "Livello obiettivo invece della soglia: Target, Amount e Range (5 dB, il limite anti-lisp)",
+    "VOICE mode: the whole ess goes down like a fader, no change of colour; MIX mode for mix and master":
+      "Modo VOICE: tutta la esse scende come un fader, senza cambiare colore; modo MIX per mix e master",
+    "Shape and Lisp Guard for a single harsh band":
+      "Shape e Lisp Guard per una sola banda dura",
+    "Delta to hear only the cut, S and T LEDs, last ess in dB and cut per band":
+      "Delta per sentire solo il taglio, LED S e T, ultima esse in dB e taglio per banda",
+    "DESY SCOPE: goniometer, waveform, spectrogram and sonogram, from IN, OUT or DELTA":
+      "DESY SCOPE: goniometro, forma d’onda, spettrogramma e sonogramma, da IN, OUT o DELTA",
+    "Multichannel up to 7.1.4 with the channel order selector, LFE never cut":
+      "Multicanale fino al 7.1.4 con il selettore dell’ordine dei canali, LFE mai tagliato",
+    "9 factory presets (Rap vocal, Rap vocal hard esses, Sung vocal, Podcast voice, Mix bus esses…) and your own presets":
+      "9 preset di fabbrica (Rap vocal, Rap vocal hard esses, Sung vocal, Podcast voice, Mix bus esses…) e i tuoi preset",
+    "DELTA: only the cut":
+      "DELTA: solo il taglio",
+    "The help line":
+      "La riga d’aiuto",
+    "DESY 1.0.1 Beta: Windows 10 / 11 (64 bit, WebView2) or Linux (64 bit, glibc 2.28+), VST3":
+      "DESY 1.0.1 Beta: Windows 10 / 11 (64 bit, WebView2) o Linux (64 bit, glibc 2.28+), VST3",
+    "An email at first launch (taken from FCP Factory or PRECISION if you already gave it)":
+      "Un’email al primo avvio (la prende da FCP Factory o PRECISION se l’hai già data)",
+    "Free and open source. Attribution to Feliciano Chiriaco stays visible; the names and logos FCP and DESY are not licensed as trademarks. The VST3 SDK (Steinberg, MIT) and, on Windows, Microsoft WebView2 (Microsoft terms) keep their licences, included in the plug-ins. Donations to MID SIDE APS are voluntary and unlock nothing.":
+      "Gratuito e open source. L’attribuzione a Feliciano Chiriaco resta visibile; i nomi e i loghi FCP e DESY non sono concessi in licenza come marchi. Il VST3 SDK (Steinberg, MIT) e, su Windows, Microsoft WebView2 (termini Microsoft) mantengono le loro licenze, incluse nei plug-in. Le donazioni a MID SIDE APS sono volontarie e non sbloccano niente.",
+    "Every control, why an ess lisps, T Guard, meters, SCOPE, presets, multichannel, DAWs and recipes":
+      "Ogni comando, perché la s scialenga, T Guard, misuratori, SCOPE, preset, multicanale, DAW e ricette",
+    "DESY page":
+      "Pagina di DESY",
+    "DESY · Manual (English)":
+      "DESY · Manuale (inglese)",
+    "DESY · Quick guide (English)":
+      "DESY · Guida rapida (inglese)",
+    "FCP DESY 1.0: a new de-esser plug-in":
+      "FCP DESY 1.0: un nuovo de-esser",
+    "DESY is a new AU / VST3 plug-in: a de-esser for vocals that turns down esses that are too loud without making them lisp and without eating the t's. It recognises every ess 8 ms ahead, brings it to a target level relative to the voice and lowers it as a whole, like a fader; T Guard protects t, k and p, Delta plays only what it removes. Multichannel up to 7.1.4. Mac, Windows and Linux (Beta). Manual and quick guide in English and Italian.":
+      "DESY è un nuovo plug-in AU / VST3: un de-esser per la voce che abbassa le esse troppo forti senza renderle scialenghe e senza mangiare le t. Riconosce ogni esse con 8 ms di anticipo, la porta a un livello obiettivo rispetto alla voce e la abbassa tutta insieme, come un fader; T Guard protegge t, k e p, Delta fa sentire solo quello che toglie. Multicanale fino al 7.1.4. Mac, Windows e Linux (Beta). Manuale e guida rapida in inglese e italiano.",
+    "New: FCP DESY 1.0":
+      "Novità: FCP DESY 1.0",
+    "A new free plug-in, AU and VST3: a de-esser for vocals that tames the esses without a lisp and without eating the t's, with a target level, T Guard, Delta and multichannel up to 7.1.4. Download it from the site or from FCP Factory.":
+      "Un nuovo plug-in gratuito, AU e VST3: un de-esser per la voce che doma le esse senza renderle scialenghe e senza mangiare le t, con livello obiettivo, T Guard, Delta e il multicanale fino al 7.1.4. Scaricalo dal sito o da FCP Factory.",
+    "Discover DESY":
+      "Scopri DESY",
+    "Download 1.0.1 for Apple Silicon Mac (macOS 11+) · .pkg with AU / VST3 and FCP Factory · 88 MB":
+      "Scarica la 1.0.1 per Mac Apple Silicon (macOS 11+) · .pkg con AU / VST3 e FCP Factory · 88 MB",
+    "Download 1.0.1 for Intel Mac (macOS 11+) · .pkg with AU / VST3 and FCP Factory · 94 MB":
+      "Scarica la 1.0.1 per Mac Intel (macOS 11+) · .pkg con AU / VST3 e FCP Factory · 94 MB",
+    "Download 1.0.1 Beta for Windows 10 / 11 · setup with VST3 and FCP Factory · 83 MB":
+      "Scarica la 1.0.1 Beta per Windows 10 / 11 · setup con VST3 e FCP Factory · 83 MB",
+    "Download 1.0.1 Beta for Linux (64 bit) · .tar.gz with VST3, install.sh and FCP Factory · 108 MB":
+      "Scarica la 1.0.1 Beta per Linux (64 bit) · .tar.gz con VST3, install.sh e FCP Factory · 108 MB",
     'AU · VST3 plug-in':
       'Plug-in AU · VST3',
     'FCP Factory is here': 'È arrivata FCP Factory',
@@ -631,7 +638,7 @@
   };
   /* nomi, termini tecnici e valori che restano uguali (cosi' FL.missing() non li segnala) */
   const KEEP = ['Factory', 'Feliciano Chiriaco Plugins', 'GitHub', 'felicianochiriaco.it', 'felicianochiriaco.it ↗', 'VIXER', 'FLUID', 'FLUID Standalone', 'FLUID Standalone beta',
-    'FCP TouchR Bridge', 'FCP TouchR Bridge beta', 'TouchR Bridge', 'FCP PRECISION', 'PRECISION', 'PRECISION 1.5', 'FCP HOMER', 'HOMER', '📄 HOMER · Manuale (italiano)', '📄 HOMER · Guida rapida (italiano)', 'FCP SATH', 'SATH', 'SATH 1.0', '📄 SATH · Manuale (italiano)', '📄 SATH · Guida rapida (italiano)', 'FCP NASTRO', 'NASTRO', 'NASTRO 1.0', 'NASTRO SCOPE · STEREO', '📄 NASTRO · Manuale (italiano)', '📄 NASTRO · Guida rapida (italiano)', 'FCP SISSY', 'SISSY', 'SISSY 1.0', 'SISSY SCOPE', '📄 SISSY · Manuale (italiano)', '📄 SISSY · Guida rapida (italiano)', 'FCP NAVATA', 'NAVATA', 'NAVATA 1.0', 'SPECTRAL', '📄 NAVATA · Manuale (italiano)', '📄 NAVATA · Guida rapida (italiano)', 'VIRTUAL DAC', 'FCP Factory', 'FCP Remote', 'SMOKE', 'SHAPEZ', 'HUMAN', 'DHRON', 'BODY',
+    'FCP TouchR Bridge', 'FCP TouchR Bridge beta', 'TouchR Bridge', 'FCP PRECISION', 'PRECISION', 'PRECISION 1.5', 'FCP HOMER', 'HOMER', '📄 HOMER · Manuale (italiano)', '📄 HOMER · Guida rapida (italiano)', 'FCP SATH', 'SATH', 'SATH 1.0', '📄 SATH · Manuale (italiano)', '📄 SATH · Guida rapida (italiano)', 'FCP NASTRO', 'NASTRO', 'NASTRO 1.0', 'NASTRO SCOPE · STEREO', '📄 NASTRO · Manuale (italiano)', '📄 NASTRO · Guida rapida (italiano)', 'FCP DESY', 'DESY', 'DESY 1.0', 'DESY SCOPE', '📄 DESY · Manuale (italiano)', '📄 DESY · Guida rapida (italiano)', 'FCP NAVATA', 'NAVATA', 'NAVATA 1.0', 'SPECTRAL', '📄 NAVATA · Manuale (italiano)', '📄 NAVATA · Guida rapida (italiano)', 'VIRTUAL DAC', 'FCP Factory', 'FCP Remote', 'SMOKE', 'SHAPEZ', 'HUMAN', 'DHRON', 'BODY',
     'Mac', 'Windows', 'Linux', 'PDF', 'English', 'Italiano', 'Tour', 'Mapping', 'Crossings', 'Master EQ', 'GNU AGPL-3.0', 'REAPER 7', 'REAPER + X-Touch', 'Voice protection', 'Passive EQ with RTA', 'Classic clipper',
     'BODY · HUMAN · SHAPEZ · DHRON', 'SMOKE, SHAPEZ, HUMAN, DHRON, BODY', 'On, Solo, lock, P, Level, Blend', 'MIDI Map, Push, OSC, TouchOSC, Ableton, Max, Pure Data, TouchDesigner',
     'Passive EQ, colour comp, Glue, multiband, de-esser, saturation, transients, stereo, clipper, limiter', 'Arp, audio trigger, key zones',
@@ -648,6 +655,7 @@
     [/^(\d+) closed message\(s\) on this computer\.$/, '$1 messaggi chiusi su questo computer.'],
     [/^Always up to date: the interface loads from felicianochiriaco\.it( — now offline, using the copy inside the app\.|\.)( Shell (\S+), API (\S+)\.)?$/,
       (m, a, b, v, api) => 'Sempre aggiornata: l’interfaccia arriva da felicianochiriaco.it' + (a.length > 1 ? ' — ora offline, uso la copia dentro l’app.' : '.') + (b ? ' Guscio ' + v + ', API ' + api + '.' : '')],
+    [/^Supporter of (.+)$/, 'Sostenitore di $1'],
     [/^Installed (.+)$/, 'Installato $1'], [/^Your page · (.+)$/, 'La tua pagina · $1'], [/^Go to (.+)$/, 'Vai a $1'], [/^For (.+)$/, 'Per $1'],
     [/^(\d+) docs?$/, (m, n) => n + (n === '1' ? ' documento' : ' documenti')], [/^(\d+) videos?$/, '$1 video'], [/^(\d+) patch(es)?$/, '$1 patch'],
     [/^(.+) · Coming soon$/, (m, a) => (IT[a] || a) + ' · In arrivo'],

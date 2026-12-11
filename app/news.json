@@ -2,15 +2,21 @@
  "items": [
   {
    "date": "2026-12-11",
+   "title": "FCP DESY 1.0.1: a new name for the de-esser",
+   "text": "The de-esser for vocals is now called DESY, thanks to the person who pointed it out. With 1.0.1, projects you already saved open with the same settings and the installer removes the previous version. Donations and supporters stay valid.",
+   "url": "https://felicianochiriaco.it/software-desy.html"
+  },
+  {
+   "date": "2026-12-11",
    "title": "FCP NAVATA 1.0: a new reverb plug-in, with an app to measure spaces",
    "text": "NAVATA is a new AU / VST3 plug-in: a convolution and algorithmic reverb. 34 rooms rebuilt by NAVATA, your own measurements and any audio file as a space; nine algorithmic types with eleven MACHINES; HYBRID, tape ECHO and SPECTRAL with freeze and shimmer; zero latency, up to 7.1.4 and Ambisonics. With the NAVATA app you measure real spaces with your speakers and microphones. Mac, Windows and Linux (Beta). Manual and quick guide in English and Italian.",
    "url": "https://felicianochiriaco.it/software-navata.html"
   },
   {
    "date": "2026-12-10",
-   "title": "FCP SISSY 1.0: a new de-esser plug-in",
-   "text": "SISSY is a new AU / VST3 plug-in: a de-esser for vocals that turns down esses that are too loud without making them lisp and without eating the t's. It recognises every ess 8 ms ahead, brings it to a target level relative to the voice and lowers it as a whole, like a fader; T Guard protects t, k and p, Delta plays only what it removes. Multichannel up to 7.1.4. Mac, Windows and Linux (Beta). Manual and quick guide in English and Italian.",
-   "url": "https://felicianochiriaco.it/software-sissy.html"
+   "title": "FCP DESY 1.0: a new de-esser plug-in",
+   "text": "DESY is a new AU / VST3 plug-in: a de-esser for vocals that turns down esses that are too loud without making them lisp and without eating the t's. It recognises every ess 8 ms ahead, brings it to a target level relative to the voice and lowers it as a whole, like a fader; T Guard protects t, k and p, Delta plays only what it removes. Multichannel up to 7.1.4. Mac, Windows and Linux (Beta). Manual and quick guide in English and Italian.",
+   "url": "https://felicianochiriaco.it/software-desy.html"
   },
   {
    "date": "2026-12-10",

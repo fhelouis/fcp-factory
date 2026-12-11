@@ -93,7 +93,7 @@ header{flex-wrap:wrap;row-gap:10px}nav{flex-wrap:wrap;min-width:0}main{min-width
 [data-id="sath"],[data-detail="sath"],[data-brand="sath"],.grp.sath{--b1:#FFB347;--b2:#E8552B;--bn0:#1c120b;--bn1:#3e1c10;--bink:#2B1D14}
 [data-id="nastro"],[data-detail="nastro"],[data-brand="nastro"],.grp.nastro{--b1:#F2A23A;--b2:#C8693A;--bn0:#16171B;--bn1:#2e2017;--bink:#16171B}
 [data-id="navata"],[data-detail="navata"],[data-brand="navata"],.grp.navata{--b1:#E8A935;--b2:#2FA89B;--bn0:#121315;--bn1:#10292a;--bink:#121315}
-[data-id="sissy"],[data-detail="sissy"],[data-brand="sissy"],.grp.sissy{--b1:#F4A9C8;--b2:#9ED3F2;--bm:#C9B6EE;--bn0:#2a2038;--bn1:#4d3150;--bink:#3D2E4F}
+[data-id="sissy"],[data-detail="sissy"],[data-brand="sissy"],[data-brand="desy"],.grp.sissy{--b1:#F4A9C8;--b2:#9ED3F2;--bm:#C9B6EE;--bn0:#2a2038;--bn1:#4d3150;--bink:#3D2E4F}
 [data-id="virtualdac"],[data-detail="virtualdac"],[data-brand="virtualdac"],.grp.virtualdac{--b1:#2FA89B;--b2:#E8A935;--bn0:#141112;--bn1:#14302c;--bink:#141112}
 :is([data-id],[data-detail],[data-brand]){--bg2:linear-gradient(100deg,var(--b1),var(--bm,var(--b1)),var(--b2))}
 /* schede dei software */
@@ -118,7 +118,7 @@ body[data-detail] #detail h2{color:var(--b1)}
 body[data-detail] #detail li::marker{color:var(--b1)}
 body[data-detail] #detail .gal img{border:1px solid color-mix(in srgb,var(--b1) 40%,transparent)}
 /* messaggi di Feliciano: colori del prodotto di cui parlano (data-brand dal link software-<id>.html) */
-.msg:is([data-brand="navata"],[data-brand="vixer"],[data-brand="fluid"],[data-brand="touchr"],[data-brand="precision"],[data-brand="homer"],[data-brand="sath"],[data-brand="nastro"],[data-brand="sissy"],[data-brand="virtualdac"]){position:relative;overflow:hidden;border-color:color-mix(in srgb,var(--b1) 60%,transparent);
+.msg:is([data-brand="navata"],[data-brand="vixer"],[data-brand="fluid"],[data-brand="touchr"],[data-brand="precision"],[data-brand="homer"],[data-brand="sath"],[data-brand="nastro"],[data-brand="sissy"],[data-brand="desy"],[data-brand="virtualdac"]){position:relative;overflow:hidden;border-color:color-mix(in srgb,var(--b1) 60%,transparent);
   background:radial-gradient(60% 140% at 0% 0%,color-mix(in srgb,var(--b1) 20%,transparent),transparent 60%),linear-gradient(110deg,var(--bn0),var(--bn1))}
 .msg[data-brand]:not([data-brand=""])::before{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;background:linear-gradient(180deg,var(--b1),var(--bm,var(--b1)),var(--b2))}
 .msg[data-brand]:not([data-brand=""]) b{color:var(--b1)}

@@ -3,6 +3,20 @@
  "_come": "Messaggi di Feliciano agli utenti. Si modifica questo file e si carica in /www/factory/ (FileZilla). products: vixer, fluid, factory. until: ultimo giorno (AAAA-MM-GG). minVersion/maxVersion: facoltativi. Ogni id si mostra una volta.",
  "messages": [
   {
+   "id": "2026-12-11-desy101",
+   "products": [
+    "factory",
+    "vixer",
+    "fluid",
+    "precision"
+   ],
+   "until": "2027-03-31",
+   "title": "New: FCP DESY 1.0",
+   "text": "A new free plug-in, AU and VST3: a de-esser for vocals that tames the esses without a lisp and without eating the t's, with a target level, T Guard, Delta and multichannel up to 7.1.4. Download it from the site or from FCP Factory.",
+   "url": "https://felicianochiriaco.it/software-desy.html",
+   "button": "Discover DESY"
+  },
+  {
    "id": "2026-12-11-navata10",
    "products": [
     "factory",
@@ -15,20 +29,6 @@
    "text": "A new free plug-in, AU and VST3: a convolution and algorithmic reverb with 34 rooms, eleven MACHINES, HYBRID, ECHO and SPECTRAL, and an app to measure your own spaces. Download it from the site or from FCP Factory.",
    "url": "https://felicianochiriaco.it/software-navata.html",
    "button": "Discover NAVATA"
-  },
-  {
-   "id": "2026-12-10-sissy10",
-   "products": [
-    "factory",
-    "vixer",
-    "fluid",
-    "precision"
-   ],
-   "until": "2027-03-31",
-   "title": "New: FCP SISSY 1.0",
-   "text": "A new free plug-in, AU and VST3: a de-esser for vocals that tames the esses without a lisp and without eating the t's, with a target level, T Guard, Delta and multichannel up to 7.1.4. Download it from the site or from FCP Factory.",
-   "url": "https://felicianochiriaco.it/software-sissy.html",
-   "button": "Discover SISSY"
   },
   {
    "id": "2026-12-10-nastro10",
