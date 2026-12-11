@@ -2,9 +2,202 @@
  "format": 1,
  "_come": "Messaggi di Feliciano agli utenti. Si modifica questo file e si carica in /www/factory/ (FileZilla). products: vixer, fluid, factory. until: ultimo giorno (AAAA-MM-GG). minVersion/maxVersion: facoltativi. Ogni id si mostra una volta.",
  "messages": [
-  { "id": "2026-12-01-factory", "products": ["vixer", "fluid", "factory"], "until": "2027-01-31",
-    "title": "FCP Factory is here",
-    "text": "One free app to download and update all FCP software and patches. Direct downloads from the site stay available.",
-    "url": "https://felicianochiriaco.it/software-factory.html", "button": "Discover FCP Factory" }
+  {
+   "id": "2026-12-11-navata10",
+   "products": [
+    "factory",
+    "vixer",
+    "fluid",
+    "precision"
+   ],
+   "until": "2027-03-31",
+   "title": "New: FCP NAVATA 1.0",
+   "text": "A new free plug-in, AU and VST3: a convolution and algorithmic reverb with 34 rooms, eleven MACHINES, HYBRID, ECHO and SPECTRAL, and an app to measure your own spaces. Download it from the site or from FCP Factory.",
+   "url": "https://felicianochiriaco.it/software-navata.html",
+   "button": "Discover NAVATA"
+  },
+  {
+   "id": "2026-12-10-sissy10",
+   "products": [
+    "factory",
+    "vixer",
+    "fluid",
+    "precision"
+   ],
+   "until": "2027-03-31",
+   "title": "New: FCP SISSY 1.0",
+   "text": "A new free plug-in, AU and VST3: a de-esser for vocals that tames the esses without a lisp and without eating the t's, with a target level, T Guard, Delta and multichannel up to 7.1.4. Download it from the site or from FCP Factory.",
+   "url": "https://felicianochiriaco.it/software-sissy.html",
+   "button": "Discover SISSY"
+  },
+  {
+   "id": "2026-12-10-nastro10",
+   "products": [
+    "factory",
+    "vixer",
+    "fluid",
+    "precision"
+   ],
+   "until": "2027-03-31",
+   "title": "New: FCP NASTRO 1.0",
+   "text": "A new free plug-in, AU and VST3: a tape machine with seven calibrated machines, Drive, Bias, wow & flutter, a console EQ and a compressor before or after the tape, and multichannel up to 7.1.4. Download it from the site or from FCP Factory.",
+   "url": "https://felicianochiriaco.it/software-nastro.html",
+   "button": "Discover NASTRO"
+  },
+  {
+   "id": "2026-12-10-sath10",
+   "products": [
+    "factory",
+    "vixer",
+    "fluid",
+    "precision"
+   ],
+   "until": "2027-03-31",
+   "title": "New: FCP SATH 1.0",
+   "text": "A new free plug-in, AU and VST3, for vocals: it saturates only the body of the voice (200-250 Hz), in parallel and at the same loudness, with five curves, Ride, clean esses and A/B at the same volume. Download it from the site or from FCP Factory.",
+   "url": "https://felicianochiriaco.it/software-sath.html",
+   "button": "Discover SATH"
+  },
+  {
+   "id": "2026-12-09-homer10",
+   "products": [
+    "factory",
+    "vixer",
+    "fluid",
+    "precision"
+   ],
+   "until": "2027-03-31",
+   "title": "New: FCP HOMER 1.0",
+   "text": "A new free plug-in, AU and VST3: a psychoacoustic processor for bass, presence, air and stereo width, with protected esses and voice, adaptive bands, A/B at the same volume and multichannel up to 7.1.4. Download it from the site or from FCP Factory.",
+   "url": "https://felicianochiriaco.it/software-homer.html",
+   "button": "Discover HOMER"
+  },
+  {
+   "id": "2026-12-09-precision16-update",
+   "products": [
+    "precision"
+   ],
+   "maxVersion": "1.5.99",
+   "until": "2027-03-31",
+   "title": "FCP PRECISION 1.6 is out",
+   "text": "Free update. New in 1.6: multichannel mastering up to 7.1.4 with per-channel views, every module duplicable up to 3 times, new Input and M/S EQ modules, an 8-band Passive EQ, and the PRECISION Suite: each module, a complete Meter and six visualizers as separate AU / VST3 plug-ins, all included in the download. New manual in English and Italian with video. Download it and install it over this version: your settings stay.",
+   "url": "https://felicianochiriaco.it/software-precision.html#download",
+   "button": "Download PRECISION 1.6"
+  },
+  {
+   "id": "2026-12-09-precision16",
+   "products": [
+    "factory",
+    "vixer",
+    "fluid"
+   ],
+   "until": "2027-03-31",
+   "title": "FCP PRECISION 1.6 and the PRECISION Suite",
+   "text": "Mastering up to 7.1.4, duplicable modules and the new PRECISION Suite: Saturator, Glue Compressor, Limiter, Meter and every other module as separate AU / VST3 plug-ins, all included in the PRECISION download. Free, from the site or from FCP Factory.",
+   "url": "https://felicianochiriaco.it/software-precision.html#download",
+   "button": "Download PRECISION 1.6"
+  },
+  {
+   "id": "2026-12-04-precision150-push",
+   "products": [
+    "factory",
+    "vixer",
+    "fluid",
+    "precision"
+   ],
+   "until": "2027-02-02",
+   "title": "FCP PRECISION 1.5: now with Ableton Push control",
+   "text": "PRECISION 1.5.0 now shows every module on Ableton Push and on other hardware controllers: a page selector and eight knobs that follow the module you choose. Also fixed: two knobs that were hidden under the panel in small windows. Download it again and reinstall it (Mac, Windows and Linux). Your settings stay. Manual in English and Italian updated.",
+   "url": "https://felicianochiriaco.it/software-precision.html#download",
+   "button": "Download PRECISION",
+   "maxVersion": "1.5.0"
+  },
+  {
+   "id": "2026-12-04-precision150-audio",
+   "products": [
+    "factory",
+    "precision"
+   ],
+   "until": "2027-01-15",
+   "title": "FCP PRECISION 1.5: download it again",
+   "text": "New in version 1.5.0: choose the audio output of the app (on Windows also ASIO drivers), the top bar fits any window and the assistant hints are translated. If you installed PRECISION on or before 4 December, download it again and reinstall it (Mac, Windows and Linux). Your settings stay.",
+   "url": "https://felicianochiriaco.it/software-precision.html#download",
+   "button": "Download PRECISION",
+   "maxVersion": "1.5.0"
+  },
+  {
+   "id": "2026-12-04-precision-win-linux",
+   "products": [
+    "factory",
+    "vixer",
+    "fluid",
+    "precision"
+   ],
+   "until": "2027-02-02",
+   "title": "FCP PRECISION is now on Windows and Linux (Beta)",
+   "text": "The mastering app and the VST3 plug-in now run on Windows 10 / 11 and Linux too, besides macOS, as a Beta. Free, from the site or from FCP Factory.",
+   "url": "https://felicianochiriaco.it/software-precision.html#download",
+   "button": "Download PRECISION"
+  },
+  {
+   "id": "2026-12-04-precision15",
+   "products": [
+    "factory",
+    "vixer",
+    "fluid"
+   ],
+   "until": "2027-02-02",
+   "title": "FCP PRECISION 1.5 is out",
+   "text": "Mastering for macOS, app and AU / VST3 plug-ins: 11 studio modules and an assistant that keeps the low end clean and the voice steady. Free, from the site or from FCP Factory.",
+   "url": "https://felicianochiriaco.it/software-precision.html",
+   "button": "Discover PRECISION"
+  },
+  {
+   "id": "2026-12-03-vixer24-old",
+   "products": [
+    "vixer"
+   ],
+   "maxVersion": "2.3.99",
+   "until": "2027-03-31",
+   "title": "VIXER 2.4 is out",
+   "text": "A new free version of VIXER is ready: FCP Remote from your phone or tablet, OSC on 6 ports, macro pages and FLUID 1.0 inside. Download it now: your version keeps working.",
+   "url": "https://felicianochiriaco.it/software-vixer.html",
+   "button": "Download VIXER 2.4"
+  },
+  {
+   "id": "2026-12-03-fluid10-old",
+   "products": [
+    "fluid"
+   ],
+   "maxVersion": "0.99.99",
+   "until": "2027-03-31",
+   "title": "FLUID 1.0 is out",
+   "text": "The first full version of FLUID Standalone is ready: SMOKE, SHAPEZ, HUMAN, DHRON and BODY, alone or together. Download it now: your version keeps working.",
+   "url": "https://felicianochiriaco.it/software-fluid.html",
+   "button": "Download FLUID 1.0"
+  },
+  {
+   "id": "2026-12-03-vixer24",
+   "products": [
+    "factory"
+   ],
+   "until": "2027-02-28",
+   "title": "VIXER 2.4 is out",
+   "text": "Free update with FCP Remote, OSC on 6 ports, macro pages and FLUID 1.0 inside. Download it from the site or from FCP Factory.",
+   "url": "https://felicianochiriaco.it/software-vixer.html",
+   "button": "Get VIXER 2.4"
+  },
+  {
+   "id": "2026-12-01-factory",
+   "products": [
+    "vixer",
+    "fluid"
+   ],
+   "until": "2027-01-31",
+   "title": "FCP Factory is here",
+   "text": "One free app to download and update all FCP software and patches. Direct downloads from the site stay available.",
+   "url": "https://felicianochiriaco.it/software-factory.html",
+   "button": "Discover FCP Factory"
+  }
  ]
 }

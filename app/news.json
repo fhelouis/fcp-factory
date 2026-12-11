@@ -1,7 +1,88 @@
 {
-  "items": [
-    { "date": "2026-12-01", "title": "FCP Factory prototype", "text": "One free app to find, download and update all Feliciano Chiriaco Plugins software. Direct downloads from the site stay available.", "url": "https://felicianochiriaco.it/software.html" },
-    { "date": "2026-12-01", "title": "VIXER 2.4 in development", "text": "Virtual Camera, OSC on up to 6 ports, macro pages, MIDI Program Change and FLUID 1.9.1 inside VIXER.", "url": "https://felicianochiriaco.it/software-vixer.html" },
-    { "date": "2026-12-01", "title": "FLUID Standalone beta", "text": "The FLUID light synth as an app of its own. Included with VIXER, or on its own with a 10 € donation.", "url": "https://felicianochiriaco.it/software-fluid.html" }
-  ]
+ "items": [
+  {
+   "date": "2026-12-11",
+   "title": "FCP NAVATA 1.0: a new reverb plug-in, with an app to measure spaces",
+   "text": "NAVATA is a new AU / VST3 plug-in: a convolution and algorithmic reverb. 34 rooms rebuilt by NAVATA, your own measurements and any audio file as a space; nine algorithmic types with eleven MACHINES; HYBRID, tape ECHO and SPECTRAL with freeze and shimmer; zero latency, up to 7.1.4 and Ambisonics. With the NAVATA app you measure real spaces with your speakers and microphones. Mac, Windows and Linux (Beta). Manual and quick guide in English and Italian.",
+   "url": "https://felicianochiriaco.it/software-navata.html"
+  },
+  {
+   "date": "2026-12-10",
+   "title": "FCP SISSY 1.0: a new de-esser plug-in",
+   "text": "SISSY is a new AU / VST3 plug-in: a de-esser for vocals that turns down esses that are too loud without making them lisp and without eating the t's. It recognises every ess 8 ms ahead, brings it to a target level relative to the voice and lowers it as a whole, like a fader; T Guard protects t, k and p, Delta plays only what it removes. Multichannel up to 7.1.4. Mac, Windows and Linux (Beta). Manual and quick guide in English and Italian.",
+   "url": "https://felicianochiriaco.it/software-sissy.html"
+  },
+  {
+   "date": "2026-12-10",
+   "title": "FCP NASTRO 1.0: a new tape machine plug-in",
+   "text": "NASTRO is a new AU / VST3 plug-in: a tape machine with the console around it. Seven machines calibrated on measurements of real recorders, from a mastering 2-track to a cassette, with Drive, Bias, wow & flutter and hiss, SOURCE/TAPE Mix with Auto Gain, a console EQ and a compressor before or after the tape, multichannel up to 7.1.4. Mac, Windows and Linux (Beta). Manual and quick guide in English and Italian.",
+   "url": "https://felicianochiriaco.it/software-nastro.html"
+  },
+  {
+   "date": "2026-12-10",
+   "title": "FCP SATH 1.0: a new vocal saturator plug-in",
+   "text": "SATH is a new AU / VST3 plug-in for vocals: it saturates only the body zone (200-250 Hz, adjustable), blends it in parallel and gives the voice back at the same loudness, fuller and warmer, without dirtying presence and esses. Five curves at 4x, Ride for the same saturation on soft and loud phrases, Match and Delta for A/B, multichannel up to 7.1.4. Mac, Windows and Linux (Beta). Manual and quick guide in English and Italian.",
+   "url": "https://felicianochiriaco.it/software-sath.html"
+  },
+  {
+   "date": "2026-12-09",
+   "title": "FCP HOMER 1.0: a new psychoacoustic plug-in",
+   "text": "HOMER is a new AU / VST3 plug-in: a psychoacoustic processor that lets you hear better what stays masked in the mix. With a few knobs it brings out the low end, moves detail forward, adds air and widens the stereo image, like the classic hardware enhancers, but with protected esses and voice, ISO 226 adaptive bands, loudness-matched A/B and multichannel up to 7.1.4. Mac, Windows and Linux (Beta). Manual and quick guide in English and Italian.",
+   "url": "https://felicianochiriaco.it/software-homer.html"
+  },
+  {
+   "date": "2026-12-09",
+   "title": "FCP PRECISION 1.6 and the PRECISION Suite",
+   "text": "PRECISION 1.6 masters in mono, stereo and multichannel up to 7.1.4, with a view for every channel, new Input and M/S EQ modules, an 8-band Passive EQ and up to 3 instances of the optional modules. The new PRECISION Suite turns every module into a separate AU / VST3 plug-in (Saturator, Glue Compressor, Limiter…), plus PRECISION Meter and six visualizers, all included in the download (on Linux the 13 modules). New manual, quick guide and video in English and Italian. Windows and Linux get 1.6.0 too, as a Beta.",
+   "url": "https://felicianochiriaco.it/software-precision.html"
+  },
+  {
+   "date": "2026-12-04",
+   "title": "FCP PRECISION 1.5: Ableton Push control",
+   "text": "Every module of PRECISION is now on Ableton Push and on other hardware controllers: the plug-in has controller pages (Input, EQ, M/S, Dynamics, De-esser, Saturation, Clipper, Glue, Passive EQ, Color, Limiter…) and eight knobs that follow the selected page, with real names and values. Also fixed two hidden knobs in small windows. Manual updated, chapter 28.",
+   "url": "https://felicianochiriaco.it/software-precision.html"
+  },
+  {
+   "date": "2026-12-04",
+   "title": "FCP PRECISION on Windows and Linux (Beta)",
+   "text": "PRECISION 1.5 now runs on Windows 10 / 11 and Linux too, as a Beta: the mastering app with the same 11 modules and the assistant, and the VST3 plug-in (full window on Windows, DAW controls on Linux). Setup for Windows and archive for Linux, each with FCP Factory inside.",
+   "url": "https://felicianochiriaco.it/software-precision.html"
+  },
+  {
+   "date": "2026-12-04",
+   "title": "FCP PRECISION 1.5 is out",
+   "text": "Mastering for macOS, app and AU / VST3 plug-ins: 11 studio modules (passive EQ with RTA, colour comp, Glue, de-esser, saturation, transients, clipper…), an assistant that uses only what the track needs and keeps the low end clean and the sibilants intact, voice protection. Manual in English and Italian. Free and open source.",
+   "url": "https://felicianochiriaco.it/software-precision.html"
+  },
+  {
+   "date": "2026-12-03",
+   "title": "VIXER 2.4 is out",
+   "text": "Free for everyone on Mac, Windows and Linux: FCP Remote from your phone or tablet, OSC on up to 6 ports, macro pages, MIDI Program Change and FLUID 1.0 inside, with SMOKE, SHAPEZ, HUMAN, DHRON and BODY.",
+   "url": "https://felicianochiriaco.it/software-vixer.html"
+  },
+  {
+   "date": "2026-12-03",
+   "title": "FLUID 1.0 standalone is out",
+   "text": "The FLUID synthesizer of light, shapes, figures and sound as an app of its own: SMOKE, SHAPEZ, HUMAN, DHRON and BODY, alone or together. Mac, Windows and Linux. Included in VIXER.",
+   "url": "https://felicianochiriaco.it/software-fluid.html"
+  },
+  {
+   "date": "2026-12-01",
+   "title": "FCP TouchR Bridge beta",
+   "text": "REAPER and Behringer X-Touch as one control surface: faders that stay put, plug-ins on the knobs, folders and VCAs. Free installer for Mac, Windows and Linux, with the guide.",
+   "url": "https://felicianochiriaco.it/software-touchr.html"
+  },
+  {
+   "date": "2026-12-01",
+   "title": "FCP Factory prototype",
+   "text": "One free app to find, download and update all Feliciano Chiriaco Plugins software. Direct downloads from the site stay available.",
+   "url": "https://felicianochiriaco.it/software.html"
+  },
+  {
+   "date": "2026-12-01",
+   "title": "FLUID Standalone beta",
+   "text": "The FLUID light synth as an app of its own. Included with VIXER, or on its own.",
+   "url": "https://felicianochiriaco.it/software-fluid.html"
+  }
+ ]
 }

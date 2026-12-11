@@ -2,8 +2,8 @@
 <html lang="en"><head><meta charset="utf-8">
 <!-- FCP Factory · interfaccia. Pubblicata su https://felicianochiriaco.it/factory/ (si aggiorna in remoto con FileZilla) e inclusa
      nell'app come copia offline. Sorgente unica: VIXER/FCP-FACTORY-app/app/ (copiata sul sito con scripts/sync-sito.py). -->
-<meta name="fcp-factory-ui" content="2026-12-01b">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'none'">
+<meta name="fcp-factory-ui" content="2026-12-03b">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://felicianochiriaco.it; connect-src 'none'">
 <title>FCP Factory</title><link rel="stylesheet" href="style.css"></head>
 <body>
 <header>
@@ -12,7 +12,8 @@
     <svg class="mark" viewBox="-2 -2 540 226" aria-label="FCP"><defs><mask id="fxm" maskUnits="userSpaceOnUse" x="-40" y="-40" width="620" height="300"><rect x="-40" y="-40" width="620" height="300" fill="#fff"/><rect x="-40" y="95" width="620" height="11" fill="#000"/></mask></defs><g mask="url(#fxm)" fill="none" stroke="#E8A935" stroke-width="44"><path d="M22 200V22H140M22 108H120"/><path d="M152.2 42A78 78 0 1 0 152.2 158" transform="translate(168 0)"/><path d="M22 200V22H92A43 43 0 0 1 92 108H22" transform="translate(360 0)"/></g></svg>
     <div class="name"><b>Factory</b><small>Feliciano Chiriaco Plugins</small></div>
   </div>
-  <nav><button data-v="soft" class="on">Software</button><button data-v="patches">Patches</button><button data-v="docs">Documentation</button><button data-v="github">GitHub</button><button data-v="news">News</button></nav>
+  <nav><button data-v="soft" class="on">Software</button><button data-v="patches">Patches</button><button data-v="docs">Documentation</button><button data-v="tuts">Tutorials</button><button data-v="github">GitHub</button><button data-v="news">News</button><button data-v="settings">Settings</button></nav>
+  <div class="hacts"><button class="ghost spotb" id="spotBtn" title="Search everything (⌘K / Ctrl+K)">⌕ Search <kbd>⌘K</kbd></button><button class="site" id="siteBtn" title="Open felicianochiriaco.it in your browser">felicianochiriaco.it ↗</button></div>
   <div id="acct" class="acct"></div>
 </header>
 <div id="offline" class="offline" hidden>Offline copy: news and the latest software list will update when you are online.</div>
@@ -20,9 +21,12 @@
 <main>
   <section id="login" class="login" hidden>
     <h1>Sign in with your email</h1>
-    <p>Use the email of your download or of your donation. No password: FCP Factory only reads your supporter status. You can also use it without signing in.</p>
-    <form id="loginF" novalidate><input id="email" type="email" placeholder="you@example.com" autocomplete="email" required><button type="submit">Continue</button><button type="button" id="skip" class="ghost">Not now</button></form>
+    <!-- 03/12/2026 (decisione dell'utente): l'email e' obbligatoria per ogni software FCP; niente "Not now" -->
+    <p>Every FCP software needs your email. Use the email of your download or of your donation. No password: FCP Factory registers this computer and reads your supporter status.</p>
+    <form id="loginF" novalidate><input id="email" type="email" placeholder="you@example.com" autocomplete="email" required><button type="submit">Continue</button></form>
     <div id="loginErr" class="err"></div>
+    <p class="lnote">Your email is registered by Feliciano Chiriaco Plugins and added to the FCP mailing list (new versions and news). You can unsubscribe at any time with the link at the bottom of every email. No internet now? Sign in anyway: the email is sent at the next start.</p>
+    <p class="lnote"><label>Language <select id="loginLang"><option value="en">English</option><option value="it">Italiano</option></select></label></p>
   </section>
   <section id="soft" class="view">
     <h1 id="mine" class="mine" hidden></h1>
@@ -31,6 +35,7 @@
     <h2>Coming soon</h2><div id="coming" class="grid coming"></div>
     <p class="foot">Every download is also available directly from <a href="#" id="siteA">felicianochiriaco.it</a>. VIXER and FLUID are free: donations go to MID SIDE APS and unlock nothing.</p>
   </section>
+  <section id="detail" class="view" hidden><button class="ghost back" id="dBack">← All software</button><div id="dBody"></div></section>
   <section id="patches" class="view" hidden>
     <h2>Patches</h2>
     <p class="intro">Ready patches and layouts for Ableton Live and Push, Max, Pure Data, TouchDesigner and TouchOSC. FCP Factory downloads them itself and checks every file (SHA-256), so Windows does not block them. They go to <b>Downloads › FCP Patches</b>. The same files are inside VIXER and FLUID (menu Patches).</p>
@@ -38,8 +43,13 @@
   </section>
   <section id="docs" class="view" hidden>
     <h2>Documentation</h2>
-    <p class="intro">Manuals and video tutorials of the FCP software. More videos are coming on YouTube.</p>
+    <p class="intro">Manuals and guides of the FCP software, in English and Italian. The videos are in Tutorials.</p>
     <div id="docL" class="plist"></div>
+  </section>
+  <section id="tuts" class="view" hidden>
+    <h2>Tutorials</h2>
+    <p class="intro">Video tutorials of the FCP software, one per topic, in English and Italian. They are published on YouTube; until then each one is marked Coming soon.</p>
+    <div id="tutL" class="plist"></div>
   </section>
   <section id="github" class="view" hidden>
     <h2>GitHub</h2>
@@ -48,6 +58,14 @@
     <p><button class="out" id="ghProfile">Open the GitHub profile</button></p>
   </section>
   <section id="news" class="view" hidden><h2>News</h2><div id="newsL" class="news"></div></section>
+  <section id="settings" class="view" hidden>
+    <h2>Settings</h2>
+    <div id="setL" class="plist"></div>
+  </section>
 </main>
+<div id="spot" class="spot" hidden><div class="spotbox" role="dialog" aria-label="Search">
+  <input id="spotQ" type="search" placeholder="Search software, patches, manuals, extensions, news, settings…" autocomplete="off" spellcheck="false">
+  <div id="spotR" class="spotr"></div><div class="spoth">↑↓ choose · Enter open · Esc close</div></div></div>
+<script src="lang.js"></script>
 <script src="factory.js"></script>
 </body></html>

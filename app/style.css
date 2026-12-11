@@ -43,3 +43,84 @@ input{flex:1;background:var(--ink);border:1.5px solid var(--line);color:var(--cr
 .pst{font-style:normal;font-size:12px;color:var(--stone)}.pst.ok{color:#8FCB7A}.pst.bad{color:#E87B5A}
 .grp{font:700 11px Raleway,Helvetica,Arial,sans-serif;letter-spacing:.24em;text-transform:uppercase;margin:18px 0 2px;color:var(--amber)}
 .grp.fluid{background:linear-gradient(90deg,#b79cff,#ff6fa3 55%,#ffd27a);-webkit-background-clip:text;background-clip:text;color:transparent}
+.back{margin-bottom:10px}.dhead{display:flex;gap:18px;align-items:flex-start;margin:6px 0 18px}.dhead h1{margin:0 0 4px}.dhead p{margin:0 0 6px;color:#D8D2CA}.dhead .meta{color:var(--stone);font-size:12px}.dhead .acts{display:flex;gap:8px;margin-top:10px;flex-wrap:wrap}
+.tile.big{width:72px;height:72px;border-radius:16px;font-size:22px;background:linear-gradient(135deg,var(--amber),var(--ember));color:var(--ink);display:grid;place-items:center;font-weight:700;flex:none}
+.gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:10px;margin:8px 0 6px}.gal figure{margin:0;border:1px solid var(--line);border-radius:10px;overflow:hidden;background:#000}.gal img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover}.gal figcaption{font-size:11px;color:var(--stone);padding:5px 8px}
+#detail ul{color:#D8D2CA;line-height:1.6}#detail p{color:#D8D2CA;max-width:820px;line-height:1.6}
+/* 0.3 (02/12/2026): tasto del sito, spotlight (⌘K) e filtri per sezione, tendine nelle Patches e nei documenti, Settings */
+.hacts{display:flex;gap:8px;align-items:center}
+button.site{background:linear-gradient(135deg,var(--amber),var(--ember));color:var(--ink)}
+.spotb{font-weight:500;color:var(--stone)}kbd{font:600 10px ui-monospace,monospace;border:1px solid var(--line);border-radius:4px;padding:1px 4px;margin-left:4px;color:var(--stone)}
+.spot{position:fixed;inset:0;background:rgba(10,8,9,.62);backdrop-filter:blur(3px);display:flex;justify-content:center;align-items:flex-start;padding-top:12vh;z-index:50}
+.spot[hidden]{display:none}.spotbox{width:min(680px,92vw);background:var(--ink);border:1px solid var(--line);border-radius:14px;box-shadow:0 20px 60px rgba(0,0,0,.5);overflow:hidden}
+.spotbox input{width:100%;border:0;border-bottom:1px solid var(--line);border-radius:0;font-size:17px;padding:16px 18px;background:transparent}
+.spotr{max-height:52vh;overflow:auto;padding:6px}.spotr .it{display:flex;gap:12px;align-items:center;padding:9px 12px;border-radius:9px;cursor:pointer}
+.spotr .it.on,.spotr .it:hover{background:#2A2527}.spotr .it b{display:block;font-weight:600}.spotr .it span{display:block;color:var(--stone);font-size:12px}
+.spotr .k{font:700 9px Raleway,Helvetica,Arial,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:var(--amber);min-width:86px}.spotr .none{color:var(--stone);padding:14px}
+.spoth{color:var(--stone);font-size:11px;padding:8px 16px;border-top:1px solid var(--line)}
+.filt{display:block;max-width:420px;width:100%;margin:0 0 14px;padding:8px 12px;font-size:13px}
+details.grpd{border:1px solid var(--line);border-radius:12px;background:#181516;margin-top:10px}
+details.grpd>summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:10px;padding:12px 16px}
+details.grpd>summary::-webkit-details-marker{display:none}details.grpd>summary::before{content:'▸';color:var(--stone);transition:transform .15s}details.grpd[open]>summary::before{transform:rotate(90deg)}
+details.grpd>summary .grp{margin:0}details.grpd>summary small{color:var(--stone);margin-left:auto}
+details.grpd .gbody{display:flex;flex-direction:column;gap:10px;padding:0 12px 12px}
+.grp.human,.grp.shapez,.grp.dhron,.grp.body{color:var(--cream)}.grp.touchr{color:#7FB4E8}
+.hidden-f{display:none!important}
+.prow.flash{border-color:var(--amber);box-shadow:0 0 0 2px rgba(232,169,53,.35)}
+/* 02/12: pulsanti dell'intestazione su una riga anche in finestre strette (1280 px e meno) */
+.hacts button,.acct button,nav button{white-space:nowrap}
+@media (max-width:1400px){header{gap:14px;padding:14px 20px}nav button{padding:7px 9px}.name small{letter-spacing:.18em}.spotb kbd{display:none}}
+@media (max-width:1180px){.name small{display:none}button.site{padding:8px 10px}}
+
+/* 03/12: loghi dei prodotti (icons/*.svg) */
+.card .tile.ic,.card.available .tile.ic,.tile.big.ic{background:none;padding:0;overflow:hidden}.tile.ic img{width:100%;height:100%;display:block}
+/* 03/12/2026: email obbligatoria. Senza accesso si vede solo la schermata di accesso (niente menu, ricerca, messaggi, sezioni) */
+body[data-gate] nav,body[data-gate] .hacts,body[data-gate] #acct,body[data-gate] #msgs,body[data-gate] #spot,body[data-gate] main>section:not(#login){display:none!important}
+.login .lnote{font-size:12px;margin-top:14px}.login select{margin-left:6px}
+/* 04/12/2026: la finestra si riadatta a ogni larghezza (Feliciano: "viene tagliata la grafica a destra"). L'intestazione va a capo
+   invece di allargare la pagina; sotto i 1100 px le voci del menu passano su una seconda riga. Prova: test/tfactory-larghezza.js */
+header{flex-wrap:wrap;row-gap:10px}nav{flex-wrap:wrap;min-width:0}main{min-width:0;box-sizing:border-box}
+#msgs .msg,#msgs .msg>*{min-width:0}
+@media (max-width:1100px){nav{order:3;flex:1 1 100%}.hacts{margin-left:auto}.acct{margin-left:0}}
+/* 10/12/2026: ogni prodotto con il suo brand kit (VIXER/brand/<id>/genera-brand.py), stesso schema dei banner e delle pagine del sito.
+   --b1/--b2 colori del brand, --bn0/--bn1 notte del brand, --bink testo sui pulsanti col gradiente. Senza id noto resta la palette Factory. */
+:root{--b1:var(--amber);--b2:var(--ember);--bn0:var(--ink);--bn1:var(--ink);--bink:var(--ink)}
+[data-id="vixer"],[data-detail="vixer"],[data-brand="vixer"],.grp.vixer{--b1:#E8A935;--b2:#FFF1C9;--bn0:#141112;--bn1:#1D1A1B;--bink:#141112}
+[data-id="fluid"],[data-detail="fluid"],[data-brand="fluid"],.grp.fluid{--b1:#7A3CFF;--b2:#F5A524;--bm:#D0306A;--bn0:#120E18;--bn1:#2a1640;--bink:#fff}
+[data-id="touchr"],[data-detail="touchr"],[data-brand="touchr"],.grp.touchr{--b1:#E8A935;--b2:#C8512E;--bn0:#121314;--bn1:#2C3033;--bink:#121314}
+[data-id="precision"],[data-detail="precision"],[data-brand="precision"],.grp.precision{--b1:#5DB6E8;--b2:#E8A935;--bn0:#0C1013;--bn1:#0f2533;--bink:#0C1013}
+[data-id="homer"],[data-detail="homer"],[data-brand="homer"],.grp.homer{--b1:#D9A441;--b2:#FF7F3A;--bn0:#0E0F11;--bn1:#2b1c10;--bink:#0E0F11}
+[data-id="sath"],[data-detail="sath"],[data-brand="sath"],.grp.sath{--b1:#FFB347;--b2:#E8552B;--bn0:#1c120b;--bn1:#3e1c10;--bink:#2B1D14}
+[data-id="nastro"],[data-detail="nastro"],[data-brand="nastro"],.grp.nastro{--b1:#F2A23A;--b2:#C8693A;--bn0:#16171B;--bn1:#2e2017;--bink:#16171B}
+[data-id="navata"],[data-detail="navata"],[data-brand="navata"],.grp.navata{--b1:#E8A935;--b2:#2FA89B;--bn0:#121315;--bn1:#10292a;--bink:#121315}
+[data-id="sissy"],[data-detail="sissy"],[data-brand="sissy"],.grp.sissy{--b1:#F4A9C8;--b2:#9ED3F2;--bm:#C9B6EE;--bn0:#2a2038;--bn1:#4d3150;--bink:#3D2E4F}
+[data-id="virtualdac"],[data-detail="virtualdac"],[data-brand="virtualdac"],.grp.virtualdac{--b1:#2FA89B;--b2:#E8A935;--bn0:#141112;--bn1:#14302c;--bink:#141112}
+:is([data-id],[data-detail],[data-brand]){--bg2:linear-gradient(100deg,var(--b1),var(--bm,var(--b1)),var(--b2))}
+/* schede dei software */
+.card[data-id]{position:relative;overflow:hidden;border-color:color-mix(in srgb,var(--b1) 45%,var(--line));
+  background:radial-gradient(90% 70% at 0% 0%,color-mix(in srgb,var(--b1) 16%,transparent),transparent 65%),linear-gradient(150deg,var(--bn0),var(--bn1))}
+.card[data-id]::before{content:"";position:absolute;left:0;right:0;top:0;height:3px;background:var(--bg2)}
+.card[data-id]:hover{border-color:var(--b1)}
+.card[data-id] .price{color:var(--b1)}
+.card[data-id] button[data-dl]{background:var(--bg2);color:var(--bink)}
+.card[data-id] button.out{border-color:var(--b1);color:var(--b1)}
+.card[data-id] .tile.ic img{border-radius:11px}
+/* titoli dei gruppi (Patches, Documentation) col gradiente del brand */
+.grp:is(.navata,.vixer,.fluid,.touchr,.precision,.homer,.sath,.nastro,.sissy,.virtualdac){background:linear-gradient(90deg,var(--b1),var(--bm,var(--b1)),var(--b2));-webkit-background-clip:text;background-clip:text;color:transparent}
+/* scheda di dettaglio: intestazione come il pannello delle pagine del sito */
+body[data-detail] .dhead{position:relative;overflow:hidden;padding:22px;border:1px solid color-mix(in srgb,var(--b1) 55%,transparent);border-radius:16px;
+  background:radial-gradient(70% 120% at 0% 0%,color-mix(in srgb,var(--b1) 22%,transparent),transparent 60%),radial-gradient(60% 120% at 100% 100%,color-mix(in srgb,var(--b2) 18%,transparent),transparent 60%),linear-gradient(110deg,var(--bn0),var(--bn1))}
+body[data-detail] .dhead::after{content:"";position:absolute;left:0;right:0;bottom:0;height:3px;background:var(--bg2)}
+body[data-detail] .dhead h1{background:var(--bg2);-webkit-background-clip:text;background-clip:text;color:transparent;display:inline-block}
+body[data-detail] .dhead button[data-dl]{background:var(--bg2);color:var(--bink)}
+body[data-detail] .dhead button.out{border-color:var(--b1);color:var(--b1)}
+body[data-detail] #detail h2{color:var(--b1)}
+body[data-detail] #detail li::marker{color:var(--b1)}
+body[data-detail] #detail .gal img{border:1px solid color-mix(in srgb,var(--b1) 40%,transparent)}
+/* messaggi di Feliciano: colori del prodotto di cui parlano (data-brand dal link software-<id>.html) */
+.msg:is([data-brand="navata"],[data-brand="vixer"],[data-brand="fluid"],[data-brand="touchr"],[data-brand="precision"],[data-brand="homer"],[data-brand="sath"],[data-brand="nastro"],[data-brand="sissy"],[data-brand="virtualdac"]){position:relative;overflow:hidden;border-color:color-mix(in srgb,var(--b1) 60%,transparent);
+  background:radial-gradient(60% 140% at 0% 0%,color-mix(in srgb,var(--b1) 20%,transparent),transparent 60%),linear-gradient(110deg,var(--bn0),var(--bn1))}
+.msg[data-brand]:not([data-brand=""])::before{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;background:linear-gradient(180deg,var(--b1),var(--bm,var(--b1)),var(--b2))}
+.msg[data-brand]:not([data-brand=""]) b{color:var(--b1)}
+.msg[data-brand]:not([data-brand=""]) button[data-url]{background:var(--bg2);color:var(--bink)}
+.card[data-id] .badge.inst{border-color:var(--b1);color:var(--b1)}

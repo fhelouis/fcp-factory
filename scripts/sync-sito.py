@@ -4,7 +4,7 @@
 import os, shutil, hashlib
 H = os.path.dirname(os.path.abspath(__file__)); SRC = os.path.join(H, '..', 'app'); DST = os.path.join(H, '..', '..', 'sito-2.0', 'factory')
 os.makedirs(DST, exist_ok=True)
-for f in ('index.html', 'factory.js', 'style.css', 'catalog.json', 'news.json', 'messages.json'):
+for f in ('index.html', 'lang.js', 'factory.js', 'style.css', 'catalog.json', 'news.json', 'messages.json'):
     shutil.copyfile(os.path.join(SRC, f), os.path.join(DST, f)); print(f'{f:14}', hashlib.md5(open(os.path.join(DST, f), 'rb').read()).hexdigest())
 # niente cache: ogni avvio vede subito la versione nuova; JSON e testi con il tipo giusto
 open(os.path.join(DST, '.htaccess'), 'w').write('''# FCP Factory · interfaccia remota: sempre fresca (le app la ricaricano a ogni avvio)
@@ -17,4 +17,5 @@ open(os.path.join(DST, '.htaccess'), 'w').write('''# FCP Factory · interfaccia 
 AddType application/json .json
 AddDefaultCharset utf-8
 ''')
+shutil.copytree(os.path.join(SRC, 'icons'), os.path.join(DST, 'icons'), dirs_exist_ok=True); print('icons/ ok')
 print('.htaccess ok ->', os.path.normpath(DST))

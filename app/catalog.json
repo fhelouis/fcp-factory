@@ -2,40 +2,965 @@
  "format": 1,
  "products": [
   {
-   "id": "vixer",
-   "name": "VIXER",
-   "tagline": "Audio-reactive live video mixer: layers, effects, mapping, timeline, 4 outputs. FLUID included.",
+   "id": "navata",
+   "name": "FCP NAVATA",
+   "tagline": "Convolution and algorithmic reverb, AU / VST3, with an app to measure real spaces: 34 rooms, nine types, eleven MACHINES, HYBRID, tape ECHO and SPECTRAL, zero latency, up to 7.1.4 and Ambisonics. Mac 1.0.0; Windows and Linux 1.0.0 Beta.",
    "state": "available",
-   "version": "2.3.0",
-   "page": "https://felicianochiriaco.it/software-vixer.html",
-   "price": "30 € · FLUID included",
-   "appName": "FCP-VIXER",
+   "version": "1.0.0",
+   "page": "https://felicianochiriaco.it/software-navata.html",
+   "plugin": true,
    "mac": true,
    "win": true,
-   "linux": true
+   "linux": true,
+   "icon": "icons/navata.svg",
+   "dl": {
+    "mac_arm64": "https://drive.usercontent.google.com/download?id=1H4fHqT9dZPkj80L3UTVzJNNOW56I96NK&export=download&confirm=t",
+    "mac_x64": "https://drive.usercontent.google.com/download?id=18jdTtln4Tob6SAgO9yJdBl1S4a4Y-c02&export=download&confirm=t",
+    "win": "https://drive.usercontent.google.com/download?id=1L82TGasTy_6uvQEqcVoiFHbSvevo_b8T&export=download&confirm=t",
+    "linux": "https://drive.usercontent.google.com/download?id=1atHrmDlwJUmI2wxuCTxkPVSPuF_NJvGy&export=download&confirm=t"
+   },
+   "detail": {
+    "about": [
+     "FCP NAVATA is a reverb with two souls. ROOMS · IR is a zero-latency convolution reverb: 34 spaces measured and rebuilt by NAVATA, from a vocal booth to a cathedral, your own measurements and any audio file dropped on the window. ALGORITHMS is an algorithmic reverb with nine types and eleven MACHINES, the characters of the digital reverbs that made history. HYBRID plays them together.",
+     "With the NAVATA app you measure a real space, a church, a theatre, your own room: it plays a sweep through your speakers, records it with your microphones and computes the impulse response, with a verdict on the quality of the measurement. The MEASURE A SPACE button in the plug-in opens it, and the measurement lands in the room list.",
+     "AU and VST3 plug-in with zero latency, mono, stereo and multichannel up to 7.1.4 and 3rd-order Ambisonics, a 3-band EQ on the sound entering the space, tape ECHO, SPECTRAL (freeze, shimmer, clouds), NAVATA SCOPE, factory presets and memories A B C D. Mac (Apple Silicon and Intel); Windows (VST3 with the full window) and Linux (VST3 with the controls of the DAW), each with the measurement app, as a Beta."
+    ],
+    "features": [
+     "ROOMS · IR: 34 rooms of the NAVATA library in seven families, your measurements, your IR folder and any WAV dropped on the window",
+     "IR Decay from ×0.25 to ×2: the measured room longer or shorter, each band keeping its shape",
+     "ALGORITHMS: Hall, Plate, Room, Chamber, Church, Ambience, Spring, Non-Lin, Reverse",
+     "Eleven MACHINES with the character of classic digital reverbs, and the CLEAN / VINTAGE / LO-FI era on the reverb only",
+     "HYBRID: a measured room and an algorithm together, in parallel or the room inside the algorithm",
+     "NAVATA app: guided measurement with repeated sweeps, EDT, T20, T30, C80 and D50 per band, quality verdict, impulse ready in the plug-in",
+     "EQ on the sound entering the space; the dry is never touched",
+     "Tape ECHO before, inside or after the reverb, NORMAL / PING-PONG / WIDE, free or synced",
+     "SPECTRAL: freeze, per-frequency delays, spray, blur and shimmer, before or after the space",
+     "From mono to 7.1.4 and 3rd-order Ambisonics, no clicks when moving any control, NAVATA SCOPE, presets and A B C D memories"
+    ],
+    "images": [
+     {
+      "src": "https://felicianochiriaco.it/img/navata/navata-window-en.jpg",
+      "caption": "NAVATA 1.0"
+     },
+     {
+      "src": "https://felicianochiriaco.it/img/navata/navata-rooms-en.jpg",
+      "caption": "ROOMS · IR"
+     },
+     {
+      "src": "https://felicianochiriaco.it/img/navata/navata-machines-en.jpg",
+      "caption": "The eleven MACHINES"
+     },
+     {
+      "src": "https://felicianochiriaco.it/img/navata/navata-spectral-en.jpg",
+      "caption": "SPECTRAL"
+     }
+    ],
+    "requirements": [
+     "macOS 11+ (Apple Silicon and Intel), a DAW that loads AU or VST3; to measure: an audio interface, a speaker and one or two microphones",
+     "NAVATA 1.0.0 Beta: Windows 10 / 11 (64 bit, WebView2) or Linux (64 bit, glibc 2.28+), VST3 and measurement app",
+     "An email at first launch (taken from FCP Factory or PRECISION if you already gave it)"
+    ],
+    "license": {
+     "name": "GNU AGPL-3.0",
+     "text": "Free and open source. Attribution to Feliciano Chiriaco stays visible; the names and logos FCP and NAVATA are not licensed as trademarks. The VST3 SDK (Steinberg, MIT), Electron (MIT), miniaudio (MIT-0) and, on Windows, Microsoft WebView2 (Microsoft terms) keep their licences, included in the plug-ins and the app. Donations to MID SIDE APS are voluntary and unlock nothing.",
+     "url": "https://felicianochiriaco.it/go/github"
+    },
+    "links": [
+     {
+      "title": "NAVATA page",
+      "url": "https://felicianochiriaco.it/software-navata.html"
+     },
+     {
+      "title": "Manual (English, PDF)",
+      "url": "https://felicianochiriaco.it/doc/FCP-NAVATA_Manual.pdf"
+     },
+     {
+      "title": "Manuale (italiano, PDF)",
+      "url": "https://felicianochiriaco.it/doc/FCP-NAVATA_Manuale.pdf"
+     },
+     {
+      "title": "Quick guide (English, PDF)",
+      "url": "https://felicianochiriaco.it/doc/FCP-NAVATA_Quick-Guide.pdf"
+     },
+     {
+      "title": "Guida rapida (italiano, PDF)",
+      "url": "https://felicianochiriaco.it/doc/FCP-NAVATA_Guida-Rapida.pdf"
+     },
+     {
+      "title": "Download 1.0.0 for Apple Silicon Mac (macOS 11+) · .pkg with AU / VST3, app and FCP Factory · 188 MB",
+      "url": "https://drive.usercontent.google.com/download?id=1H4fHqT9dZPkj80L3UTVzJNNOW56I96NK&export=download&confirm=t"
+     },
+     {
+      "title": "Download 1.0.0 for Intel Mac (macOS 11+) · .pkg with AU / VST3, app and FCP Factory · 200 MB",
+      "url": "https://drive.usercontent.google.com/download?id=18jdTtln4Tob6SAgO9yJdBl1S4a4Y-c02&export=download&confirm=t"
+     },
+     {
+      "title": "Download 1.0.0 Beta for Windows 10 / 11 · setup with VST3, app and FCP Factory · 165 MB",
+      "url": "https://drive.usercontent.google.com/download?id=1L82TGasTy_6uvQEqcVoiFHbSvevo_b8T&export=download&confirm=t"
+     },
+     {
+      "title": "Download 1.0.0 Beta for Linux (64 bit) · .tar.gz with VST3, app, install.sh and FCP Factory · 217 MB",
+      "url": "https://drive.usercontent.google.com/download?id=1atHrmDlwJUmI2wxuCTxkPVSPuF_NJvGy&export=download&confirm=t"
+     }
+    ]
+   }
   },
   {
-   "id": "fluid",
-   "name": "FLUID Standalone",
-   "tagline": "The FLUID light synth as an app of its own: 4 layers, one output, audio, MIDI and OSC.",
+   "id": "sissy",
+   "name": "FCP SISSY",
+   "tagline": "De-esser for vocals, AU / VST3: tames the esses without a lisp and without eating the t's. Target level, T Guard for t, k and p, the whole ess lowered like a fader, Delta to hear the cut, up to 7.1.4. Mac 1.0.0; Windows and Linux 1.0.0 Beta (VST3).",
    "state": "available",
-   "version": "1.0 beta",
-   "page": "https://felicianochiriaco.it/software-fluid.html",
-   "price": "10 € · included in VIXER",
-   "appName": "FCP-FLUID",
+   "version": "1.0.0",
+   "page": "https://felicianochiriaco.it/software-sissy.html",
+   "plugin": true,
    "mac": true,
    "win": true,
-   "linux": true
+   "linux": true,
+   "icon": "icons/sissy.svg",
+   "dl": {
+    "mac_arm64": "https://drive.usercontent.google.com/download?id=1H7EJfLjgjVn70qddkoV6lHM-0dkSpdds&export=download&confirm=t",
+    "mac_x64": "https://drive.usercontent.google.com/download?id=1kMeCxrt-N6gf9kK7csseu6D9h_blzdV7&export=download&confirm=t",
+    "win": "https://drive.usercontent.google.com/download?id=1CXHVi0pVDxdsu0LR_JO0HR1NnxA8T7uT&export=download&confirm=t",
+    "linux": "https://drive.usercontent.google.com/download?id=1t65U5mNd8Gjkpo4zp1uEVZa1J4LDbZW0&export=download&confirm=t"
+   },
+   "detail": {
+    "about": [
+     "FCP SISSY is a de-esser for vocals: it turns down esses that are too loud and leaves everything else alone. It recognises every ess 8 ms ahead, brings it to a target level relative to the voice and lowers it as a whole, like a fader, so the ess keeps its colour and does not lisp.",
+     "It was born on a rap vocal with very loud esses around 10 kHz: to tame them, classic de-essers turned the s into \"sh\" and ate the t's of \"stare\", \"strano\", \"artisti\". SISSY protects the bursts of t, k and p (T Guard), limits the cut with Range (5 dB, set with listening tests) and with Delta lets you hear only what it removes.",
+     "AU and VST3 plug-in with 12 ms of latency (lookahead), mono, stereo and multichannel up to 16 channels (5.1, 7.1, 7.1.4) with the input and output channel order, the SISSY SCOPE meters, 9 factory presets and memories A B C D. Mac (Apple Silicon and Intel); Windows (VST3 with the full window) and Linux (VST3 with the controls of the DAW) as a Beta."
+    ],
+    "features": [
+     "Detection in 1 ms frames with 8 ms of lookahead: the cut starts before the ess and closes within 3 ms",
+     "T Guard: the bursts of t, k and p are never cut",
+     "Target level instead of a threshold: Target, Amount and Range (5 dB, the anti-lisp limit)",
+     "VOICE mode: the whole ess goes down like a fader, no change of colour; MIX mode for mix and master",
+     "Shape and Lisp Guard for a single harsh band",
+     "Delta to hear only the cut, S and T LEDs, last ess in dB and cut per band",
+     "SISSY SCOPE: goniometer, waveform, spectrogram and sonogram, from IN, OUT or DELTA",
+     "Multichannel up to 7.1.4 with the channel order selector, LFE never cut",
+     "9 factory presets (Rap vocal, Rap vocal hard esses, Sung vocal, Podcast voice, Mix bus esses…) and your own presets"
+    ],
+    "images": [
+     {
+      "src": "https://felicianochiriaco.it/img/sissy/sissy-window-en.jpg",
+      "caption": "SISSY 1.0"
+     },
+     {
+      "src": "https://felicianochiriaco.it/img/sissy/sissy-delta-en.jpg",
+      "caption": "DELTA: only the cut"
+     },
+     {
+      "src": "https://felicianochiriaco.it/img/sissy/sissy-presets-en.jpg",
+      "caption": "The preset menu"
+     },
+     {
+      "src": "https://felicianochiriaco.it/img/sissy/sissy-help-en.jpg",
+      "caption": "The help line"
+     }
+    ],
+    "requirements": [
+     "macOS 11+ (Apple Silicon and Intel), a DAW that loads AU or VST3",
+     "SISSY 1.0.0 Beta: Windows 10 / 11 (64 bit, WebView2) or Linux (64 bit, glibc 2.28+), VST3",
+     "An email at first launch (taken from FCP Factory or PRECISION if you already gave it)"
+    ],
+    "license": {
+     "name": "GNU AGPL-3.0",
+     "text": "Free and open source. Attribution to Feliciano Chiriaco stays visible; the names and logos FCP and SISSY are not licensed as trademarks. The VST3 SDK (Steinberg, MIT) and, on Windows, Microsoft WebView2 (Microsoft terms) keep their licences, included in the plug-ins. Donations to MID SIDE APS are voluntary and unlock nothing.",
+     "url": "https://felicianochiriaco.it/go/github"
+    },
+    "links": [
+     {
+      "title": "SISSY page",
+      "url": "https://felicianochiriaco.it/software-sissy.html"
+     },
+     {
+      "title": "Manual (English, PDF)",
+      "url": "https://felicianochiriaco.it/doc/FCP-SISSY_Manual.pdf"
+     },
+     {
+      "title": "Manuale (italiano, PDF)",
+      "url": "https://felicianochiriaco.it/doc/FCP-SISSY_Manuale.pdf"
+     },
+     {
+      "title": "Quick guide (English, PDF)",
+      "url": "https://felicianochiriaco.it/doc/FCP-SISSY_Quick-Guide.pdf"
+     },
+     {
+      "title": "Guida rapida (italiano, PDF)",
+      "url": "https://felicianochiriaco.it/doc/FCP-SISSY_Guida-Rapida.pdf"
+     },
+     {
+      "title": "Download 1.0.0 for Apple Silicon Mac (macOS 11+) · .pkg with AU / VST3 and FCP Factory · 88 MB",
+      "url": "https://drive.usercontent.google.com/download?id=1H7EJfLjgjVn70qddkoV6lHM-0dkSpdds&export=download&confirm=t"
+     },
+     {
+      "title": "Download 1.0.0 for Intel Mac (macOS 11+) · .pkg with AU / VST3 and FCP Factory · 94 MB",
+      "url": "https://drive.usercontent.google.com/download?id=1kMeCxrt-N6gf9kK7csseu6D9h_blzdV7&export=download&confirm=t"
+     },
+     {
+      "title": "Download 1.0.0 Beta for Windows 10 / 11 · setup with VST3 and FCP Factory · 83 MB",
+      "url": "https://drive.usercontent.google.com/download?id=1CXHVi0pVDxdsu0LR_JO0HR1NnxA8T7uT&export=download&confirm=t"
+     },
+     {
+      "title": "Download 1.0.0 Beta for Linux (64 bit) · .tar.gz with VST3, install.sh and FCP Factory · 108 MB",
+      "url": "https://drive.usercontent.google.com/download?id=1t65U5mNd8Gjkpo4zp1uEVZa1J4LDbZW0&export=download&confirm=t"
+     }
+    ]
+   }
+  },
+  {
+   "id": "sath",
+   "name": "FCP SATH",
+   "tagline": "Vocal body saturator, AU / VST3: saturates only the body zone (200-250 Hz, adjustable), in parallel, at the same loudness. Five curves at 4x, Ride, harmonics kept away from the esses, loudness-matched A/B, up to 7.1.4. Mac 1.0.0; Windows and Linux 1.0.0 Beta (VST3).",
+   "state": "available",
+   "version": "1.0.0",
+   "page": "https://felicianochiriaco.it/software-sath.html",
+   "plugin": true,
+   "mac": true,
+   "win": true,
+   "linux": true,
+   "icon": "icons/sath.svg",
+   "dl": {
+    "mac_arm64": "https://drive.usercontent.google.com/download?id=1BZe7ajrBuFzs82vHRExmcaB5IP8GvPZB&export=download&confirm=t",
+    "mac_x64": "https://drive.usercontent.google.com/download?id=18zbqCKmThI9bgCl14inL_75kpHq6KJTW&export=download&confirm=t",
+    "win": "https://drive.usercontent.google.com/download?id=1ukyAWgSsWnIMH6VNh__ARAp0-YZvgx_8&export=download&confirm=t",
+    "linux": "https://drive.usercontent.google.com/download?id=1viTMp5A7DuRPtqm_FnGlH6PglmMiPGYr&export=download&confirm=t"
+   },
+   "detail": {
+    "about": [
+     "FCP SATH is a vocal body saturator: it saturates only the zone where the body of the voice lives (usually 200-250 Hz, adjustable), blends it in parallel with the voice and gives it back at the same loudness. The voice gets fuller, warmer and more present in the mix, without dirtying presence and esses.",
+     "To give a voice character you saturate its body zone, around 200-250 Hz, often with a saturator like a cannon in parallel. SATH does it in one plug-in: five curves at 4x, Ride for the same saturation on whispers and screams, Harmonics to keep the added harmonics away from the esses, Match and Delta to judge the character and not the volume.",
+     "AU and VST3 plug-in with 16 samples of latency, mono, stereo and multichannel up to 16 channels (5.1, 7.1, 7.1.4) with the input and output channel order, the SATH SCOPE meters, 11 factory presets and memories A B C D. Mac (Apple Silicon and Intel); Windows (VST3 with the full window) and Linux (VST3 with the controls of the DAW) as a Beta."
+    ],
+    "features": [
+     "Only the body zone goes through the curve: flat-sum three-band crossover, Focus 120-600 Hz, Width 0.5-3 octaves",
+     "Five curves with linear-phase 4x oversampling: TUBE, TAPE, IRON, CONSOLE, FUZZ",
+     "Ride: the same saturation on soft and loud phrases, on quiet and loud takes",
+     "Harmonics: the added harmonics stay below the frequency you choose, nothing on presence and esses",
+     "Mix in parallel and Low Cut on the output",
+     "Match (K-weighted loudness) for A/B at the same volume, Delta to hear only what SATH adds, Active off bit-identical",
+     "SATH SCOPE: goniometer, waveform, 60 s spectrogram and sonogram, from IN, OUT or DELTA",
+     "Multichannel up to 7.1.4 with the channel order selector, LFE untouched",
+     "11 factory presets (GEDEM body, Parallel cannon, Thin voice fix, Sung vocal warmth, Podcast chest…) and your own presets"
+    ],
+    "images": [
+     {
+      "src": "https://felicianochiriaco.it/img/sath/sath-window-en.jpg",
+      "caption": "SATH 1.0"
+     },
+     {
+      "src": "https://felicianochiriaco.it/img/sath/sath-help-en.jpg",
+      "caption": "The help line in the footer"
+     },
+     {
+      "src": "https://felicianochiriaco.it/img/sath/sath-io-en.jpg",
+      "caption": "Channel order on a 5.1 track"
+     },
+     {
+      "src": "https://felicianochiriaco.it/img/sath/sath-presets-en.jpg",
+      "caption": "The preset menu"
+     }
+    ],
+    "requirements": [
+     "macOS 11+ (Apple Silicon and Intel), a DAW that loads AU or VST3",
+     "SATH 1.0.0 Beta: Windows 10 / 11 (64 bit, WebView2) or Linux (64 bit, glibc 2.28+), VST3",
+     "An email at first launch (taken from FCP Factory, PRECISION or HOMER if you already gave it)"
+    ],
+    "license": {
+     "name": "GNU AGPL-3.0",
+     "text": "Free and open source. Attribution to Feliciano Chiriaco stays visible; the names and logos FCP and SATH are not licensed as trademarks. The VST3 SDK (Steinberg, MIT) and, on Windows, Microsoft WebView2 (Microsoft terms) keep their licences, included in the plug-ins. Donations to MID SIDE APS are voluntary and unlock nothing.",
+     "url": "https://felicianochiriaco.it/go/github"
+    },
+    "links": [
+     {
+      "title": "SATH page",
+      "url": "https://felicianochiriaco.it/software-sath.html"
+     },
+     {
+      "title": "Manual (English, PDF)",
+      "url": "https://felicianochiriaco.it/doc/FCP-SATH_Manual.pdf"
+     },
+     {
+      "title": "Manuale (italiano, PDF)",
+      "url": "https://felicianochiriaco.it/doc/FCP-SATH_Manuale.pdf"
+     },
+     {
+      "title": "Quick guide (English, PDF)",
+      "url": "https://felicianochiriaco.it/doc/FCP-SATH_Quick-Guide.pdf"
+     },
+     {
+      "title": "Guida rapida (italiano, PDF)",
+      "url": "https://felicianochiriaco.it/doc/FCP-SATH_Guida-Rapida.pdf"
+     },
+     {
+      "title": "Download 1.0.0 for Apple Silicon Mac (macOS 11+) · .pkg with AU / VST3 and FCP Factory · 88 MB",
+      "url": "https://drive.usercontent.google.com/download?id=1BZe7ajrBuFzs82vHRExmcaB5IP8GvPZB&export=download&confirm=t"
+     },
+     {
+      "title": "Download 1.0.0 for Intel Mac (macOS 11+) · .pkg with AU / VST3 and FCP Factory · 94 MB",
+      "url": "https://drive.usercontent.google.com/download?id=18zbqCKmThI9bgCl14inL_75kpHq6KJTW&export=download&confirm=t"
+     },
+     {
+      "title": "Download 1.0.0 Beta for Windows 10 / 11 · setup with VST3 and FCP Factory · 83 MB",
+      "url": "https://drive.usercontent.google.com/download?id=1ukyAWgSsWnIMH6VNh__ARAp0-YZvgx_8&export=download&confirm=t"
+     },
+     {
+      "title": "Download 1.0.0 Beta for Linux (64 bit) · .tar.gz with VST3, install.sh and FCP Factory · 108 MB",
+      "url": "https://drive.usercontent.google.com/download?id=1viTMp5A7DuRPtqm_FnGlH6PglmMiPGYr&export=download&confirm=t"
+     }
+    ]
+   }
+  },
+  {
+   "id": "nastro",
+   "name": "FCP NASTRO",
+   "tagline": "Tape machine, AU / VST3: seven calibrated machines, Drive, Bias, wow & flutter and hiss, SOURCE/TAPE Mix with Auto Gain, console EQ and compressor before or after the tape, up to 7.1.4. Mac 1.0.0; Windows and Linux 1.0.0 Beta (VST3).",
+   "state": "available",
+   "version": "1.0.0",
+   "page": "https://felicianochiriaco.it/software-nastro.html",
+   "plugin": true,
+   "mac": true,
+   "win": true,
+   "linux": true,
+   "icon": "icons/nastro.svg",
+   "dl": {
+    "mac_arm64": "https://drive.usercontent.google.com/download?id=1VvGXvhF93lMHoI2aPxgFIP2mLbf1ABLh&export=download&confirm=t",
+    "mac_x64": "https://drive.usercontent.google.com/download?id=1fk3hGC0Yq9bN1DVtEnUFdUIOfwc9Oe17&export=download&confirm=t",
+    "win": "https://drive.usercontent.google.com/download?id=1QmNZeY_jsozR0SKVJDMVLruP7mvk6kAO&export=download&confirm=t",
+    "linux": "https://drive.usercontent.google.com/download?id=1td7Y2p9_bx6a4BPDaugeq1aLOUp_S9ls&export=download&confirm=t"
+   },
+   "detail": {
+    "about": [
+     "FCP NASTRO is a tape machine with the console around it. It records your track on a tape model and plays it back: Drive pushes the level on tape, the highs saturate first, transients get rounder, the low end takes the head bump of the machine and the transport adds wow & flutter and hiss, as much as you want.",
+     "Seven machines calibrated on measurements of tape recorders, from a 1/2\" 2-track for mastering to a 4-track cassette, with three speeds and three tape types. A 3-band console EQ and a compressor/limiter work before or after the tape, and Auto Gain keeps the level steady so you judge the sound, not the volume.",
+     "AU and VST3 plug-in with 3 ms of latency (oversampling), mono, stereo and multichannel up to 16 channels (5.1, 7.1, 7.1.4) with the input and output channel order, reel-to-reel panel with VU meters and the NASTRO SCOPE, 17 factory presets and memories A B C D. Mac (Apple Silicon and Intel); Windows (VST3 with the full window) and Linux (VST3 with the controls of the DAW) as a Beta."
+    ],
+    "features": [
+     "Seven machines: Swiss 2-track, American 24-track, Vintage 8-track, Mastering 2-track, Studio 16-track, Semi-pro 4-track, Cassette",
+     "Speed Half / Normal / Double and tape Vintage / Classic / High Output",
+     "Drive into a hysteresis tape model with oversampling, Bias, Econo",
+     "Mix from SOURCE to TAPE, time-aligned, and Auto Gain: the level stays the same while you raise the Drive",
+     "Noise and Wow & Flutter from off to twice the machine",
+     "Console EQ with HPF in three models and a compressor/limiter, each before or after the tape",
+     "VU meters TAPE / OUT / GR, 4-band TAPE vs IN, saturation, correlation and tape counter",
+     "NASTRO SCOPE: goniometer, waveform, spectrogram and sonogram, from IN, OUT or DELTA",
+     "Multichannel up to 7.1.4 with the channel order selector: SMPTE / ITU, Film / Pro Tools, DTS, AAC",
+     "16 factory presets (mix bus, mastering, drums, bass, vocals…) and your own presets"
+    ],
+    "images": [
+     {
+      "src": "https://felicianochiriaco.it/img/nastro/nastro-window-en.jpg",
+      "caption": "NASTRO 1.0"
+     },
+     {
+      "src": "https://felicianochiriaco.it/img/nastro/nastro-presets-en.jpg",
+      "caption": "The preset menu"
+     },
+     {
+      "src": "https://felicianochiriaco.it/img/nastro/nastro-stereo-en.jpg",
+      "caption": "NASTRO SCOPE · STEREO"
+     },
+     {
+      "src": "https://felicianochiriaco.it/img/nastro/nastro-sono-en.jpg",
+      "caption": "NASTRO SCOPE · SONO"
+     }
+    ],
+    "requirements": [
+     "macOS 11+ (Apple Silicon and Intel), a DAW that loads AU or VST3",
+     "NASTRO 1.0.0 Beta: Windows 10 / 11 (64 bit, WebView2) or Linux (64 bit, glibc 2.28+), VST3",
+     "An email at first launch (taken from FCP Factory, PRECISION or HOMER if you already gave it)"
+    ],
+    "license": {
+     "name": "GNU AGPL-3.0",
+     "text": "Free and open source. Attribution to Feliciano Chiriaco stays visible; the names and logos FCP and NASTRO are not licensed as trademarks. The VST3 SDK (Steinberg, MIT) and, on Windows, Microsoft WebView2 (Microsoft terms) keep their licences, included in the plug-ins. Donations to MID SIDE APS are voluntary and unlock nothing.",
+     "url": "https://felicianochiriaco.it/go/github"
+    },
+    "links": [
+     {
+      "title": "NASTRO page",
+      "url": "https://felicianochiriaco.it/software-nastro.html"
+     },
+     {
+      "title": "Manual (English, PDF)",
+      "url": "https://felicianochiriaco.it/doc/FCP-NASTRO_Manual.pdf"
+     },
+     {
+      "title": "Manuale (italiano, PDF)",
+      "url": "https://felicianochiriaco.it/doc/FCP-NASTRO_Manuale.pdf"
+     },
+     {
+      "title": "Quick guide (English, PDF)",
+      "url": "https://felicianochiriaco.it/doc/FCP-NASTRO_Quick-Guide.pdf"
+     },
+     {
+      "title": "Guida rapida (italiano, PDF)",
+      "url": "https://felicianochiriaco.it/doc/FCP-NASTRO_Guida-Rapida.pdf"
+     },
+     {
+      "title": "Download 1.0.0 for Apple Silicon Mac (macOS 11+) · .pkg with AU / VST3 and FCP Factory · 88 MB",
+      "url": "https://drive.usercontent.google.com/download?id=1VvGXvhF93lMHoI2aPxgFIP2mLbf1ABLh&export=download&confirm=t"
+     },
+     {
+      "title": "Download 1.0.0 for Intel Mac (macOS 11+) · .pkg with AU / VST3 and FCP Factory · 94 MB",
+      "url": "https://drive.usercontent.google.com/download?id=1fk3hGC0Yq9bN1DVtEnUFdUIOfwc9Oe17&export=download&confirm=t"
+     },
+     {
+      "title": "Download 1.0.0 Beta for Windows 10 / 11 · setup with VST3 and FCP Factory · 83 MB",
+      "url": "https://drive.usercontent.google.com/download?id=1QmNZeY_jsozR0SKVJDMVLruP7mvk6kAO&export=download&confirm=t"
+     },
+     {
+      "title": "Download 1.0.0 Beta for Linux (64 bit) · .tar.gz with VST3, install.sh and FCP Factory · 108 MB",
+      "url": "https://drive.usercontent.google.com/download?id=1td7Y2p9_bx6a4BPDaugeq1aLOUp_S9ls&export=download&confirm=t"
+     }
+    ]
+   }
+  },
+  {
+   "id": "homer",
+   "name": "FCP HOMER",
+   "tagline": "Psychoacoustic processor, AU / VST3: bass, presence, air and stereo width with a few knobs. Protected esses and voice, ISO 226 adaptive bands, loudness-matched A/B, multichannel up to 7.1.4. Mac 1.0.0; Windows and Linux 1.0.0 Beta (VST3).",
+   "state": "available",
+   "version": "1.0.0",
+   "page": "https://felicianochiriaco.it/software-homer.html",
+   "plugin": true,
+   "mac": true,
+   "win": true,
+   "linux": true,
+   "icon": "icons/homer.svg",
+   "dl": {
+    "mac_arm64": "https://drive.usercontent.google.com/download?id=1gLtLFdgSAXUAyIOGpdVOH2IbFl1ptJm0&export=download&confirm=t",
+    "mac_x64": "https://drive.usercontent.google.com/download?id=1N8iSXYqVGwDuDIIvSGoj6jHMXF6jP7ES&export=download&confirm=t",
+    "win": "https://drive.usercontent.google.com/download?id=13uYT8r-sTyA6QdsmTzcJPIP06Kh-2dVu&export=download&confirm=t",
+    "linux": "https://drive.usercontent.google.com/download?id=10fruA2ICxfaxedX6aeD52L7Q0PAfuPJF&export=download&confirm=t"
+   },
+   "detail": {
+    "about": [
+     "FCP HOMER is a psychoacoustic processor: it lets you hear better what is already in the mix but stays masked. With a few knobs it brings out the low end (round or tight), moves detail forward, adds soft air and widens the stereo image.",
+     "It works like the classic studio hardware enhancers, with improvements those machines never had: the HOMER GUARD keeps the esses as in the original and the voice steady when the beat comes in, the Adaptive bands follow the ISO 226 equal-loudness curves at your listening level, Match compares at the same loudness and Delta lets you hear only what HOMER adds.",
+     "AU and VST3 plug-in with zero latency, mono, stereo and multichannel up to 16 channels (5.1, 7.1, 7.1.4) with the input and output channel order, the HOMER SCOPE meters, 21 factory presets and memories A B C D. Mac (Apple Silicon and Intel); Windows (VST3 with the full window) and Linux (VST3 with the controls of the DAW) as a Beta."
+    ],
+    "features": [
+     "Drive, Bass SOFT / TIGHT with its own compressor, Tune and Process, LC-EQ for air, Stereo Expander",
+     "Ess Guard: the esses stay as recorded · Voice Guard: the voice never drops when the beat comes in",
+     "Adaptive ISO 226 bands at your listening level",
+     "Match (BS.1770 loudness) for A/B at the same volume, Delta to hear only what HOMER adds",
+     "Mono safe: the mono sum never changes, mono lows on request, widening that pulls back on low correlation",
+     "Multichannel up to 7.1.4 with the channel order selector: SMPTE / ITU, Film / Pro Tools, DTS, AAC",
+     "HOMER SCOPE: goniometer, waveform, 60 s spectrogram and sonogram, from IN, OUT or DELTA",
+     "Parameters in the eight-knob banks of Ableton Push, click on a value to type it",
+     "21 factory presets in six groups (mix bus, mastering, vocals, drums and bass, instruments, restoration) and your own presets"
+    ],
+    "images": [
+     {
+      "src": "https://felicianochiriaco.it/img/homer/homer-window-en.jpg",
+      "caption": "HOMER 1.0"
+     },
+     {
+      "src": "https://felicianochiriaco.it/img/homer/homer-io-en.jpg",
+      "caption": "Channel order on a 5.1 track"
+     },
+     {
+      "src": "https://felicianochiriaco.it/img/homer/homer-stereo-en.jpg",
+      "caption": "HOMER SCOPE · STEREO"
+     },
+     {
+      "src": "https://felicianochiriaco.it/img/homer/homer-presets-en.jpg",
+      "caption": "The preset menu"
+     }
+    ],
+    "requirements": [
+     "macOS 11+ (Apple Silicon and Intel), a DAW that loads AU or VST3",
+     "HOMER 1.0.0 Beta: Windows 10 / 11 (64 bit, WebView2) or Linux (64 bit, glibc 2.28+), VST3",
+     "An email at first launch (taken from FCP Factory or PRECISION if you already gave it)"
+    ],
+    "license": {
+     "name": "GNU AGPL-3.0",
+     "text": "Free and open source. Attribution to Feliciano Chiriaco stays visible; the names and logos FCP and HOMER are not licensed as trademarks. The VST3 SDK (Steinberg, MIT) and, on Windows, Microsoft WebView2 (Microsoft terms) keep their licences, included in the plug-ins. Donations to MID SIDE APS are voluntary and unlock nothing.",
+     "url": "https://felicianochiriaco.it/go/github"
+    },
+    "links": [
+     {
+      "title": "HOMER page",
+      "url": "https://felicianochiriaco.it/software-homer.html"
+     },
+     {
+      "title": "Manual (English, PDF)",
+      "url": "https://felicianochiriaco.it/doc/FCP-HOMER_Manual.pdf"
+     },
+     {
+      "title": "Manuale (italiano, PDF)",
+      "url": "https://felicianochiriaco.it/doc/FCP-HOMER_Manuale.pdf"
+     },
+     {
+      "title": "Quick guide (English, PDF)",
+      "url": "https://felicianochiriaco.it/doc/FCP-HOMER_Quick-Guide.pdf"
+     },
+     {
+      "title": "Guida rapida (italiano, PDF)",
+      "url": "https://felicianochiriaco.it/doc/FCP-HOMER_Guida-Rapida.pdf"
+     },
+     {
+      "title": "Download 1.0.0 for Apple Silicon Mac (macOS 11+) · .pkg with AU / VST3 and FCP Factory · 88 MB",
+      "url": "https://drive.usercontent.google.com/download?id=1gLtLFdgSAXUAyIOGpdVOH2IbFl1ptJm0&export=download&confirm=t"
+     },
+     {
+      "title": "Download 1.0.0 for Intel Mac (macOS 11+) · .pkg with AU / VST3 and FCP Factory · 94 MB",
+      "url": "https://drive.usercontent.google.com/download?id=1N8iSXYqVGwDuDIIvSGoj6jHMXF6jP7ES&export=download&confirm=t"
+     },
+     {
+      "title": "Download 1.0.0 Beta for Windows 10 / 11 · setup with VST3 and FCP Factory · 83 MB",
+      "url": "https://drive.usercontent.google.com/download?id=13uYT8r-sTyA6QdsmTzcJPIP06Kh-2dVu&export=download&confirm=t"
+     },
+     {
+      "title": "Download 1.0.0 Beta for Linux (64 bit) · .tar.gz with VST3, install.sh and FCP Factory · 108 MB",
+      "url": "https://drive.usercontent.google.com/download?id=10fruA2ICxfaxedX6aeD52L7Q0PAfuPJF&export=download&confirm=t"
+     }
+    ]
+   }
+  },
+  {
+   "id": "precision",
+   "name": "FCP PRECISION",
+   "tagline": "Mastering, manual or automatic, in mono, stereo and multichannel up to 7.1.4: 13 modules with up to 3 instances, genre and voice recognition, and the new PRECISION Suite (every module, a meter and six visualizers as separate AU / VST3 plug-ins). Mac 1.6.0; Windows and Linux 1.6.0 Beta (VST3).",
+   "state": "available",
+   "version": "1.6.0",
+   "page": "https://felicianochiriaco.it/software-precision.html",
+   "appName": "FCP PRECISION",
+   "mac": true,
+   "win": true,
+   "linux": true,
+   "detail": {
+    "about": [
+     "FCP PRECISION is a mastering tool: one DSP engine for the app and for the AU and VST3 plug-ins, with the same interface.",
+     "Two modes, always switchable: manual (every parameter by hand) and automatic, which analyses the track, recognises the genre and the voice with a neural network running on your computer (YAMNet), or matches a reference track, and fills the same controls you then fine-tune. Voice protection (HTDemucs) keeps the voice from dropping when the beat comes in.",
+     "New in 1.6: mono, stereo and multichannel mastering up to 7.1.4 with a view for every channel, the new Input and M/S EQ modules, an 8-band Passive EQ and up to 3 instances of the optional modules. The PRECISION Suite turns every module into a separate AU / VST3 plug-in (PRECISION Saturator, PRECISION Glue Compressor, PRECISION Limiter…), plus PRECISION Meter and six visualizers, all included in the download (on Linux the 13 modules).",
+     "1.6.0 runs on Mac (Apple Silicon and Intel) and, as a Beta, on Windows (app and VST3 plug-ins with the full window) and Linux (app and VST3 plug-ins with the controls of the DAW; of the Suite, the 13 modules)."
+    ],
+    "features": [
+     "Automatic or manual mastering, genre profiles (Rap, Electronic, Ambient, Classical, Neutral) or Recognise",
+     "Multichannel up to 7.1.4 (mono, stereo, quad, 5.1, 7.1, 7.1.4) in the app, the plug-in and the export, with per-channel trims, LFE handling and one linked true-peak limiter",
+     "Per-channel views: waveform, spectrogram, sonogram and spectrum with one lane per channel, LEVELS meters with one bar per channel",
+     "13 modules: Input, M/S EQ, Equalizer, 8-band Passive EQ, De-esser v3, Dynamics, Colour comp, Transient, Saturation, Stereo, Clipper, Glue, Limiter",
+     "Up to 3 instances of the seven optional modules, each with its own controls",
+     "PRECISION Suite: every module as a separate AU / VST3 plug-in, plus PRECISION Meter and six visualizers (Spectrum, Spectrogram, Sonogram, Waveform, Loudness, Stereo Scope); Mac and Windows, on Linux the 13 modules; manufacturer FCP Plugins, no Assistant",
+     "The assistant uses only the modules the track needs: boosts on the passive EQ, sibilants intact, a guard that keeps the low end clean, voice protection when the beat comes in",
+     "EBU R128 and true peak, MASTER / ORIGINAL with Match level, WAV 16/24/32 float export",
+     "Controller pages for Ableton Push and other hardware controllers: every module on eight knobs that follow the selected page (AU and VST3)",
+     "Factory presets for rap, trap, electronic, ambient, classical, pop, rock, lo-fi and voice"
+    ],
+    "images": [
+     {
+      "src": "https://felicianochiriaco.it/img/precision/pc16-window-en.jpg",
+      "caption": "PRECISION 1.6"
+     },
+     {
+      "src": "https://felicianochiriaco.it/img/precision/pc16-51-en.jpg",
+      "caption": "A 5.1 track, one lane per channel"
+     },
+     {
+      "src": "https://felicianochiriaco.it/img/precision/pc16-instances-en.jpg",
+      "caption": "Instances 2 and 3"
+     },
+     {
+      "src": "https://felicianochiriaco.it/img/precision/pc16-plugin-en.jpg",
+      "caption": "The AU / VST3 plug-in"
+     },
+     {
+      "src": "https://felicianochiriaco.it/img/precision/pc16-suite-saturator-en.jpg",
+      "caption": "PRECISION Saturator"
+     },
+     {
+      "src": "https://felicianochiriaco.it/img/precision/pc16-suite-gluecomp-en.jpg",
+      "caption": "PRECISION Glue Compressor"
+     },
+     {
+      "src": "https://felicianochiriaco.it/img/precision/pc16-suite-meter-en.jpg",
+      "caption": "PRECISION Meter"
+     }
+    ],
+    "tutorials": [
+     {
+      "title": "PRECISION 1.6 · Overview video",
+      "what": "The Assistant, the modules, instances, multichannel · 3:34, English captions",
+      "url": "https://felicianochiriaco.it/video/FCP-PRECISION-1.6-EN.mp4"
+     },
+     {
+      "title": "PRECISION · Overview",
+      "what": "The window, the module chain, the displays, MASTER / ORIGINAL and Match level",
+      "url": ""
+     },
+     {
+      "title": "PRECISION · Automatic master",
+      "what": "Genre or Recognise, loudness target, reference track, the assistant's notes",
+      "url": ""
+     },
+     {
+      "title": "PRECISION · The modules by hand",
+      "what": "Passive EQ, colour comp, Glue, multiband, de-esser, saturation, transients, stereo, clipper, limiter",
+      "url": ""
+     },
+     {
+      "title": "PRECISION · Voice protection and clean low end",
+      "what": "The voice never drops when the beat comes in; the saturation guard",
+      "url": ""
+     },
+     {
+      "title": "PRECISION · The AU / VST3 plug-in",
+      "what": "Listen, Stop, Analyse and master inside the DAW",
+      "url": ""
+     }
+    ],
+    "requirements": [
+     "PRECISION 1.6.0 and the PRECISION Suite: macOS 11+ (Apple Silicon and Intel)",
+     "PRECISION 1.6.0 Beta: Windows 10 / 11 (64 bit, WebView2) or Linux (64 bit, glibc 2.28+)",
+     "For the plug-in: a DAW that loads AU or VST3 (VST3 only on Windows and Linux)",
+     "For multichannel: a quad, 5.1, 7.1 or 7.1.4 track or bus in the DAW",
+     "An email at first launch (the same for the app, the plug-in and the whole Suite)"
+    ],
+    "license": {
+     "name": "GNU AGPL-3.0",
+     "text": "Free and open source. Attribution to Feliciano Chiriaco stays visible; the names and logos FCP and PRECISION are not licensed as trademarks. YAMNet (Google, Apache 2.0), HTDemucs (Meta, MIT), the VST3 SDK (Steinberg, MIT), Eigen (MPL 2.0), miniaudio (MIT-0) and, on Windows, Microsoft WebView2 (Microsoft terms) keep their licences, included in the app and plug-ins. Donations to MID SIDE APS are voluntary and unlock nothing.",
+     "url": "https://felicianochiriaco.it/go/github"
+    },
+    "links": [
+     {
+      "title": "PRECISION page",
+      "url": "https://felicianochiriaco.it/software-precision.html"
+     },
+     {
+      "title": "Manual (English, PDF)",
+      "url": "https://felicianochiriaco.it/doc/FCP-PRECISION_Manual.pdf"
+     },
+     {
+      "title": "Manuale (italiano, PDF)",
+      "url": "https://felicianochiriaco.it/doc/FCP-PRECISION_Manuale.pdf"
+     },
+     {
+      "title": "Quick guide (English, PDF)",
+      "url": "https://felicianochiriaco.it/doc/FCP-PRECISION_Quick-Guide.pdf"
+     },
+     {
+      "title": "Guida rapida (italiano, PDF)",
+      "url": "https://felicianochiriaco.it/doc/FCP-PRECISION_Guida-Rapida.pdf"
+     },
+     {
+      "title": "Download 1.6.0 for Apple Silicon Mac (macOS 11+) · .pkg with app, AU / VST3, Suite and FCP Factory · 402 MB",
+      "url": "https://drive.usercontent.google.com/download?id=1rf3LqFkt7LSZA5oeWlGBvSzb-aKhzVNL&export=download&confirm=t"
+     },
+     {
+      "title": "Download 1.6.0 for Intel Mac (macOS 11+) · .pkg with app, AU / VST3, Suite and FCP Factory · 410 MB",
+      "url": "https://drive.usercontent.google.com/download?id=1Us7zwKXJmk2m1MEWKVi8n6kDNnZPlwVy&export=download&confirm=t"
+     },
+     {
+      "title": "Download 1.6.0 Beta for Windows 10 / 11 · setup with app, VST3, Suite and FCP Factory · 287 MB",
+      "url": "https://drive.usercontent.google.com/download?id=1wZq7YpCjxxUzYOZskPiiI4NLhtIFZbIj&export=download&confirm=t"
+     },
+     {
+      "title": "Download 1.6.0 Beta for Linux (64 bit) · .tar.gz with app, VST3, Suite and FCP Factory · 338 MB",
+      "url": "https://drive.usercontent.google.com/download?id=1bsN2lc3wJ0D5prcqZkvo_1QdQpMAnmlV&export=download&confirm=t"
+     },
+     {
+      "title": "Support MID SIDE APS",
+      "url": "https://felicianochiriaco.it/software-vixer.html#download"
+     }
+    ]
+   },
+   "icon": "icons/precision.svg",
+   "dl": {
+    "mac_arm64": "https://drive.usercontent.google.com/download?id=1rf3LqFkt7LSZA5oeWlGBvSzb-aKhzVNL&export=download&confirm=t",
+    "mac_x64": "https://drive.usercontent.google.com/download?id=1Us7zwKXJmk2m1MEWKVi8n6kDNnZPlwVy&export=download&confirm=t",
+    "win": "https://drive.usercontent.google.com/download?id=1wZq7YpCjxxUzYOZskPiiI4NLhtIFZbIj&export=download&confirm=t",
+    "linux": "https://drive.usercontent.google.com/download?id=1bsN2lc3wJ0D5prcqZkvo_1QdQpMAnmlV&export=download&confirm=t"
+   }
   },
   {
    "id": "touchr",
    "name": "FCP TouchR Bridge",
    "tagline": "REAPER and Behringer X-Touch working as one control surface.",
-   "state": "coming",
-   "page": "https://felicianochiriaco.it/software.html",
-   "price": "",
+   "state": "available",
+   "page": "https://felicianochiriaco.it/software-touchr.html",
    "mac": true,
-   "win": true
+   "win": true,
+   "version": "beta",
+   "linux": true,
+   "detail": {
+    "about": [
+     "FCP TouchR Bridge turns the Behringer X-Touch into a real control surface for REAPER, based on CSI (Control Surface Integrator) and on an X-Touch profile written by Feliciano Chiriaco."
+    ],
+    "features": [
+     "Faders that stay where you leave them",
+     "Plug-ins on the knobs",
+     "Folders, VCAs, sends, receives",
+     "Transport, markers, automation, F1-F8"
+    ],
+    "tutorials": [
+     {
+      "title": "TouchR Bridge tutorial",
+      "what": "Coming on YouTube",
+      "url": ""
+     }
+    ],
+    "requirements": [
+     "REAPER 7",
+     "Behringer X-Touch in MC mode",
+     "Internet during installation: the installer downloads CSI v7 from its official source"
+    ],
+    "license": {
+     "name": "Free",
+     "text": "The X-Touch profile and the guide are by Feliciano Chiriaco. CSI is a separate free extension with its own terms.",
+     "url": ""
+    },
+    "links": [
+     {
+      "title": "TouchR Bridge page",
+      "url": "https://felicianochiriaco.it/software-touchr.html"
+     },
+     {
+      "title": "Download for macOS (Apple Silicon and Intel)",
+      "url": "https://felicianochiriaco.it/download/FCP-TouchR-Bridge_macOS.zip"
+     },
+     {
+      "title": "Download for Windows 10/11",
+      "url": "https://felicianochiriaco.it/download/FCP-TouchR-Bridge_Windows.zip"
+     },
+     {
+      "title": "Download for Linux",
+      "url": "https://felicianochiriaco.it/download/FCP-TouchR-Bridge_Linux.zip"
+     }
+    ]
+   },
+   "icon": "icons/touchr.svg",
+   "dl": {
+    "mac_arm64": "https://felicianochiriaco.it/download/FCP-TouchR-Bridge_macOS.zip",
+    "mac_x64": "https://felicianochiriaco.it/download/FCP-TouchR-Bridge_macOS.zip",
+    "win": "https://felicianochiriaco.it/download/FCP-TouchR-Bridge_Windows.zip",
+    "linux": "https://felicianochiriaco.it/download/FCP-TouchR-Bridge_Linux.zip"
+   }
+  },
+  {
+   "id": "fluid",
+   "name": "FLUID",
+   "tagline": "Synthesizer of light, shapes, figures and sound: SMOKE, SHAPEZ, HUMAN, DHRON and BODY, alone or together. 2 layers, 8 clips, one output. Included in VIXER.",
+   "state": "available",
+   "version": "1.0.0",
+   "page": "https://felicianochiriaco.it/software-fluid.html",
+   "appName": "FCP-FLUID",
+   "mac": true,
+   "win": true,
+   "linux": true,
+   "detail": {
+    "about": [
+     "FLUID is a synthesizer that joins five engines: SMOKE (the light fluid: smoke, ink, sparks), SHAPEZ (shapes played by MIDI notes), HUMAN (human figures), DHRON (synthesis, sampling and granular sound that moves the visuals) and BODY (body and hands from the camera).",
+     "Use one engine or several together: links between engines, 8 mega macros, mega presets with crossfade and one output. FLUID is inside VIXER and also an app of its own with 2 layers, up to 8 clips and one output."
+    ],
+    "features": [
+     "SMOKE · SHAPEZ · HUMAN · DHRON · BODY in one synthesizer",
+     "8 mega macros and mega presets (P1–P8, crossfade 0–10 s)",
+     "Links: BODY moves HUMAN, hands paint SMOKE, sound moves the visuals",
+     "MIDI, OSC, Ableton Link, TouchOSC; transparent background; Virtual Camera (Mac)"
+    ],
+    "images": [
+     {
+      "src": "https://felicianochiriaco.it/img/fluid/fl-01.jpg",
+      "caption": "FLUID Standalone"
+     },
+     {
+      "src": "https://felicianochiriaco.it/img/fluid/fl-03.jpg",
+      "caption": "Brush, colours, shapes"
+     },
+     {
+      "src": "https://felicianochiriaco.it/img/fluid/fl-08.jpg",
+      "caption": "Presets on pads"
+     }
+    ],
+    "tutorials": [
+     {
+      "title": "FLUID · Overview",
+      "what": "The five engines, the window, the image you can play",
+      "url": ""
+     },
+     {
+      "title": "FLUID · Performance presets and mega presets",
+      "what": "P1–P8, Fade, mega presets",
+      "url": ""
+     },
+     {
+      "title": "FLUID · Play the image",
+      "what": "Mouse, hands, OSC multitouch, MIDI/MPE, FCP Remote",
+      "url": ""
+     },
+     {
+      "title": "FLUID · The engine mixer",
+      "what": "On, Solo, lock, P, Level, Blend",
+      "url": ""
+     },
+     {
+      "title": "FLUID · The five engines",
+      "what": "SMOKE, SHAPEZ, HUMAN, DHRON, BODY",
+      "url": ""
+     },
+     {
+      "title": "FLUID · Morph and Auto paths",
+      "what": "Four presets, paths, loop, speed in bars, REC",
+      "url": ""
+     },
+     {
+      "title": "FLUID · Mega macros",
+      "what": "M1–M8 and assigning with the target",
+      "url": ""
+     },
+     {
+      "title": "FLUID · Crossings",
+      "what": "One engine inside another",
+      "url": ""
+     },
+     {
+      "title": "FLUID · Notes that make images",
+      "what": "Shapes, smoke and light for every note",
+      "url": ""
+     },
+     {
+      "title": "FLUID · Describe it",
+      "what": "FLUID from words, offline",
+      "url": ""
+     },
+     {
+      "title": "FLUID · MIDI, MPE, OSC and patches",
+      "what": "MIDI Map, Push, OSC, TouchOSC, Ableton, Max, Pure Data, TouchDesigner",
+      "url": ""
+     }
+    ],
+    "patches": "FLUID",
+    "requirements": [
+     "macOS 12+ (Windows and Linux coming)"
+    ],
+    "license": {
+     "name": "GNU AGPL-3.0",
+     "text": "Free and open source. Attribution to Feliciano Chiriaco stays visible; the names and logos FCP, VIXER and FLUID are not licensed as trademarks. Donations to MID SIDE APS are voluntary and unlock nothing.",
+     "url": "https://felicianochiriaco.it/go/github-fluid"
+    },
+    "code": [
+     {
+      "title": "FLUID on GitHub",
+      "url": "https://felicianochiriaco.it/go/github-fluid"
+     }
+    ],
+    "links": [
+     {
+      "title": "FLUID page",
+      "url": "https://felicianochiriaco.it/software-fluid.html"
+     }
+    ]
+   },
+   "standalone": true,
+   "icon": "icons/fluid.svg",
+   "dl": {
+    "mac_arm64": "https://drive.usercontent.google.com/download?id=1HPMNnTVSQhhkwY4hE5tEy71TkQ5MJ3xc&export=download&confirm=t",
+    "mac_x64": "https://drive.usercontent.google.com/download?id=1hCG8LbJT1Prs9UjFJ7IECzKIJHDxQqS1&export=download&confirm=t",
+    "win": "https://drive.usercontent.google.com/download?id=1a7TWqKirkpqNxSYM78SPQb3_Ogvt3oWd&export=download&confirm=t",
+    "linux": "https://drive.usercontent.google.com/download?id=1GgPaIoRZmA3hA5Pveq-qd8vH37cT-pIr&export=download&confirm=t"
+   }
+  },
+  {
+   "id": "vixer",
+   "name": "VIXER",
+   "tagline": "Audio-reactive live video mixer: layers, effects, mapping, timeline, 4 outputs. FLUID inside (SMOKE, SHAPEZ, HUMAN, DHRON, BODY).",
+   "state": "available",
+   "version": "2.4.0",
+   "page": "https://felicianochiriaco.it/software-vixer.html",
+   "appName": "FCP-VIXER",
+   "mac": true,
+   "win": true,
+   "linux": true,
+   "detail": {
+    "about": [
+     "VIXER is a live video mixer that reacts to sound: clips, cameras and generators on unlimited layers, 25 effects, CHAOS and MAGIC, video mapping on buildings, a timeline with automation of everything, up to four projectors, 4K outputs, multichannel and spatial audio.",
+     "FLUID, the fluid light synth, is included. BODY, HUMAN, SHAPEZ and DHRON are coming as extensions."
+    ],
+    "features": [
+     "Layers, effects, CHAOS, MAGIC",
+     "Video mapping with letters and logos",
+     "Timeline like a DAW, with automation",
+     "Up to 4 outputs, Virtual Camera (Mac)",
+     "MIDI, OSC on up to 6 ports, Ableton Link, Push",
+     "Audio-reactive on every control"
+    ],
+    "images": [
+     {
+      "src": "https://felicianochiriaco.it/img/vixer/vx-01.jpg",
+      "caption": "Layers, effects and the bar"
+     },
+     {
+      "src": "https://felicianochiriaco.it/img/vixer/vx-17.jpg",
+      "caption": "Mapping with letters"
+     },
+     {
+      "src": "https://felicianochiriaco.it/img/vixer/vx-14.jpg",
+      "caption": "Timeline with automation"
+     },
+     {
+      "src": "https://felicianochiriaco.it/img/vixer/app-eq.jpg",
+      "caption": "Master EQ"
+     }
+    ],
+    "tutorials": [
+     {
+      "title": "VIXER video tutorial",
+      "what": "English and Italian captions",
+      "url": "https://felicianochiriaco.it/go/vixer-tutorial"
+     },
+     {
+      "title": "More tutorials",
+      "what": "On the YouTube channel",
+      "url": "https://felicianochiriaco.it/go/youtube"
+     }
+    ],
+    "extensions": [
+     {
+      "name": "FLUID",
+      "what": "Fluid light synth (included)",
+      "url": "https://felicianochiriaco.it/software-fluid.html"
+     },
+     {
+      "name": "BODY · HUMAN · SHAPEZ · DHRON",
+      "what": "Body tracking, human figures, shape synth, sound synth (coming)",
+      "url": "https://felicianochiriaco.it/software.html"
+     }
+    ],
+    "patches": "VIXER",
+    "requirements": [
+     "macOS 12+, Windows 10/11, Linux (AppImage in .tar.gz)",
+     "A GPU with WebGL; an audio interface is optional"
+    ],
+    "license": {
+     "name": "GNU AGPL-3.0",
+     "text": "Free and open source. Attribution to Feliciano Chiriaco stays visible; the names and logos FCP, VIXER and FLUID are not licensed as trademarks. Donations to MID SIDE APS are voluntary and unlock nothing.",
+     "url": "https://felicianochiriaco.it/go/github-vixer"
+    },
+    "code": [
+     {
+      "title": "VIXER on GitHub",
+      "url": "https://felicianochiriaco.it/go/github-vixer"
+     }
+    ],
+    "links": [
+     {
+      "title": "VIXER page",
+      "url": "https://felicianochiriaco.it/software-vixer.html"
+     },
+     {
+      "title": "Support MID SIDE APS",
+      "url": "https://felicianochiriaco.it/software-vixer.html#download"
+     }
+    ]
+   },
+   "icon": "icons/vixer.svg",
+   "dl": {
+    "mac_arm64": "https://drive.usercontent.google.com/download?id=1uLSN1kbrFWwi2Se4T-ML3Ewi3O5AaNpK&export=download&confirm=t",
+    "mac_x64": "https://drive.usercontent.google.com/download?id=1Q_gizK5clgUbcsT2T9OwrEx-LJEMYNdj&export=download&confirm=t",
+    "win": "https://drive.usercontent.google.com/download?id=1xlZ7PkUiswb8V49IjE0Qv5AtCpISgWUz&export=download&confirm=t",
+    "linux": "https://drive.usercontent.google.com/download?id=1pR7cAjuNNzgeK5OWrVo6h2Tbv5xsrPc4&export=download&confirm=t"
+   }
   },
   {
    "id": "virtualdac",
@@ -43,24 +968,19 @@
    "tagline": "Virtual audio router between apps on macOS.",
    "state": "coming",
    "page": "https://felicianochiriaco.it/software.html",
-   "price": "",
-   "mac": true
-  },
-  {
-   "id": "body",
-   "name": "BODY",
-   "tagline": "Body tracking and sensors that drive VIXER, FLUID and HUMAN.",
-   "state": "coming",
-   "page": "https://felicianochiriaco.it/software.html",
-   "price": ""
-  },
-  {
-   "id": "human",
-   "name": "HUMAN",
-   "tagline": "Generation and transformation of the human figure, 2D and 3D.",
-   "state": "coming",
-   "page": "https://felicianochiriaco.it/software.html",
-   "price": ""
+   "mac": true,
+   "detail": {
+    "about": [
+     "VIRTUAL DAC routes audio between apps on macOS without cables: Ableton, the browser, DHRON into VIXER and FLUID.",
+     "In development: it will arrive here first. Follow the news."
+    ],
+    "license": {
+     "name": "GNU AGPL-3.0",
+     "text": "Free and open source. Attribution to Feliciano Chiriaco stays visible; the names and logos FCP, VIXER and FLUID are not licensed as trademarks. Donations to MID SIDE APS are voluntary and unlock nothing.",
+     "url": "https://felicianochiriaco.it/go/github"
+    }
+   },
+   "icon": "icons/virtualdac.svg"
   }
  ],
  "support": "https://felicianochiriaco.it/software-vixer.html",
@@ -70,14 +990,14 @@
    "product": "VIXER",
    "title": "VIXER manual",
    "what": "English · PDF",
-   "url": "https://felicianochiriaco.it/doc/FCP-VIXER_Manual_Beta2.3.pdf",
+   "url": "https://felicianochiriaco.it/doc/FCP-VIXER_Manual_Beta2.4.pdf",
    "kind": "pdf"
   },
   {
    "product": "VIXER",
    "title": "Manuale di VIXER",
    "what": "Italiano · PDF",
-   "url": "https://felicianochiriaco.it/doc/FCP-VIXER_Manuale_Beta2.3.pdf",
+   "url": "https://felicianochiriaco.it/doc/FCP-VIXER_Manuale_Beta2.4.pdf",
    "kind": "pdf"
   },
   {
@@ -95,31 +1015,823 @@
    "kind": "pdf"
   },
   {
+   "product": "FLUID",
+   "title": "Manuale di FLUID",
+   "what": "Italiano · PDF",
+   "url": "https://felicianochiriaco.it/doc/FCP-FLUID_Manuale.pdf",
+   "kind": "pdf"
+  },
+  {
+   "product": "TouchR",
+   "title": "FCP TouchR Bridge guide",
+   "what": "English · PDF · install, numbered button map, customisation",
+   "url": "https://felicianochiriaco.it/doc/FCP-TouchR-Bridge_Guide.pdf",
+   "kind": "pdf"
+  },
+  {
+   "product": "TouchR",
+   "title": "Guida di FCP TouchR Bridge",
+   "what": "Italiano · PDF · installazione, mappa numerata dei tasti, personalizzazione",
+   "url": "https://felicianochiriaco.it/doc/FCP-TouchR-Bridge_Guida.pdf",
+   "kind": "pdf"
+  },
+  {
+   "product": "FLUID",
+   "title": "FLUID · HUMAN patches guide",
+   "what": "English · PDF · Ableton, Max, Pure Data, TouchDesigner, TouchOSC, every OSC address",
+   "url": "https://felicianochiriaco.it/doc/FCP-HUMAN-Patches-Guide.pdf",
+   "kind": "pdf"
+  },
+  {
+   "product": "FLUID",
+   "title": "FLUID · SHAPEZ patches guide",
+   "what": "English · PDF · Ableton, Max, Pure Data, TouchDesigner, TouchOSC, every OSC address",
+   "url": "https://felicianochiriaco.it/doc/FCP-SHAPEZ-Patches-Guide.pdf",
+   "kind": "pdf"
+  },
+  {
+   "product": "FLUID",
+   "title": "FLUID · DHRON patches guide",
+   "what": "English · PDF · Ableton, Max, Pure Data, TouchDesigner, TouchOSC, every OSC address",
+   "url": "https://felicianochiriaco.it/doc/FCP-DHRON-Patches-Guide.pdf",
+   "kind": "pdf"
+  },
+  {
+   "product": "FLUID",
+   "title": "FLUID · SHAPEZ manual",
+   "what": "English · PDF",
+   "url": "https://felicianochiriaco.it/doc/FCP-SHAPEZ_Manual.pdf",
+   "kind": "pdf"
+  },
+  {
+   "product": "FLUID",
+   "title": "FLUID · Manuale di SHAPEZ",
+   "what": "Italiano · PDF",
+   "url": "https://felicianochiriaco.it/doc/FCP-SHAPEZ_Manuale.pdf",
+   "kind": "pdf"
+  },
+  {
+   "product": "FLUID",
+   "title": "FLUID · DHRON manual",
+   "what": "English · PDF",
+   "url": "https://felicianochiriaco.it/doc/FCP-DHRON_Manual.pdf",
+   "kind": "pdf"
+  },
+  {
+   "product": "FLUID",
+   "title": "FLUID · Manuale di DHRON",
+   "what": "Italiano · PDF",
+   "url": "https://felicianochiriaco.it/doc/FCP-DHRON_Manuale.pdf",
+   "kind": "pdf"
+  },
+  {
+   "product": "FLUID",
+   "title": "FLUID · HUMAN manual",
+   "what": "English · PDF",
+   "url": "https://felicianochiriaco.it/doc/FCP-HUMAN_Manual.pdf",
+   "kind": "pdf"
+  },
+  {
+   "product": "FLUID",
+   "title": "FLUID · BODY manual",
+   "what": "English · PDF",
+   "url": "https://felicianochiriaco.it/doc/FCP-BODY_Manual.pdf",
+   "kind": "pdf"
+  },
+  {
+   "product": "FLUID",
+   "title": "FLUID · Manuale di BODY",
+   "what": "Italiano · PDF",
+   "url": "https://felicianochiriaco.it/doc/FCP-BODY_Manuale.pdf",
+   "kind": "pdf"
+  },
+  {
+   "product": "FCP",
+   "title": "FCP Factory guide",
+   "what": "English · PDF",
+   "url": "https://felicianochiriaco.it/doc/FCP-Factory_Guide.pdf",
+   "kind": "pdf"
+  },
+  {
+   "product": "FCP",
+   "title": "Guida di FCP Factory",
+   "what": "Italiano · PDF",
+   "url": "https://felicianochiriaco.it/doc/FCP-Factory_Guida.pdf",
+   "kind": "pdf"
+  },
+  {
    "product": "FCP",
    "title": "All FCP videos",
    "what": "YouTube channel · tutorials coming",
    "url": "https://felicianochiriaco.it/go/youtube",
    "kind": "video"
+  },
+  {
+   "product": "FLUID",
+   "title": "FLUID · Overview",
+   "what": "The five engines, the window, the image you can play · YouTube, English and Italian",
+   "url": "",
+   "kind": "video",
+   "id": "fluid-01-overview"
+  },
+  {
+   "product": "FLUID",
+   "title": "FLUID · Performance presets and mega presets",
+   "what": "P1–P8, Fade, mega presets · YouTube, English and Italian",
+   "url": "",
+   "kind": "video",
+   "id": "fluid-02-presets"
+  },
+  {
+   "product": "FLUID",
+   "title": "FLUID · Play the image",
+   "what": "Mouse, hands, OSC multitouch, MIDI/MPE, FCP Remote · YouTube, English and Italian",
+   "url": "",
+   "kind": "video",
+   "id": "fluid-03-play-the-image"
+  },
+  {
+   "product": "FLUID",
+   "title": "FLUID · The engine mixer",
+   "what": "On, Solo, lock, P, Level, Blend · YouTube, English and Italian",
+   "url": "",
+   "kind": "video",
+   "id": "fluid-04-engines"
+  },
+  {
+   "product": "FLUID",
+   "title": "FLUID · The five engines",
+   "what": "SMOKE, SHAPEZ, HUMAN, DHRON, BODY · YouTube, English and Italian",
+   "url": "",
+   "kind": "video",
+   "id": "fluid-05-five-engines"
+  },
+  {
+   "product": "FLUID",
+   "title": "FLUID · Morph and Auto paths",
+   "what": "Four presets, paths, loop, speed in bars, REC · YouTube, English and Italian",
+   "url": "",
+   "kind": "video",
+   "id": "fluid-06-morph-auto"
+  },
+  {
+   "product": "FLUID",
+   "title": "FLUID · Mega macros",
+   "what": "M1–M8 and assigning with the target · YouTube, English and Italian",
+   "url": "",
+   "kind": "video",
+   "id": "fluid-07-macros"
+  },
+  {
+   "product": "FLUID",
+   "title": "FLUID · Crossings",
+   "what": "One engine inside another · YouTube, English and Italian",
+   "url": "",
+   "kind": "video",
+   "id": "fluid-08-crossings"
+  },
+  {
+   "product": "FLUID",
+   "title": "FLUID · Notes that make images",
+   "what": "Shapes, smoke and light for every note · YouTube, English and Italian",
+   "url": "",
+   "kind": "video",
+   "id": "fluid-09-notes-visuals"
+  },
+  {
+   "product": "FLUID",
+   "title": "FLUID · Describe it",
+   "what": "FLUID from words, offline · YouTube, English and Italian",
+   "url": "",
+   "kind": "video",
+   "id": "fluid-10-describe-it"
+  },
+  {
+   "product": "FLUID",
+   "title": "FLUID · MIDI, MPE, OSC and patches",
+   "what": "MIDI Map, Push, OSC, TouchOSC, Ableton, Max, Pure Data, TouchDesigner · YouTube, English and Italian",
+   "url": "",
+   "kind": "video",
+   "id": "fluid-11-midi-osc-patches"
+  },
+  {
+   "product": "FCP",
+   "title": "FCP Factory · Tour",
+   "what": "Software, patches, documentation, tutorials, search, language · YouTube, English and Italian",
+   "url": "",
+   "kind": "video",
+   "id": "factory-01-tour"
+  },
+  {
+   "product": "VIXER",
+   "title": "VIXER 2.4 · Change the language (English / Italiano)",
+   "what": "YouTube · English with captions, description also in Italian",
+   "url": "",
+   "kind": "video",
+   "id": "vixer-00-language"
+  },
+  {
+   "product": "VIXER",
+   "title": "VIXER 2.4 · Quick Start: from first launch to projection",
+   "what": "YouTube · English with captions, description also in Italian",
+   "url": "",
+   "kind": "video",
+   "id": "vixer-01-quickstart"
+  },
+  {
+   "product": "VIXER",
+   "title": "VIXER 2.4 · The interface",
+   "what": "YouTube · English with captions, description also in Italian",
+   "url": "",
+   "kind": "video",
+   "id": "vixer-02-interface"
+  },
+  {
+   "product": "VIXER",
+   "title": "VIXER 2.4 · Layers, clips and generators",
+   "what": "YouTube · English with captions, description also in Italian",
+   "url": "",
+   "kind": "video",
+   "id": "vixer-03-layers-clips"
+  },
+  {
+   "product": "VIXER",
+   "title": "VIXER 2.4 · Effects, macros and audio reactivity",
+   "what": "YouTube · English with captions, description also in Italian",
+   "url": "",
+   "kind": "video",
+   "id": "vixer-04-effects-macros"
+  },
+  {
+   "product": "VIXER",
+   "title": "VIXER 2.4 · Mapping",
+   "what": "YouTube · English with captions, description also in Italian",
+   "url": "",
+   "kind": "video",
+   "id": "vixer-05-mapping"
+  },
+  {
+   "product": "VIXER",
+   "title": "VIXER 2.4 · Timeline and automation",
+   "what": "YouTube · English with captions, description also in Italian",
+   "url": "",
+   "kind": "video",
+   "id": "vixer-06-timeline"
+  },
+  {
+   "product": "VIXER",
+   "title": "VIXER 2.4 · Outputs, REC and streaming",
+   "what": "YouTube · English with captions, description also in Italian",
+   "url": "",
+   "kind": "video",
+   "id": "vixer-07-outputs-rec"
+  },
+  {
+   "product": "VIXER",
+   "title": "VIXER 2.4 · PROGRAM: scenes of the whole set",
+   "what": "YouTube · English with captions, description also in Italian",
+   "url": "",
+   "kind": "video",
+   "id": "vixer-08-program"
+  },
+  {
+   "product": "VIXER",
+   "title": "VIXER 2.4 · HANDS and Push / MPE",
+   "what": "YouTube · English with captions, description also in Italian",
+   "url": "",
+   "kind": "video",
+   "id": "vixer-09-hands"
+  },
+  {
+   "product": "VIXER",
+   "title": "VIXER 2.4 · MIDI, OSC and ready-made patches",
+   "what": "YouTube · English with captions, description also in Italian",
+   "url": "",
+   "kind": "video",
+   "id": "vixer-10-midi-osc"
+  },
+  {
+   "product": "VIXER",
+   "title": "FCP Remote · Connect a phone or tablet to VIXER",
+   "what": "YouTube · English with captions, description also in Italian",
+   "url": "",
+   "kind": "video",
+   "id": "remote-01-connect"
+  },
+  {
+   "product": "VIXER",
+   "title": "FCP Remote · The pages: Performance, Mixer, panels, search",
+   "what": "YouTube · English with captions, description also in Italian",
+   "url": "",
+   "kind": "video",
+   "id": "remote-02-pages"
+  },
+  {
+   "product": "VIXER",
+   "title": "FCP Remote · Assign macros from the phone, live preview",
+   "what": "YouTube · English with captions, description also in Italian",
+   "url": "",
+   "kind": "video",
+   "id": "remote-03-assign-preview"
+  },
+  {
+   "product": "VIXER",
+   "title": "FCP Remote · Without internet, by USB cable (iPhone and Android)",
+   "what": "YouTube · English with captions, description also in Italian",
+   "url": "",
+   "kind": "video",
+   "id": "remote-04-offline-usb"
+  },
+  {
+   "product": "VIXER",
+   "title": "FCP Remote · Play the image with FLUID from the phone",
+   "what": "YouTube · English with captions, description also in Italian",
+   "url": "",
+   "kind": "video",
+   "id": "remote-05-play-the-image"
+  },
+  {
+   "product": "FLUID",
+   "title": "SMOKE · Paint with the fluid (FLUID and VIXER)",
+   "what": "YouTube · English with captions, description also in Italian",
+   "url": "",
+   "kind": "video",
+   "id": "smoke-01-paint"
+  },
+  {
+   "product": "FLUID",
+   "title": "SHAPEZ for FLUID and VIXER · First steps",
+   "what": "YouTube · English with captions, description also in Italian",
+   "url": "",
+   "kind": "video",
+   "id": "shapez-01-first-steps"
+  },
+  {
+   "product": "FLUID",
+   "title": "SHAPEZ for FLUID and VIXER · Notes and voices",
+   "what": "YouTube · English with captions, description also in Italian",
+   "url": "",
+   "kind": "video",
+   "id": "shapez-02-notes-voices"
+  },
+  {
+   "product": "FLUID",
+   "title": "SHAPEZ for FLUID and VIXER · The 23 generators",
+   "what": "YouTube · English with captions, description also in Italian",
+   "url": "",
+   "kind": "video",
+   "id": "shapez-03-generators"
+  },
+  {
+   "product": "FLUID",
+   "title": "SHAPEZ for FLUID and VIXER · Clones and look",
+   "what": "YouTube · English with captions, description also in Italian",
+   "url": "",
+   "kind": "video",
+   "id": "shapez-04-clones-look"
+  },
+  {
+   "product": "FLUID",
+   "title": "SHAPEZ for FLUID and VIXER · Modulation and macros",
+   "what": "YouTube · English with captions, description also in Italian",
+   "url": "",
+   "kind": "video",
+   "id": "shapez-05-modulation-macros"
+  },
+  {
+   "product": "FLUID",
+   "title": "SHAPEZ for FLUID and VIXER · Presets, pads, playlist",
+   "what": "YouTube · English with captions, description also in Italian",
+   "url": "",
+   "kind": "video",
+   "id": "shapez-06-presets-playlist"
+  },
+  {
+   "product": "FLUID",
+   "title": "SHAPEZ for FLUID and VIXER · Arp, audio trigger, key zones",
+   "what": "YouTube · English with captions, description also in Italian",
+   "url": "",
+   "kind": "video",
+   "id": "shapez-07-performance"
+  },
+  {
+   "product": "FLUID",
+   "title": "SHAPEZ for FLUID and VIXER · Gestures: hands, MPE, OSC",
+   "what": "YouTube · English with captions, description also in Italian",
+   "url": "",
+   "kind": "video",
+   "id": "shapez-08-gestures"
+  },
+  {
+   "product": "FLUID",
+   "title": "SHAPEZ for FLUID and VIXER · OSC, MIDI and the patches",
+   "what": "YouTube · English with captions, description also in Italian",
+   "url": "",
+   "kind": "video",
+   "id": "shapez-09-osc-patches"
+  },
+  {
+   "product": "FLUID",
+   "title": "HUMAN for VIXER and FLUID · First steps",
+   "what": "YouTube · English with captions, description also in Italian",
+   "url": "",
+   "kind": "video",
+   "id": "human-01-first-steps"
+  },
+  {
+   "product": "FLUID",
+   "title": "HUMAN for VIXER and FLUID · Camera and Live: you, humanized live",
+   "what": "YouTube · English with captions, description also in Italian",
+   "url": "",
+   "kind": "video",
+   "id": "human-02-camera-live"
+  },
+  {
+   "product": "FLUID",
+   "title": "HUMAN for VIXER and FLUID · Person: a real face and real hands, alive",
+   "what": "YouTube · English with captions, description also in Italian",
+   "url": "",
+   "kind": "video",
+   "id": "human-03-person"
+  },
+  {
+   "product": "FLUID",
+   "title": "HUMAN for VIXER and FLUID · Photos, presets and control",
+   "what": "YouTube · English with captions, description also in Italian",
+   "url": "",
+   "kind": "video",
+   "id": "human-04-photos-presets"
+  },
+  {
+   "product": "FLUID",
+   "title": "DHRON for VIXER and FLUID · Overview",
+   "what": "YouTube · English with captions, description also in Italian",
+   "url": "",
+   "kind": "video",
+   "id": "dhron-01-overview"
+  },
+  {
+   "product": "FLUID",
+   "title": "DHRON · Synthesis: oscillators, tunings, filter, LFO",
+   "what": "YouTube · English with captions, description also in Italian",
+   "url": "",
+   "kind": "video",
+   "id": "dhron-02-synth"
+  },
+  {
+   "product": "FLUID",
+   "title": "DHRON · Samples: library, your voice, resample",
+   "what": "YouTube · English with captions, description also in Italian",
+   "url": "",
+   "kind": "video",
+   "id": "dhron-03-samples"
+  },
+  {
+   "product": "FLUID",
+   "title": "DHRON · Grains, live granulator and glitch",
+   "what": "YouTube · English with captions, description also in Italian",
+   "url": "",
+   "kind": "video",
+   "id": "dhron-04-grains-glitch"
+  },
+  {
+   "product": "FLUID",
+   "title": "DHRON · Play with your hands (camera)",
+   "what": "YouTube · English with captions, description also in Italian",
+   "url": "",
+   "kind": "video",
+   "id": "dhron-05-hand"
+  },
+  {
+   "product": "FLUID",
+   "title": "DHRON · Arpeggiator, MPE, MIDI, OSC and Max for Live",
+   "what": "YouTube · English with captions, description also in Italian",
+   "url": "",
+   "kind": "video",
+   "id": "dhron-06-control"
+  },
+  {
+   "product": "FCP",
+   "title": "FCP patches · Ableton Live and Push: VIXER-Remote for Max for Live",
+   "what": "YouTube · English with captions, description also in Italian",
+   "url": "",
+   "kind": "video",
+   "id": "patch-ableton"
+  },
+  {
+   "product": "FCP",
+   "title": "FCP patches · Max: play VIXER and FLUID from Max",
+   "what": "YouTube · English with captions, description also in Italian",
+   "url": "",
+   "kind": "video",
+   "id": "patch-max"
+  },
+  {
+   "product": "FCP",
+   "title": "FCP patches · Pure Data: play FLUID inside VIXER from Pd",
+   "what": "YouTube · English with captions, description also in Italian",
+   "url": "",
+   "kind": "video",
+   "id": "patch-pd"
+  },
+  {
+   "product": "FCP",
+   "title": "FCP patches · TouchDesigner: play FLUID inside VIXER from TouchDesigner",
+   "what": "YouTube · English with captions, description also in Italian",
+   "url": "",
+   "kind": "video",
+   "id": "patch-touchdesigner"
+  },
+  {
+   "product": "FCP",
+   "title": "FCP layouts · TouchOSC: a phone or tablet remote for VIXER and FLUID",
+   "what": "YouTube · English with captions, description also in Italian",
+   "url": "",
+   "kind": "video",
+   "id": "patch-touchosc"
+  },
+  {
+   "product": "PRECISION",
+   "title": "PRECISION · Overview",
+   "what": "The window, the six displays, MASTER / ORIGINAL and Match level · YouTube, English and Italian",
+   "url": "",
+   "kind": "video",
+   "id": "precision-01-overview"
+  },
+  {
+   "product": "PRECISION",
+   "title": "PRECISION · Automatic master",
+   "what": "Genre or Recognise, loudness target, reference track · YouTube, English and Italian",
+   "url": "",
+   "kind": "video",
+   "id": "precision-02-automatic"
+  },
+  {
+   "product": "PRECISION",
+   "title": "PRECISION · The modules by hand",
+   "what": "Input, EQ curve, 3-band dynamics, stereo, true-peak limiter · YouTube, English and Italian",
+   "url": "",
+   "kind": "video",
+   "id": "precision-03-modules"
+  },
+  {
+   "product": "PRECISION",
+   "title": "PRECISION · Voice protection",
+   "what": "The voice never drops when the beat comes in · YouTube, English and Italian",
+   "url": "",
+   "kind": "video",
+   "id": "precision-04-voice"
+  },
+  {
+   "product": "PRECISION",
+   "title": "PRECISION · The AU / VST3 plug-in",
+   "what": "Listen, Stop, Analyse and master inside the DAW · YouTube, English and Italian",
+   "url": "",
+   "kind": "video",
+   "id": "precision-05-plugin"
+  },
+  {
+   "product": "PRECISION",
+   "title": "PRECISION manual",
+   "what": "English · PDF",
+   "url": "https://felicianochiriaco.it/doc/FCP-PRECISION_Manual.pdf",
+   "kind": "pdf"
+  },
+  {
+   "product": "PRECISION",
+   "title": "Manuale di PRECISION",
+   "what": "Italiano · PDF",
+   "url": "https://felicianochiriaco.it/doc/FCP-PRECISION_Manuale.pdf",
+   "kind": "pdf"
+  },
+  {
+   "product": "PRECISION",
+   "title": "PRECISION quick guide",
+   "what": "English · PDF",
+   "url": "https://felicianochiriaco.it/doc/FCP-PRECISION_Quick-Guide.pdf",
+   "kind": "pdf"
+  },
+  {
+   "product": "PRECISION",
+   "title": "Guida rapida di PRECISION",
+   "what": "Italiano · PDF",
+   "url": "https://felicianochiriaco.it/doc/FCP-PRECISION_Guida-Rapida.pdf",
+   "kind": "pdf"
+  },
+  {
+   "product": "PRECISION",
+   "title": "PRECISION 1.6 · Overview video",
+   "what": "The Assistant, the modules, instances, multichannel · 3:34, English captions",
+   "url": "https://felicianochiriaco.it/video/FCP-PRECISION-1.6-EN.mp4",
+   "kind": "video",
+   "id": "precision-16-video-en"
+  },
+  {
+   "product": "PRECISION",
+   "title": "PRECISION 1.6 · Video in italiano",
+   "what": "L’Assistant, i moduli, le istanze, il multicanale · 3:34, didascalie in italiano",
+   "url": "https://felicianochiriaco.it/video/FCP-PRECISION-1.6-IT.mp4",
+   "kind": "video",
+   "id": "precision-16-video-it"
+  },
+  {
+   "product": "HOMER",
+   "title": "HOMER · Manual (English)",
+   "what": "Every control, HOMER GUARD, meters, SCOPE, presets, multichannel, DAWs and Ableton Push",
+   "url": "https://felicianochiriaco.it/doc/FCP-HOMER_Manual.pdf",
+   "kind": "pdf"
+  },
+  {
+   "product": "HOMER",
+   "title": "HOMER · Manuale (italiano)",
+   "what": "Ogni comando, HOMER GUARD, misuratori, SCOPE, preset, multicanale, DAW e Ableton Push",
+   "url": "https://felicianochiriaco.it/doc/FCP-HOMER_Manuale.pdf",
+   "kind": "pdf"
+  },
+  {
+   "product": "HOMER",
+   "title": "HOMER · Quick guide (English)",
+   "what": "Six steps and every control in two pages",
+   "url": "https://felicianochiriaco.it/doc/FCP-HOMER_Quick-Guide.pdf",
+   "kind": "pdf"
+  },
+  {
+   "product": "HOMER",
+   "title": "HOMER · Guida rapida (italiano)",
+   "what": "Sei passi e tutti i comandi in due pagine",
+   "url": "https://felicianochiriaco.it/doc/FCP-HOMER_Guida-Rapida.pdf",
+   "kind": "pdf"
+  },
+  {
+   "product": "SATH",
+   "title": "SATH · Manual (English)",
+   "what": "Every control, the five curves, Ride, Match and Delta, meters, SCOPE, presets, multichannel, DAWs and recipes",
+   "url": "https://felicianochiriaco.it/doc/FCP-SATH_Manual.pdf",
+   "kind": "pdf"
+  },
+  {
+   "product": "SATH",
+   "title": "SATH · Manuale (italiano)",
+   "what": "Ogni comando, le cinque curve, Ride, Match e Delta, misuratori, SCOPE, preset, multicanale, DAW e ricette",
+   "url": "https://felicianochiriaco.it/doc/FCP-SATH_Manuale.pdf",
+   "kind": "pdf"
+  },
+  {
+   "product": "SATH",
+   "title": "SATH · Quick guide (English)",
+   "what": "Six steps and every control in two pages",
+   "url": "https://felicianochiriaco.it/doc/FCP-SATH_Quick-Guide.pdf",
+   "kind": "pdf"
+  },
+  {
+   "product": "SATH",
+   "title": "SATH · Guida rapida (italiano)",
+   "what": "Sei passi e tutti i comandi in due pagine",
+   "url": "https://felicianochiriaco.it/doc/FCP-SATH_Guida-Rapida.pdf",
+   "kind": "pdf"
+  },
+  {
+   "product": "NASTRO",
+   "title": "NASTRO · Manual (English)",
+   "what": "Every control, the seven machines, console EQ and compressor, meters, SCOPE, presets, multichannel, DAWs",
+   "url": "https://felicianochiriaco.it/doc/FCP-NASTRO_Manual.pdf",
+   "kind": "pdf"
+  },
+  {
+   "product": "NASTRO",
+   "title": "NASTRO · Manuale (italiano)",
+   "what": "Ogni comando, le sette macchine, EQ e compressore della console, misuratori, SCOPE, preset, multicanale, DAW",
+   "url": "https://felicianochiriaco.it/doc/FCP-NASTRO_Manuale.pdf",
+   "kind": "pdf"
+  },
+  {
+   "product": "NASTRO",
+   "title": "NASTRO · Quick guide (English)",
+   "what": "Six steps and every control in two pages",
+   "url": "https://felicianochiriaco.it/doc/FCP-NASTRO_Quick-Guide.pdf",
+   "kind": "pdf"
+  },
+  {
+   "product": "NASTRO",
+   "title": "NASTRO · Guida rapida (italiano)",
+   "what": "Sei passi e tutti i comandi in due pagine",
+   "url": "https://felicianochiriaco.it/doc/FCP-NASTRO_Guida-Rapida.pdf",
+   "kind": "pdf"
+  },
+  {
+   "product": "SISSY",
+   "title": "SISSY · Manual (English)",
+   "what": "Every control, why an ess lisps, T Guard, meters, SCOPE, presets, multichannel, DAWs and recipes",
+   "url": "https://felicianochiriaco.it/doc/FCP-SISSY_Manual.pdf",
+   "kind": "pdf"
+  },
+  {
+   "product": "SISSY",
+   "title": "SISSY · Manuale (italiano)",
+   "what": "Ogni comando, perché la s scialenga, T Guard, misuratori, SCOPE, preset, multicanale, DAW e ricette",
+   "url": "https://felicianochiriaco.it/doc/FCP-SISSY_Manuale.pdf",
+   "kind": "pdf"
+  },
+  {
+   "product": "SISSY",
+   "title": "SISSY · Quick guide (English)",
+   "what": "Six steps and every control in two pages",
+   "url": "https://felicianochiriaco.it/doc/FCP-SISSY_Quick-Guide.pdf",
+   "kind": "pdf"
+  },
+  {
+   "product": "SISSY",
+   "title": "SISSY · Guida rapida (italiano)",
+   "what": "Sei passi e tutti i comandi in due pagine",
+   "url": "https://felicianochiriaco.it/doc/FCP-SISSY_Guida-Rapida.pdf",
+   "kind": "pdf"
+  },
+  {
+   "product": "NAVATA",
+   "title": "NAVATA · Manual (English)",
+   "what": "The three modes, types and MACHINES, every control, the rooms, measuring a space with the app, EQ, ECHO, SPECTRAL, multichannel, DAWs",
+   "url": "https://felicianochiriaco.it/doc/FCP-NAVATA_Manual.pdf",
+   "kind": "pdf"
+  },
+  {
+   "product": "NAVATA",
+   "title": "NAVATA · Manuale (italiano)",
+   "what": "Le tre modalità, tipi e MACHINE, ogni comando, le stanze, misurare uno spazio con l’app, EQ, ECHO, SPECTRAL, multicanale, DAW",
+   "url": "https://felicianochiriaco.it/doc/FCP-NAVATA_Manuale.pdf",
+   "kind": "pdf"
+  },
+  {
+   "product": "NAVATA",
+   "title": "NAVATA · Quick guide (English)",
+   "what": "First steps and every control in two pages",
+   "url": "https://felicianochiriaco.it/doc/FCP-NAVATA_Quick-Guide.pdf",
+   "kind": "pdf"
+  },
+  {
+   "product": "NAVATA",
+   "title": "NAVATA · Guida rapida (italiano)",
+   "what": "Primi passi e tutti i comandi in due pagine",
+   "url": "https://felicianochiriaco.it/doc/FCP-NAVATA_Guida-Rapida.pdf",
+   "kind": "pdf"
   }
  ],
  "github": {
   "profile": "https://felicianochiriaco.it/go/github",
-  "note": "Source code of the FCP software (GNU AGPL-3.0). The repositories become public one by one; meanwhile VIXER and FLUID include their full source code (menu About › Download Source Code).",
+  "note": "Source code of the FCP software on GitHub (GNU AGPL-3.0). FCP Factory, the plug-ins, PRECISION, VIXER and FLUID are public; TouchR Bridge and Virtual DAC follow.",
   "repos": [
+   {
+    "name": "FCP Factory",
+    "what": "This app: shell + remote interface",
+    "state": "public",
+    "url": "https://felicianochiriaco.it/go/github-fcp-factory"
+   },
+   {
+    "name": "FCP NAVATA",
+    "what": "Convolution and algorithmic reverb with an app to measure spaces (AU / VST3, C++, Electron)",
+    "state": "public",
+    "url": "https://felicianochiriaco.it/go/github-navata"
+   },
+   {
+    "name": "FCP SISSY",
+    "what": "De-esser for vocals (AU / VST3, C++)",
+    "state": "public",
+    "url": "https://felicianochiriaco.it/go/github-sissy"
+   },
+   {
+    "name": "FCP SATH",
+    "what": "Vocal body saturator (AU / VST3, C++)",
+    "state": "public",
+    "url": "https://felicianochiriaco.it/go/github-sath"
+   },
+   {
+    "name": "FCP NASTRO",
+    "what": "Tape machine (AU / VST3, C++)",
+    "state": "public",
+    "url": "https://felicianochiriaco.it/go/github-nastro"
+   },
+   {
+    "name": "FCP HOMER",
+    "what": "Psychoacoustic processor (AU / VST3, C++)",
+    "state": "public",
+    "url": "https://felicianochiriaco.it/go/github-homer"
+   },
+   {
+    "name": "PRECISION",
+    "what": "Mastering app and AU / VST3 plug-ins (C++, Electron)",
+    "state": "public",
+    "url": "https://felicianochiriaco.it/go/github-precision"
+   },
    {
     "name": "VIXER",
     "what": "Audio-reactive video mixer (Electron, WebGL)",
-    "state": "soon"
+    "state": "public",
+    "url": "https://felicianochiriaco.it/go/github-vixer"
    },
    {
     "name": "FLUID",
     "what": "Fluid light synth (extension and standalone)",
-    "state": "soon"
-   },
-   {
-    "name": "FCP Factory",
-    "what": "This app: shell + remote interface",
-    "state": "soon"
+    "state": "public",
+    "url": "https://felicianochiriaco.it/go/github-fluid"
    },
    {
     "name": "FCP TouchR Bridge",

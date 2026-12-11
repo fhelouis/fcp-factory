@@ -3,10 +3,13 @@
 // caricando i file con FileZilla e tutte le app la ricaricano al prossimo avvio. Senza rete si apre la copia inclusa (app/).
 // Il guscio da' alla pagina solo le funzioni di preload.js, e SOLO se la pagina viene da BASE o dalla copia inclusa.
 // Lo stato dell'email si legge dal server in SOLA LETTURA (azione "status"). Niente pagamenti, niente installazioni.
+// 03/12/2026 (decisione dell'utente): l'email e' OBBLIGATORIA per usare qualsiasi software FCP. Senza email la pagina mostra solo
+// l'accesso e il guscio non da' catalogo, novita', patch ne' avvio delle app. Dopo l'accesso e a ogni avvio il guscio invia
+// "register" (product "factory") in sottofondo: offline si entra lo stesso e l'invio si ritenta al prossimo avvio.
 // Specifica: FCP_ECOSYSTEM/PROJECT/ARCHITECTURE.md, sezione "FCP Factory".
 // avvio in sviluppo (da VIXER/FCP-FACTORY-app): ../FCP-VIXER-app/node_modules/electron/dist/Electron.app/Contents/MacOS/Electron .
 const { app, BrowserWindow, ipcMain, shell, net, session } = require('electron');
-const fs = require('fs'), path = require('path'), crypto = require('crypto');
+const fs = require('fs'), path = require('path'), crypto = require('crypto'), os = require('os');
 const { pathToFileURL } = require('url');
 
 app.setName('FCP Factory');
@@ -31,12 +34,39 @@ async function getJson(url, ms = 8000) {
 }
 // catalogo e news: dal sito quando la pagina e' remota, altrimenti (o se il sito non risponde) dalla copia inclusa
 let CATALOG = rdLocal('catalog.json') || { products: [] };
-async function remoteOr(file) { if (global.__mode === 'remote') { try { return await getJson(BASE + file); } catch (e) {} } return rdLocal(file); }
+// cache offline: l'ultima copia ricevuta dal sito resta nel profilo e vale senza rete; la copia inclusa e' l'ultima risorsa
+const cacheFile = f => path.join(app.getPath('userData'), 'cache-' + f.replace(/[^\w.-]/g, '_'));
+async function remoteOr(file) {
+  try { const j = await getJson(BASE + file); try { fs.writeFileSync(cacheFile(file), JSON.stringify(j)); } catch (e) {} return j; } catch (e) {}
+  try { return JSON.parse(fs.readFileSync(cacheFile(file), 'utf8')); } catch (e) {}
+  return rdLocal(file);
+}
 
 const cfgFile = () => path.join(app.getPath('userData'), 'factory.json');
 const readCfg = () => { try { return JSON.parse(fs.readFileSync(cfgFile(), 'utf8')) || {}; } catch (e) { return {}; } };
 const writeCfg = c => { try { fs.mkdirSync(path.dirname(cfgFile()), { recursive: true }); fs.writeFileSync(cfgFile(), JSON.stringify(c, null, 1)); } catch (e) {} };
 const validEmail = e => /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(e);
+const signed = () => validEmail(readCfg().email || ''); // email obbligatoria (03/12/2026): senza, il guscio non da' dati ne' azioni
+
+// registro di chi usa FCP Factory (azione "register" di server/Code.gs, stesso foglio degli altri software). Mai bloccante.
+function deviceId() { // identificativo casuale di questa installazione (nessun dato del computer), come in VIXER
+  const f = path.join(app.getPath('userData'), 'dispositivo.txt');
+  try { const v = fs.readFileSync(f, 'utf8').trim(); if (v) return v; } catch (e) {}
+  const v = crypto.randomUUID().slice(0, 8); try { fs.mkdirSync(path.dirname(f), { recursive: true }); fs.writeFileSync(f, v); } catch (e) {} return v;
+}
+const osLabel = () => `${process.platform === 'darwin' ? 'macOS' : process.platform === 'win32' ? 'Windows' : process.platform} ${os.release()} ${process.arch}`;
+async function register() {
+  const c = readCfg(); if (!validEmail(c.email || '')) return { ok: false, error: 'no_email' };
+  const lang = /^(en|it)$/.test(c.lang || '') ? c.lang : (String(app.getLocale() || '').toLowerCase().startsWith('it') ? 'it' : 'en');
+  const ctrl = new AbortController(); const t = setTimeout(() => ctrl.abort(), 8000);
+  try {
+    const r = await net.fetch(SERVER, { method: 'POST', headers: { 'Content-Type': 'text/plain;charset=utf-8' }, signal: ctrl.signal,
+      body: JSON.stringify({ action: 'register', product: 'factory', email: c.email, device: deviceId(), version: app.getVersion(), os: osLabel(), lang }) });
+    const j = await r.json();
+    if (j && j.ok) { const n = readCfg(); if (n.email === c.email) { n.registered = new Date().toISOString(); writeCfg(n); } }
+    return j || { ok: false, error: 'server' };
+  } catch (e) { return { ok: false, error: 'offline' }; } finally { clearTimeout(t); } // offline: si ritenta al prossimo avvio
+}
 
 // versione installata (Mac): Info.plist dell'app in /Applications, solo lettura
 function installed() {
@@ -57,7 +87,10 @@ async function status() {
     const r = await net.fetch(SERVER, { method: 'POST', headers: { 'Content-Type': 'text/plain;charset=utf-8' }, signal: ctrl.signal, body: JSON.stringify({ action: 'status', email }) });
     const j = await r.json();
     if (!j || !j.ok) return { ok: false, error: (j && j.error) || 'server' };
-    return { ok: true, known: !!j.known, donor: !!j.donor, fluidDonor: !!j.fluidDonor || !!j.donor };
+    const products = Array.isArray(j.products) ? j.products.filter(x => /^[a-z]{2,20}$/.test(x)) : (j.donor || j.fluidDonor ? ['fluid'] : []); // D-16: software sostenuti
+    // 10/12/2026: i software sostenuti restano tutti (prima con donor si perdevano i plugin); all = FCP supporter (tutti i software FCP)
+    const fam = j.donor ? ['fluid', 'shapez', 'dhron', 'body', 'human'] : [];
+    return { ok: true, known: !!j.known, donor: !!j.donor, all: !!j.all, fluidDonor: !!j.fluidDonor || !!j.donor, products: products.concat(fam).filter((x, i, a) => a.indexOf(x) === i) };
   } catch (e) { return { ok: false, error: 'offline' }; } finally { clearTimeout(t); }
 }
 
@@ -86,28 +119,33 @@ function launch(id) {
 }
 
 ipcMain.handle('fx-info', guard(() => ({ api: SHELL_API, version: app.getVersion(), mode: global.__mode, platform: process.platform })));
-ipcMain.handle('fx-catalog', guard(async () => { const c = await remoteOr('catalog.json'); if (c && c.products) CATALOG = c; return CATALOG; }));
-ipcMain.handle('fx-news', guard(async () => (await remoteOr('news.json')) || { items: [] }));
-ipcMain.handle('fx-installed', guard(() => installed()));
+ipcMain.handle('fx-catalog', guard(async () => { if (!signed()) return { products: [] }; const c = await remoteOr('catalog.json'); if (c && c.products) CATALOG = c; return CATALOG; }));
+ipcMain.handle('fx-news', guard(async () => !signed() ? { items: [] } : (await remoteOr('news.json')) || { items: [] }));
+ipcMain.handle('fx-installed', guard(() => signed() ? installed() : {}));
 ipcMain.handle('fx-email', guard(() => readCfg().email || ''));
-ipcMain.handle('fx-set-email', guard(email => {
+ipcMain.handle('fx-set-email', guard((email, lang) => {
   email = String(email || '').trim().toLowerCase(); const c = readCfg();
-  if (!email) { delete c.email; writeCfg(c); return { ok: true }; }
+  if (!email) { delete c.email; delete c.registered; writeCfg(c); return { ok: true }; } // Sign out: la pagina torna all'accesso
   if (!validEmail(email)) return { ok: false, error: 'invalid_email' };
-  c.email = email; writeCfg(c); return { ok: true, email };
+  if (c.email !== email) delete c.registered;
+  c.email = email; if (/^(en|it)$/.test(String(lang || ''))) c.lang = String(lang); writeCfg(c);
+  register().catch(() => {}); // in sottofondo: la pagina non aspetta il server
+  return { ok: true, email };
 }));
 ipcMain.handle('fx-status', guard(() => status()));
 ipcMain.handle('fx-open', guard(u => openUrl(String(u || ''))));
-ipcMain.handle('fx-launch', guard(id => launch(String(id || ''))));
+ipcMain.handle('fx-launch', guard(id => signed() && launch(String(id || ''))));
 ipcMain.handle('fx-messages', guard(async () => { // messaggi di Feliciano per FCP Factory (stesso messages.json di VIXER e FLUID)
+  if (!signed()) return [];
   const j = (await remoteOr('messages.json')) || {}; const today = new Date().toISOString().slice(0, 10);
   return (j.messages || []).filter(m => m && m.id && (!m.products || m.products.includes('factory')) && (!m.until || String(m.until) >= today)).slice(0, 3)
     .map(m => ({ id: String(m.id), title: String(m.title || ''), text: String(m.text || ''), url: okUrl(m.url || '') ? m.url : '', button: String(m.button || 'Open') }));
 }));
-ipcMain.handle('fx-patches', guard(() => patches()));
-ipcMain.handle('fx-patch-get', guard(id => patchGet(String(id || ''))));
+ipcMain.handle('fx-patches', guard(() => signed() ? patches() : { ok: false, error: 'no_email' }));
+ipcMain.handle('fx-patch-get', guard(id => signed() ? patchGet(String(id || '')) : { ok: false, error: 'no_email' }));
 
 app.whenReady().then(() => {
+  if (signed()) register().catch(() => {}); // a ogni avvio con email: registro (ritenta da solo se l'ultima volta era offline)
   // l'interfaccia remota si ricarica sempre (niente copia vecchia in cache)
   session.defaultSession.webRequest.onBeforeSendHeaders({ urls: [BASE + '*'] }, (d, cb) => { d.requestHeaders['Cache-Control'] = 'no-cache'; cb({ requestHeaders: d.requestHeaders }); });
   const w = new BrowserWindow({ width: 1120, height: 740, minWidth: 860, minHeight: 560, title: 'FCP Factory', backgroundColor: '#141112', show: false,
