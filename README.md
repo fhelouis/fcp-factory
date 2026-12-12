@@ -5,7 +5,7 @@ FCP Factory, the free hub app of Feliciano Chiriaco Plugins: an Electron shell t
 Part of **Feliciano Chiriaco Plugins (FCP)** · https://felicianochiriaco.it/software.html · all FCP software: **FCP Factory** (https://felicianochiriaco.it/software-factory.html).
 
 ## License
-GNU AGPL-3.0-only (see `LICENSE.txt`), with the additional terms of AGPL §7: visible attribution to Feliciano Chiriaco; the names and logos FCP, VIXER, FLUID and FCP Factory are not licensed as trademarks; keep the Beta and photosensitivity (epilepsy) warnings.
+GNU AGPL-3.0-only (see `LICENSE.txt`), with the additional terms of AGPL §7 (see `NOTICE.txt`): visible attribution to Feliciano Chiriaco; the names and logos FCP, VIXER, FLUID and FCP Factory are not licensed as trademarks; keep the Beta and photosensitivity (epilepsy) warnings.
 
 ## Notes
 - This repository contains the source code only, published without the private development history.

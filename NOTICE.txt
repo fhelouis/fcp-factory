@@ -1,0 +1,31 @@
+FCP Factory (hub app of the FCP software)
+Copyright (C) 2026 Feliciano Chiriaco — Feliciano Chiriaco Plugins (felicianochiriaco.it)
+
+OPEN SOURCE LICENSE — GNU AFFERO GENERAL PUBLIC LICENSE, VERSION 3 (AGPL-3.0-only)
+
+This program is free software: you can redistribute it and/or modify it under the terms of the
+GNU Affero General Public License as published by the Free Software Foundation, version 3.
+
+This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without
+even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the GNU
+Affero General Public License in LICENSE.txt for more details.
+
+In short: you may use FCP Factory (also for commercial work), study, modify and share it.
+If you distribute a modified version, or let people use it over a network, you must publish its
+complete source code under the same license.
+
+PRICE: FCP Factory is free.
+
+ADDITIONAL TERMS (section 7 of the AGPL)
+a) Attribution (section 7 b). Any work that uses, modifies or includes this program, or a part of
+   it, must keep this notice and credit the author where users can see it (for example the About
+   window, the credits, the documentation or the web page of the work), with this text or an
+   equivalent one:  "Based on FCP Factory by Feliciano Chiriaco — felicianochiriaco.it"
+b) Names and logos (section 7 e). The names "FCP Factory", "FCP" and "Feliciano Chiriaco Plugins"
+   and their logos are not licensed as trademarks: a modified version must not be presented as
+   the original or as made by the author.
+c) No warranty (sections 15 and 16). The author accepts no liability for lost files or projects,
+   damage to equipment, or any other direct or indirect damage.
+
+THIRD-PARTY COMPONENTS
+- Electron (MIT license) and the components it includes keep their own licenses.
