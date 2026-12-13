@@ -3,6 +3,34 @@
  "_come": "Messaggi di Feliciano agli utenti. Si modifica questo file e si carica in /www/factory/ (FileZilla). products: vixer, fluid, factory. until: ultimo giorno (AAAA-MM-GG). minVersion/maxVersion: facoltativi. Ogni id si mostra una volta.",
  "messages": [
   {
+   "id": "2026-12-13-restauro",
+   "products": [
+    "factory",
+    "vixer",
+    "fluid",
+    "precision"
+   ],
+   "until": "2027-03-28",
+   "title": "New: FCP RESTAURO 1.4",
+   "text": "New free software to clean damaged recordings: an assistant that builds the chain by itself, a spectrum you work on in the app or inside your DAW, voice separation and 14 live modules, AU and VST3. Download it from the site or from FCP Factory.",
+   "url": "https://felicianochiriaco.it/software-restauro.html",
+   "button": "Discover RESTAURO"
+  },
+  {
+   "id": "2026-12-13-corista",
+   "products": [
+    "factory",
+    "vixer",
+    "fluid",
+    "precision"
+   ],
+   "until": "2027-03-28",
+   "title": "New: FCP CORISTA 1.0",
+   "text": "New free software to tune voice, instruments and chords in your DAW or in the app: an assistant finds the key, you edit every note, LIVE tunes the microphone. App and AU/VST3 plug-ins for Mac, Windows and Linux Beta. Download it from the site or from FCP Factory.",
+   "url": "https://felicianochiriaco.it/software-corista.html",
+   "button": "Discover CORISTA"
+  },
+  {
    "id": "2026-12-11-desy101",
    "products": [
     "factory",

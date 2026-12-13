@@ -83,7 +83,7 @@
     'Offline: supporter status not available. Downloads still work.': 'Offline: stato di sostenitore non disponibile. I download funzionano lo stesso.',
     'FLUID supporter': 'Sostenitore FLUID', 'VIXER includes FLUID: support VIXER to have both.': 'VIXER include FLUID: sostieni VIXER per averli entrambi.',
     'This email is not in the FCP list yet': 'Questa email non è ancora nell’elenco FCP', 'Supporter status not available.': 'Stato di sostenitore non disponibile.',
-    'Download VIXER or FLUID from the site with this email, or start one of the apps with it.': 'Scarica VIXER o FLUID dal sito con questa email, oppure avvia una delle app con questa email.',
+    'Download any FCP software from the site with this email, or start one of the apps with it.': 'Scarica un software FCP dal sito con questa email, oppure avvia una delle app con questa email.',
     'every FCP software included': 'tutti i software FCP inclusi', 'all FCP software': 'tutti i software FCP', 'with VIXER': 'con VIXER',
     'free': 'gratuito', 'Free': 'Gratuito', 'installer for Mac, Windows and Linux': 'installer per Mac, Windows e Linux',
     'included in VIXER': 'incluso in VIXER', 'included in VIXER (30 €)': 'incluso in VIXER (30 €)', 'Support MID SIDE APS': 'Sostieni MID SIDE APS',
@@ -101,7 +101,7 @@
     'Timeline like a DAW, with automation': 'Timeline come in una DAW, con automation', 'Up to 4 outputs, Virtual Camera (Mac)': 'Fino a 4 output, Virtual Camera (Mac)',
     'MIDI, OSC on up to 6 ports, Ableton Link, Push': 'MIDI, OSC fino a 6 porte, Ableton Link, Push', 'Audio-reactive on every control': 'Audio-reactive su ogni controllo',
     'Layers, effects and the bar': 'Layer, effetti e la barra', 'Mapping with letters': 'Mapping con lettere', 'Timeline with automation': 'Timeline con automation',
-    'Fluid light synth (included)': 'Synth di luce fluida (incluso)', 'Body tracking, human figures, shape synth, sound synth (coming)': 'Body tracking, figure umane, shape synth, sound synth (in arrivo)',
+    'Fluid light synth (included)': 'Synth di luce fluida (incluso)', 'Body tracking, human figures, shape synth, sound synth (included in FLUID)': 'Body tracking, figure umane, shape synth, sound synth (dentro FLUID)',
     'A GPU with WebGL; an audio interface is optional': 'Una GPU con WebGL; la scheda audio è facoltativa',
     'Free and open source. Attribution to Feliciano Chiriaco stays visible; the names and logos FCP, VIXER and FLUID are not licensed as trademarks. Donations to MID SIDE APS are voluntary.':
       'Gratuito e open source. L’attribuzione a Feliciano Chiriaco resta visibile; i nomi e i loghi FCP, VIXER e FLUID non sono concessi in licenza come marchi. Le donazioni a MID SIDE APS sono volontarie.',
@@ -125,7 +125,8 @@
     'M1–M8 and assigning with the target': 'M1–M8 e l’assegnazione con il target', 'One engine inside another': 'Un engine dentro l’altro',
     'Notes that make images': 'Note che fanno immagini', 'Shapes, smoke and light for every note': 'Forme, fumo e luce per ogni nota',
     'Describe it': 'Descrivilo', 'FLUID from words, offline': 'FLUID dalle parole, offline', 'MIDI, MPE, OSC and patches': 'MIDI, MPE, OSC e patch',
-    'macOS 12+ (Windows and Linux coming)': 'macOS 12+ (Windows e Linux in arrivo)',
+    'Audio restoration: app with the spectrum, editor and modules inside the DAW (AU / VST3, C++, Electron)': 'Restauro audio: app con lo spettro, editor e moduli dentro la DAW (AU / VST3, C++, Electron)',
+    'Pitch editor for voice, instruments and chords (AU / VST3, app, C++, Electron)': 'Editor di intonazione per voce, strumenti e accordi (AU / VST3, app, C++, Electron)',
     /* TouchR Bridge */
     'REAPER and Behringer X-Touch working as one control surface.': 'REAPER e Behringer X-Touch come una sola control surface.',
     'FCP TouchR Bridge turns the Behringer X-Touch into a real control surface for REAPER, based on CSI (Control Surface Integrator) and on an X-Touch profile written by Feliciano Chiriaco.':
@@ -197,12 +198,12 @@
     'Input, EQ curve, 3-band dynamics, stereo, true-peak limiter': 'Input, EQ curve, dynamics a 3 bande, stereo, true-peak limiter',
     'The voice never drops when the beat comes in': 'La voce non cala mai quando entra il beat',
     /* 09/12/2026: PRECISION 1.6 e PRECISION Suite (catalog.json, news.json, messages.json) */
-    'Mastering, manual or automatic, in mono, stereo and multichannel up to 7.1.4: 13 modules with up to 3 instances, genre and voice recognition, and the new PRECISION Suite (every module, a meter and six visualizers as separate AU / VST3 plug-ins). Mac 1.6.0; Windows and Linux 1.6.0 Beta (VST3).':
-      'Mastering manuale o automatico, in mono, stereo e multicanale fino al 7.1.4: 13 moduli con fino a 3 istanze, riconoscimento del genere e della voce, e la nuova PRECISION Suite (ogni modulo, un meter e sei visualizer come plug-in AU / VST3 separati). Mac 1.6.0; Windows e Linux 1.6.0 Beta (VST3).',
+    'Mastering, manual or automatic, in mono, stereo and multichannel up to 7.1.4: 13 modules with up to 3 instances, genre and voice recognition, and the new PRECISION Suite (every module, a meter and six visualizers as separate AU / VST3 plug-ins). Mac 1.6.1; Windows and Linux 1.6.1 Beta (VST3).':
+      'Mastering manuale o automatico, in mono, stereo e multicanale fino al 7.1.4: 13 moduli con fino a 3 istanze, riconoscimento del genere e della voce, e la nuova PRECISION Suite (ogni modulo, un meter e sei visualizer come plug-in AU / VST3 separati). Mac 1.6.1; Windows e Linux 1.6.1 Beta (VST3).',
     'New in 1.6: mono, stereo and multichannel mastering up to 7.1.4 with a view for every channel, the new Input and M/S EQ modules, an 8-band Passive EQ and up to 3 instances of the optional modules. The PRECISION Suite turns every module into a separate AU / VST3 plug-in (PRECISION Saturator, PRECISION Glue Compressor, PRECISION Limiter…), plus PRECISION Meter and six visualizers, all included in the download (on Linux the 13 modules).':
       'Novità della 1.6: mastering in mono, stereo e multicanale fino al 7.1.4 con una vista per ogni canale, i nuovi moduli Input e M/S EQ, un Passive EQ a 8 bande e fino a 3 istanze dei moduli facoltativi. La PRECISION Suite trasforma ogni modulo in un plug-in AU / VST3 separato (PRECISION Saturator, PRECISION Glue Compressor, PRECISION Limiter…), più PRECISION Meter e sei visualizer, tutti inclusi nel download (su Linux i 13 moduli).',
-    '1.6.0 runs on Mac (Apple Silicon and Intel) and, as a Beta, on Windows (app and VST3 plug-ins with the full window) and Linux (app and VST3 plug-ins with the controls of the DAW; of the Suite, the 13 modules).':
-      'La 1.6.0 funziona su Mac (Apple Silicon e Intel) e, in Beta, su Windows (app e plug-in VST3 con la finestra completa) e Linux (app e plug-in VST3 con i controlli della DAW; della Suite, i 13 moduli).',
+    '1.6.1 runs on Mac (Apple Silicon and Intel) and, as a Beta, on Windows (app and VST3 plug-ins with the full window) and Linux (app and VST3 plug-ins with the controls of the DAW; of the Suite, the 13 modules).':
+      'La 1.6.1 funziona su Mac (Apple Silicon e Intel) e, in Beta, su Windows (app e plug-in VST3 con la finestra completa) e Linux (app e plug-in VST3 con i controlli della DAW; della Suite, i 13 moduli).',
     'Multichannel up to 7.1.4 (mono, stereo, quad, 5.1, 7.1, 7.1.4) in the app, the plug-in and the export, with per-channel trims, LFE handling and one linked true-peak limiter':
       'Multicanale fino al 7.1.4 (mono, stereo, quad, 5.1, 7.1, 7.1.4) nell’app, nel plug-in e nell’export, con trim per canale, gestione dell’LFE e un solo true-peak limiter collegato',
     'Per-channel views: waveform, spectrogram, sonogram and spectrum with one lane per channel, LEVELS meters with one bar per channel':
@@ -223,10 +224,10 @@
       'L’Assistant, i moduli, le istanze, il multicanale · 3:34, didascalie in inglese',
     'The window, the module chain, the displays, MASTER / ORIGINAL and Match level':
       'La finestra, la catena dei moduli, i display, MASTER / ORIGINAL e Match level',
-    'PRECISION 1.6.0 and the PRECISION Suite: macOS 11+ (Apple Silicon and Intel)':
-      'PRECISION 1.6.0 e la PRECISION Suite: macOS 11+ (Apple Silicon e Intel)',
-    'PRECISION 1.6.0 Beta: Windows 10 / 11 (64 bit, WebView2) or Linux (64 bit, glibc 2.28+)':
-      'PRECISION 1.6.0 Beta: Windows 10 / 11 (64 bit, WebView2) o Linux (64 bit, glibc 2.28+)',
+    'PRECISION 1.6.1 and the PRECISION Suite: macOS 11+ (Apple Silicon and Intel)':
+      'PRECISION 1.6.1 e la PRECISION Suite: macOS 11+ (Apple Silicon e Intel)',
+    'PRECISION 1.6.1 Beta: Windows 10 / 11 (64 bit, WebView2) or Linux (64 bit, glibc 2.28+)':
+      'PRECISION 1.6.1 Beta: Windows 10 / 11 (64 bit, WebView2) o Linux (64 bit, glibc 2.28+)',
     'For multichannel: a quad, 5.1, 7.1 or 7.1.4 track or bus in the DAW':
       'Per il multicanale: una traccia o un bus quad, 5.1, 7.1 o 7.1.4 nella DAW',
     'An email at first launch (the same for the app, the plug-in and the whole Suite)':
@@ -235,14 +236,14 @@
       'Gratuito e open source. L’attribuzione a Feliciano Chiriaco resta visibile; i nomi e i loghi FCP e PRECISION non sono concessi in licenza come marchi. YAMNet (Google, Apache 2.0), HTDemucs (Meta, MIT), il VST3 SDK (Steinberg, MIT), Eigen (MPL 2.0), miniaudio (MIT-0) e, su Windows, Microsoft WebView2 (termini Microsoft) mantengono le loro licenze, incluse nell’app e nei plug-in. Le donazioni a MID SIDE APS sono volontarie.',
     'Quick guide (English, PDF)':
       'Guida rapida (inglese, PDF)',
-    'Download 1.6.0 for Apple Silicon Mac (macOS 11+) · .pkg with app, AU / VST3, Suite and FCP Factory · 402 MB':
-      'Scarica la 1.6.0 per Mac Apple Silicon (macOS 11+) · .pkg con app, AU / VST3, Suite e FCP Factory · 402 MB',
-    'Download 1.6.0 for Intel Mac (macOS 11+) · .pkg with app, AU / VST3, Suite and FCP Factory · 410 MB':
-      'Scarica la 1.6.0 per Mac Intel (macOS 11+) · .pkg con app, AU / VST3, Suite e FCP Factory · 410 MB',
-    'Download 1.6.0 Beta for Windows 10 / 11 · setup with app, VST3, Suite and FCP Factory · 287 MB':
-      'Scarica la 1.6.0 Beta per Windows 10 / 11 · setup con app, VST3, Suite e FCP Factory · 287 MB',
-    'Download 1.6.0 Beta for Linux (64 bit) · .tar.gz with app, VST3, Suite and FCP Factory · 338 MB':
-      'Scarica la 1.6.0 Beta per Linux (64 bit) · .tar.gz con app, VST3, Suite e FCP Factory · 338 MB',
+    'Download 1.6.1 for Apple Silicon Mac (macOS 11+) · .pkg with app, AU / VST3, Suite and FCP Factory · 423 MB':
+      'Scarica la 1.6.1 per Mac Apple Silicon (macOS 11+) · .pkg con app, AU / VST3, Suite e FCP Factory · 423 MB',
+    'Download 1.6.1 for Intel Mac (macOS 11+) · .pkg with app, AU / VST3, Suite and FCP Factory · 431 MB':
+      'Scarica la 1.6.1 per Mac Intel (macOS 11+) · .pkg con app, AU / VST3, Suite e FCP Factory · 431 MB',
+    'Download 1.6.1 Beta for Windows 10 / 11 · setup with app, VST3, Suite and FCP Factory · 288 MB':
+      'Scarica la 1.6.1 Beta per Windows 10 / 11 · setup con app, VST3, Suite e FCP Factory · 288 MB',
+    'Download 1.6.1 Beta for Linux (64 bit) · .tar.gz with app, VST3, Suite and FCP Factory · 338 MB':
+      'Scarica la 1.6.1 Beta per Linux (64 bit) · .tar.gz con app, VST3, Suite e FCP Factory · 338 MB',
     'PRECISION quick guide':
       'Guida rapida di PRECISION',
     'FCP PRECISION 1.6 and the PRECISION Suite':
@@ -312,14 +313,14 @@
     'Free update with FCP Remote, OSC on 6 ports, macro pages and FLUID 1.0 inside. Download it from the site or from FCP Factory.':
       'Aggiornamento gratuito con FCP Remote, OSC su 6 porte, macro pages e FLUID 1.0 dentro. Scaricalo dal sito o da FCP Factory.',
     /* 09/12/2026: FCP HOMER 1.0 (catalog.json, news.json, messages.json) */
-    'HOMER 1.0.0 Beta: Windows 10 / 11 (64 bit, WebView2) or Linux (64 bit, glibc 2.28+), VST3':
-      'HOMER 1.0.0 Beta: Windows 10 / 11 (64 bit, WebView2) o Linux (64 bit, glibc 2.28+), VST3',
-    'Download 1.0.0 Beta for Windows 10 / 11 · setup with VST3 and FCP Factory · 83 MB':
-      'Scarica la 1.0.0 Beta per Windows 10 / 11 · setup con VST3 e FCP Factory · 83 MB',
-    'Download 1.0.0 Beta for Linux (64 bit) · .tar.gz with VST3, install.sh and FCP Factory · 108 MB':
-      'Scarica la 1.0.0 Beta per Linux (64 bit) · .tar.gz con VST3, install.sh e FCP Factory · 108 MB',
-    'Psychoacoustic processor, AU / VST3: bass, presence, air and stereo width with a few knobs. Protected esses and voice, ISO 226 adaptive bands, loudness-matched A/B, multichannel up to 7.1.4. Mac 1.0.0; Windows and Linux 1.0.0 Beta (VST3).':
-      'Processore psicoacustico, AU / VST3: bassi, presenza, aria e larghezza stereo con poche manopole. Esse e voce protette, bande adattive ISO 226, A/B allo stesso volume, multicanale fino al 7.1.4. Mac 1.0.0; Windows e Linux 1.0.0 Beta (VST3).',
+    'HOMER 1.0.1 Beta: Windows 10 / 11 (64 bit, WebView2) or Linux (64 bit, glibc 2.28+), VST3':
+      'HOMER 1.0.1 Beta: Windows 10 / 11 (64 bit, WebView2) o Linux (64 bit, glibc 2.28+), VST3',
+    'Download 1.0.1 Beta for Windows 10 / 11 · setup with VST3 and FCP Factory · 83 MB':
+      'Scarica la 1.0.1 Beta per Windows 10 / 11 · setup con VST3 e FCP Factory · 83 MB',
+    'Download 1.0.1 Beta for Linux (64 bit) · .tar.gz with VST3, install.sh and FCP Factory · 108 MB':
+      'Scarica la 1.0.1 Beta per Linux (64 bit) · .tar.gz con VST3, install.sh e FCP Factory · 108 MB',
+    'Psychoacoustic processor, AU / VST3: bass, presence, air and stereo width with a few knobs. Protected esses and voice, ISO 226 adaptive bands, loudness-matched A/B, multichannel up to 7.1.4. Mac 1.0.1; Windows and Linux 1.0.1 Beta (VST3).':
+      'Processore psicoacustico, AU / VST3: bassi, presenza, aria e larghezza stereo con poche manopole. Esse e voce protette, bande adattive ISO 226, A/B allo stesso volume, multicanale fino al 7.1.4. Mac 1.0.1; Windows e Linux 1.0.1 Beta (VST3).',
     'FCP HOMER is a psychoacoustic processor: it lets you hear better what is already in the mix but stays masked. With a few knobs it brings out the low end (round or tight), moves detail forward, adds soft air and widens the stereo image.':
       'FCP HOMER è un processore psicoacustico: fa sentire meglio quello che nel mix c’è già ma resta coperto. Con poche manopole tira fuori i bassi (rotondi o asciutti), porta avanti i dettagli, aggiunge aria morbida e allarga l’immagine stereo.',
     'It works like the classic studio hardware enhancers, with improvements those machines never had: the HOMER GUARD keeps the esses as in the original and the voice steady when the beat comes in, the Adaptive bands follow the ISO 226 equal-loudness curves at your listening level, Match compares at the same loudness and Delta lets you hear only what HOMER adds.':
@@ -356,10 +357,10 @@
       'Gratuito e open source. L’attribuzione a Feliciano Chiriaco resta visibile; i nomi e i loghi FCP e HOMER non sono concessi in licenza come marchi. Il VST3 SDK (Steinberg, MIT) e, su Windows, Microsoft WebView2 (termini Microsoft) mantengono le loro licenze, incluse nei plug-in. Le donazioni a MID SIDE APS sono volontarie.',
     'HOMER page':
       'Pagina di HOMER',
-    'Download 1.0.0 for Apple Silicon Mac (macOS 11+) · .pkg with AU / VST3 and FCP Factory · 88 MB':
-      'Scarica la 1.0.0 per Mac Apple Silicon (macOS 11+) · .pkg con AU / VST3 e FCP Factory · 88 MB',
-    'Download 1.0.0 for Intel Mac (macOS 11+) · .pkg with AU / VST3 and FCP Factory · 94 MB':
-      'Scarica la 1.0.0 per Mac Intel (macOS 11+) · .pkg con AU / VST3 e FCP Factory · 94 MB',
+    'Download 1.0.1 for Apple Silicon Mac (macOS 11+) · .pkg with AU / VST3 and FCP Factory · 99 MB':
+      'Scarica la 1.0.1 per Mac Apple Silicon (macOS 11+) · .pkg con AU / VST3 e FCP Factory · 99 MB',
+    'Download 1.0.1 for Intel Mac (macOS 11+) · .pkg with AU / VST3 and FCP Factory · 105 MB':
+      'Scarica la 1.0.1 per Mac Intel (macOS 11+) · .pkg con AU / VST3 e FCP Factory · 105 MB',
     'HOMER · Manual (English)':
       'HOMER · Manuale (inglese)',
     'Every control, HOMER GUARD, meters, SCOPE, presets, multichannel, DAWs and Ableton Push':
@@ -379,8 +380,8 @@
     'Discover HOMER':
       'Scopri HOMER',
     /* 10/12/2026: FCP SATH 1.0 (catalog.json, news.json, messages.json) */
-    "Vocal body saturator, AU / VST3: saturates only the body zone (200-250 Hz, adjustable), in parallel, at the same loudness. Five curves at 4x, Ride, harmonics kept away from the esses, loudness-matched A/B, up to 7.1.4. Mac 1.0.0; Windows and Linux 1.0.0 Beta (VST3).":
-      "Saturatore del corpo della voce, AU / VST3: satura solo la zona del corpo (200-250 Hz, regolabile), in parallelo, allo stesso volume. Cinque curve a 4x, Ride, armoniche lontane dalle esse, A/B allo stesso volume, fino al 7.1.4. Mac 1.0.0; Windows e Linux 1.0.0 Beta (VST3).",
+    "Vocal body saturator, AU / VST3: saturates only the body zone (200-250 Hz, adjustable), in parallel, at the same loudness. Five curves at 4x, Ride, harmonics kept away from the esses, loudness-matched A/B, up to 7.1.4. Mac 1.0.1; Windows and Linux 1.0.1 Beta (VST3).":
+      "Saturatore del corpo della voce, AU / VST3: satura solo la zona del corpo (200-250 Hz, regolabile), in parallelo, allo stesso volume. Cinque curve a 4x, Ride, armoniche lontane dalle esse, A/B allo stesso volume, fino al 7.1.4. Mac 1.0.1; Windows e Linux 1.0.1 Beta (VST3).",
     "FCP SATH is a vocal body saturator: it saturates only the zone where the body of the voice lives (usually 200-250 Hz, adjustable), blends it in parallel with the voice and gives it back at the same loudness. The voice gets fuller, warmer and more present in the mix, without dirtying presence and esses.":
       "FCP SATH è un saturatore per il corpo della voce: satura solo la zona dove sta il corpo (di solito 200-250 Hz, regolabile), la mescola in parallelo alla voce e la restituisce allo stesso volume. La voce diventa più piena, calda e presente nel mix, senza sporcare presenza ed esse.",
     "To give a voice character you saturate its body zone, around 200-250 Hz, often with a saturator like a cannon in parallel. SATH does it in one plug-in: five curves at 4x, Ride for the same saturation on whispers and screams, Harmonics to keep the added harmonics away from the esses, Match and Delta to judge the character and not the volume.":
@@ -407,10 +408,10 @@
       "11 preset di fabbrica (GEDEM body, Parallel cannon, Thin voice fix, Sung vocal warmth, Podcast chest…) e i tuoi preset",
     "The help line in the footer":
       "La riga d’aiuto nel piede",
-    "SATH 1.0.0 Beta: Windows 10 / 11 (64 bit, WebView2) or Linux (64 bit, glibc 2.28+), VST3":
-      "SATH 1.0.0 Beta: Windows 10 / 11 (64 bit, WebView2) o Linux (64 bit, glibc 2.28+), VST3",
-    "An email at first launch (taken from FCP Factory, PRECISION or HOMER if you already gave it)":
-      "Un’email al primo avvio (la prende da FCP Factory, PRECISION o HOMER se l’hai già data)",
+    "SATH 1.0.1 Beta: Windows 10 / 11 (64 bit, WebView2) or Linux (64 bit, glibc 2.28+), VST3":
+      "SATH 1.0.1 Beta: Windows 10 / 11 (64 bit, WebView2) o Linux (64 bit, glibc 2.28+), VST3",
+    "An email at first launch (taken from FCP Factory or PRECISION if you already gave it)":
+      "Un’email al primo avvio (la prende da FCP Factory o PRECISION se l’hai già data)",
     "Free and open source. Attribution to Feliciano Chiriaco stays visible; the names and logos FCP and SATH are not licensed as trademarks. The VST3 SDK (Steinberg, MIT) and, on Windows, Microsoft WebView2 (Microsoft terms) keep their licences, included in the plug-ins. Donations to MID SIDE APS are voluntary.":
       "Gratuito e open source. L’attribuzione a Feliciano Chiriaco resta visibile; i nomi e i loghi FCP e SATH non sono concessi in licenza come marchi. Il VST3 SDK (Steinberg, MIT) e, su Windows, Microsoft WebView2 (termini Microsoft) mantengono le loro licenze, incluse nei plug-in. Le donazioni a MID SIDE APS sono volontarie.",
     "SATH page":
@@ -432,8 +433,8 @@
     "Discover SATH":
       "Scopri SATH",
     /* 10/12/2026: FCP NASTRO 1.0 (catalog.json, news.json, messages.json; tools/factory-nastro.py) */
-    "Tape machine, AU / VST3: seven calibrated machines, Drive, Bias, wow & flutter and hiss, SOURCE/TAPE Mix with Auto Gain, console EQ and compressor before or after the tape, up to 7.1.4. Mac 1.0.0; Windows and Linux 1.0.0 Beta (VST3).":
-      "Registratore a nastro, AU / VST3: sette macchine tarate, Drive, Bias, wow & flutter e fruscio, Mix SOURCE/TAPE con Auto Gain, EQ da console e compressore prima o dopo il nastro, fino al 7.1.4. Mac 1.0.0; Windows e Linux 1.0.0 Beta (VST3).",
+    "Tape machine, AU / VST3: seven calibrated machines, Drive, Bias, wow & flutter and hiss, SOURCE/TAPE Mix with Auto Gain, console EQ and compressor before or after the tape, up to 7.1.4. Mac 1.0.1; Windows and Linux 1.0.1 Beta (VST3).":
+      "Registratore a nastro, AU / VST3: sette macchine tarate, Drive, Bias, wow & flutter e fruscio, Mix SOURCE/TAPE con Auto Gain, EQ da console e compressore prima o dopo il nastro, fino al 7.1.4. Mac 1.0.1; Windows e Linux 1.0.1 Beta (VST3).",
     "FCP NASTRO is a tape machine with the console around it. It records your track on a tape model and plays it back: Drive pushes the level on tape, the highs saturate first, transients get rounder, the low end takes the head bump of the machine and the transport adds wow & flutter and hiss, as much as you want.":
       "FCP NASTRO è un registratore a nastro con la console intorno. Registra la traccia su un modello di nastro e la riproduce: il Drive spinge il livello sul nastro, gli acuti saturano per primi, i transienti si arrotondano, i bassi prendono l’head bump della macchina e il trasporto aggiunge wow & flutter e fruscio, quanto ne vuoi.",
     "Seven machines calibrated on measurements of tape recorders, from a 1/2\" 2-track for mastering to a 4-track cassette, with three speeds and three tape types. A 3-band console EQ and a compressor/limiter work before or after the tape, and Auto Gain keeps the level steady so you judge the sound, not the volume.":
@@ -462,10 +463,10 @@
       "16 preset di fabbrica (mix bus, mastering, batteria, basso, voce…) e i tuoi preset",
     "NASTRO SCOPE · SONO":
       "NASTRO SCOPE · SONO",
-    "NASTRO 1.0.0 Beta: Windows 10 / 11 (64 bit, WebView2) or Linux (64 bit, glibc 2.28+), VST3":
-      "NASTRO 1.0.0 Beta: Windows 10 / 11 (64 bit, WebView2) o Linux (64 bit, glibc 2.28+), VST3",
-    "An email at first launch (taken from FCP Factory, PRECISION or HOMER if you already gave it)":
-      "Un’email al primo avvio (la prende da FCP Factory, PRECISION o HOMER se l’hai già data)",
+    "NASTRO 1.0.1 Beta: Windows 10 / 11 (64 bit, WebView2) or Linux (64 bit, glibc 2.28+), VST3":
+      "NASTRO 1.0.1 Beta: Windows 10 / 11 (64 bit, WebView2) o Linux (64 bit, glibc 2.28+), VST3",
+    "An email at first launch (taken from FCP Factory or PRECISION if you already gave it)":
+      "Un’email al primo avvio (la prende da FCP Factory o PRECISION se l’hai già data)",
     "Free and open source. Attribution to Feliciano Chiriaco stays visible; the names and logos FCP and NASTRO are not licensed as trademarks. The VST3 SDK (Steinberg, MIT) and, on Windows, Microsoft WebView2 (Microsoft terms) keep their licences, included in the plug-ins. Donations to MID SIDE APS are voluntary.":
       "Gratuito e open source. L’attribuzione a Feliciano Chiriaco resta visibile; i nomi e i loghi FCP e NASTRO non sono concessi in licenza come marchi. Il VST3 SDK (Steinberg, MIT) e, su Windows, Microsoft WebView2 (termini Microsoft) mantengono le loro licenze, incluse nei plug-in. Le donazioni a MID SIDE APS sono volontarie.",
     "NASTRO page":
@@ -486,17 +487,17 @@
       "Un nuovo plug-in gratuito, AU e VST3: un registratore a nastro con sette macchine tarate, Drive, Bias, wow & flutter, un EQ da console e un compressore prima o dopo il nastro, e il multicanale fino al 7.1.4. Scaricalo dal sito o da FCP Factory.",
     "Discover NASTRO":
       "Scopri NASTRO",
-    "Download 1.0.0 for Apple Silicon Mac (macOS 11+) · .pkg with AU / VST3 and FCP Factory · 88 MB":
-      "Scarica la 1.0.0 per Mac Apple Silicon (macOS 11+) · .pkg con AU / VST3 e FCP Factory · 88 MB",
-    "Download 1.0.0 for Intel Mac (macOS 11+) · .pkg with AU / VST3 and FCP Factory · 94 MB":
-      "Scarica la 1.0.0 per Mac Intel (macOS 11+) · .pkg con AU / VST3 e FCP Factory · 94 MB",
-    "Download 1.0.0 Beta for Windows 10 / 11 · setup with VST3 and FCP Factory · 83 MB":
-      "Scarica la 1.0.0 Beta per Windows 10 / 11 · setup con VST3 e FCP Factory · 83 MB",
-    "Download 1.0.0 Beta for Linux (64 bit) · .tar.gz with VST3, install.sh and FCP Factory · 108 MB":
-      "Scarica la 1.0.0 Beta per Linux (64 bit) · .tar.gz con VST3, install.sh e FCP Factory · 108 MB",
+    "Download 1.0.1 for Apple Silicon Mac (macOS 11+) · .pkg with AU / VST3 and FCP Factory · 99 MB":
+      "Scarica la 1.0.1 per Mac Apple Silicon (macOS 11+) · .pkg con AU / VST3 e FCP Factory · 99 MB",
+    "Download 1.0.1 for Intel Mac (macOS 11+) · .pkg with AU / VST3 and FCP Factory · 105 MB":
+      "Scarica la 1.0.1 per Mac Intel (macOS 11+) · .pkg con AU / VST3 e FCP Factory · 105 MB",
+    "Download 1.0.1 Beta for Windows 10 / 11 · setup with VST3 and FCP Factory · 83 MB":
+      "Scarica la 1.0.1 Beta per Windows 10 / 11 · setup con VST3 e FCP Factory · 83 MB",
+    "Download 1.0.1 Beta for Linux (64 bit) · .tar.gz with VST3, install.sh and FCP Factory · 108 MB":
+      "Scarica la 1.0.1 Beta per Linux (64 bit) · .tar.gz con VST3, install.sh e FCP Factory · 108 MB",
     /* 11/12/2026: FCP NAVATA 1.0 (catalog.json, news.json, messages.json; tools/factory-navata.py) */
-    "Convolution and algorithmic reverb, AU / VST3, with an app to measure real spaces: 34 rooms, nine types, eleven MACHINES, HYBRID, tape ECHO and SPECTRAL, zero latency, up to 7.1.4 and Ambisonics. Mac 1.0.0; Windows and Linux 1.0.0 Beta.":
-      "Riverbero a convoluzione e algoritmico, AU / VST3, con un’app per misurare gli spazi veri: 34 stanze, nove tipi, undici MACHINE, HYBRID, ECHO a nastro e SPECTRAL, latenza zero, fino al 7.1.4 e all’Ambisonics. Mac 1.0.0; Windows e Linux 1.0.0 Beta.",
+    "Convolution and algorithmic reverb, AU / VST3, with an app to measure real spaces: 34 rooms, nine types, eleven MACHINES, HYBRID, tape ECHO and SPECTRAL, zero latency, up to 7.1.4 and Ambisonics. Mac 1.0.1; Windows and Linux 1.0.1 Beta.":
+      "Riverbero a convoluzione e algoritmico, AU / VST3, con un’app per misurare gli spazi veri: 34 stanze, nove tipi, undici MACHINE, HYBRID, ECHO a nastro e SPECTRAL, latenza zero, fino al 7.1.4 e all’Ambisonics. Mac 1.0.1; Windows e Linux 1.0.1 Beta.",
     "FCP NAVATA is a reverb with two souls. ROOMS · IR is a zero-latency convolution reverb: 34 spaces measured and rebuilt by NAVATA, from a vocal booth to a cathedral, your own measurements and any audio file dropped on the window. ALGORITHMS is an algorithmic reverb with nine types and eleven MACHINES, the characters of the digital reverbs that made history. HYBRID plays them together.":
       "FCP NAVATA è un riverbero con due anime. STANZE · IR è un riverbero a convoluzione senza latenza: 34 spazi misurati e ricostruiti da NAVATA, dalla cabina vocale alla cattedrale, le tue misure e qualsiasi file audio trascinato sulla finestra. ALGORITMI è un riverbero algoritmico con nove tipi e undici MACHINE, i caratteri dei riverberi digitali che hanno fatto la storia. HYBRID li suona insieme.",
     "With the NAVATA app you measure a real space, a church, a theatre, your own room: it plays a sweep through your speakers, records it with your microphones and computes the impulse response, with a verdict on the quality of the measurement. The MEASURE A SPACE button in the plug-in opens it, and the measurement lands in the room list.":
@@ -529,8 +530,8 @@
       "Le undici MACHINE",
     "macOS 11+ (Apple Silicon and Intel), a DAW that loads AU or VST3; to measure: an audio interface, a speaker and one or two microphones":
       "macOS 11+ (Apple Silicon e Intel), una DAW che carica AU o VST3; per misurare: una scheda audio, una cassa e uno o due microfoni",
-    "NAVATA 1.0.0 Beta: Windows 10 / 11 (64 bit, WebView2) or Linux (64 bit, glibc 2.28+), VST3 and measurement app":
-      "NAVATA 1.0.0 Beta: Windows 10 / 11 (64 bit, WebView2) o Linux (64 bit, glibc 2.28+), VST3 e app di misura",
+    "NAVATA 1.0.1 Beta: Windows 10 / 11 (64 bit, WebView2) or Linux (64 bit, glibc 2.28+), VST3 and measurement app":
+      "NAVATA 1.0.1 Beta: Windows 10 / 11 (64 bit, WebView2) o Linux (64 bit, glibc 2.28+), VST3 e app di misura",
     "An email at first launch (taken from FCP Factory or PRECISION if you already gave it)":
       "Un’email al primo avvio (la prende da FCP Factory o PRECISION se l’hai già data)",
     "Free and open source. Attribution to Feliciano Chiriaco stays visible; the names and logos FCP and NAVATA are not licensed as trademarks. The VST3 SDK (Steinberg, MIT), Electron (MIT), miniaudio (MIT-0) and, on Windows, Microsoft WebView2 (Microsoft terms) keep their licences, included in the plug-ins and the app. Donations to MID SIDE APS are voluntary.":
@@ -555,21 +556,25 @@
       "Un nuovo plug-in gratuito, AU e VST3: un riverbero a convoluzione e algoritmico con 34 stanze, undici MACHINE, HYBRID, ECHO e SPECTRAL, e un’app per misurare i tuoi spazi. Scaricalo dal sito o da FCP Factory.",
     "Discover NAVATA":
       "Scopri NAVATA",
-    "Download 1.0.0 for Apple Silicon Mac (macOS 11+) · .pkg with AU / VST3, app and FCP Factory · 188 MB":
-      "Scarica la 1.0.0 per Mac Apple Silicon (macOS 11+) · .pkg con AU / VST3, app e FCP Factory · 188 MB",
-    "Download 1.0.0 for Intel Mac (macOS 11+) · .pkg with AU / VST3, app and FCP Factory · 200 MB":
-      "Scarica la 1.0.0 per Mac Intel (macOS 11+) · .pkg con AU / VST3, app e FCP Factory · 200 MB",
-    "Download 1.0.0 Beta for Windows 10 / 11 · setup with VST3, app and FCP Factory · 165 MB":
-      "Scarica la 1.0.0 Beta per Windows 10 / 11 · setup con VST3, app e FCP Factory · 165 MB",
-    "Download 1.0.0 Beta for Linux (64 bit) · .tar.gz with VST3, app, install.sh and FCP Factory · 217 MB":
-      "Scarica la 1.0.0 Beta per Linux (64 bit) · .tar.gz con VST3, app, install.sh e FCP Factory · 217 MB",
+    "Download 1.0.1 for Apple Silicon Mac (macOS 11+) · .pkg with AU / VST3, app and FCP Factory · 198 MB":
+      "Scarica la 1.0.1 per Mac Apple Silicon (macOS 11+) · .pkg con AU / VST3, app e FCP Factory · 198 MB",
+    "Download 1.0.1 for Intel Mac (macOS 11+) · .pkg with AU / VST3, app and FCP Factory · 210 MB":
+      "Scarica la 1.0.1 per Mac Intel (macOS 11+) · .pkg con AU / VST3, app e FCP Factory · 210 MB",
+    "Download 1.0.1 Beta for Windows 10 / 11 · setup with VST3, app and FCP Factory · 165 MB":
+      "Scarica la 1.0.1 Beta per Windows 10 / 11 · setup con VST3, app e FCP Factory · 165 MB",
+    "Download 1.0.1 Beta for Linux (64 bit) · .tar.gz with VST3, app, install.sh and FCP Factory · 217 MB":
+      "Scarica la 1.0.1 Beta per Linux (64 bit) · .tar.gz con VST3, app, install.sh e FCP Factory · 217 MB",
     /* 10/12/2026: FCP DESY 1.0 (catalog.json, news.json, messages.json; DESY/tools/factory-desy.py) */
+    "FCP DESY 1.0.2: the new name in Logic Pro too":
+      "FCP DESY 1.0.2: il nome nuovo anche in Logic Pro",
+    "If you had installed the first version, Logic Pro could keep showing the de-esser with its previous name. 1.0.2 makes Logic read the plug-in again, so the list says FCP DESY. The sound, the controls and your projects do not change.":
+      "A chi aveva installato la prima versione, Logic Pro poteva mostrare ancora il de-esser con il nome precedente. La 1.0.2 fa rileggere il plugin a Logic, così nell’elenco compare FCP DESY. Suono, comandi e progetti non cambiano.",
     "FCP DESY 1.0.1: a new name for the de-esser":
       "FCP DESY 1.0.1: il de-esser ha un nome nuovo",
     "The de-esser for vocals is now called DESY, thanks to the person who pointed it out. With 1.0.1, projects you already saved open with the same settings and the installer removes the previous version. Donations and supporters stay valid.":
       "Il de-esser per la voce ora si chiama DESY, grazie a chi me l’ha fatto notare. Con la 1.0.1 i progetti già salvati si aprono con le stesse impostazioni e l’installer toglie la versione precedente. Donazioni e sostenitori restano validi.",
-    "De-esser for vocals, AU / VST3: tames the esses without a lisp and without eating the t's. Target level, T Guard for t, k and p, the whole ess lowered like a fader, Delta to hear the cut, up to 7.1.4. Mac 1.0.1; Windows and Linux 1.0.1 Beta (VST3).":
-      "De-esser per la voce, AU / VST3: doma le esse senza renderle scialenghe e senza mangiare le t. Livello obiettivo, T Guard per t, k e p, tutta la esse abbassata come un fader, Delta per sentire il taglio, fino al 7.1.4. Mac 1.0.1; Windows e Linux 1.0.1 Beta (VST3).",
+    "De-esser for vocals, AU / VST3: tames the esses without a lisp and without eating the t's. Target level, T Guard for t, k and p, the whole ess lowered like a fader, Delta to hear the cut, up to 7.1.4. Mac 1.0.3; Windows and Linux 1.0.3 Beta (VST3).":
+      "De-esser per la voce, AU / VST3: doma le esse senza renderle scialenghe e senza mangiare le t. Livello obiettivo, T Guard per t, k e p, tutta la esse abbassata come un fader, Delta per sentire il taglio, fino al 7.1.4. Mac 1.0.3; Windows e Linux 1.0.3 Beta (VST3).",
     "FCP DESY is a de-esser for vocals: it turns down esses that are too loud and leaves everything else alone. It recognises every ess 8 ms ahead, brings it to a target level relative to the voice and lowers it as a whole, like a fader, so the ess keeps its colour and does not lisp.":
       "FCP DESY è un de-esser per la voce: abbassa le esse troppo forti e lascia stare tutto il resto. Riconosce ogni esse con 8 ms di anticipo, la porta a un livello obiettivo rispetto alla voce e la abbassa tutta insieme, come un fader, così la s non cambia colore e non diventa scialenga.",
     "It was born on a rap vocal with very loud esses around 10 kHz: to tame them, classic de-essers turned the s into \"sh\" and ate the t's of \"stare\", \"strano\", \"artisti\". DESY protects the bursts of t, k and p (T Guard), limits the cut with Range (5 dB, set with listening tests) and with Delta lets you hear only what it removes.":
@@ -598,8 +603,8 @@
       "DELTA: solo il taglio",
     "The help line":
       "La riga d’aiuto",
-    "DESY 1.0.1 Beta: Windows 10 / 11 (64 bit, WebView2) or Linux (64 bit, glibc 2.28+), VST3":
-      "DESY 1.0.1 Beta: Windows 10 / 11 (64 bit, WebView2) o Linux (64 bit, glibc 2.28+), VST3",
+    "DESY 1.0.3 Beta: Windows 10 / 11 (64 bit, WebView2) or Linux (64 bit, glibc 2.28+), VST3":
+      "DESY 1.0.3 Beta: Windows 10 / 11 (64 bit, WebView2) o Linux (64 bit, glibc 2.28+), VST3",
     "An email at first launch (taken from FCP Factory or PRECISION if you already gave it)":
       "Un’email al primo avvio (la prende da FCP Factory o PRECISION se l’hai già data)",
     "Free and open source. Attribution to Feliciano Chiriaco stays visible; the names and logos FCP and DESY are not licensed as trademarks. The VST3 SDK (Steinberg, MIT) and, on Windows, Microsoft WebView2 (Microsoft terms) keep their licences, included in the plug-ins. Donations to MID SIDE APS are voluntary and unlock nothing.":
@@ -622,14 +627,152 @@
       "Un nuovo plug-in gratuito, AU e VST3: un de-esser per la voce che doma le esse senza renderle scialenghe e senza mangiare le t, con livello obiettivo, T Guard, Delta e il multicanale fino al 7.1.4. Scaricalo dal sito o da FCP Factory.",
     "Discover DESY":
       "Scopri DESY",
-    "Download 1.0.1 for Apple Silicon Mac (macOS 11+) · .pkg with AU / VST3 and FCP Factory · 88 MB":
-      "Scarica la 1.0.1 per Mac Apple Silicon (macOS 11+) · .pkg con AU / VST3 e FCP Factory · 88 MB",
-    "Download 1.0.1 for Intel Mac (macOS 11+) · .pkg with AU / VST3 and FCP Factory · 94 MB":
-      "Scarica la 1.0.1 per Mac Intel (macOS 11+) · .pkg con AU / VST3 e FCP Factory · 94 MB",
-    "Download 1.0.1 Beta for Windows 10 / 11 · setup with VST3 and FCP Factory · 83 MB":
-      "Scarica la 1.0.1 Beta per Windows 10 / 11 · setup con VST3 e FCP Factory · 83 MB",
-    "Download 1.0.1 Beta for Linux (64 bit) · .tar.gz with VST3, install.sh and FCP Factory · 108 MB":
-      "Scarica la 1.0.1 Beta per Linux (64 bit) · .tar.gz con VST3, install.sh e FCP Factory · 108 MB",
+    "Download 1.0.3 for Apple Silicon Mac (macOS 11+) · .pkg with AU / VST3 and FCP Factory · 99 MB":
+      "Scarica la 1.0.3 per Mac Apple Silicon (macOS 11+) · .pkg con AU / VST3 e FCP Factory · 99 MB",
+    "Download 1.0.3 for Intel Mac (macOS 11+) · .pkg with AU / VST3 and FCP Factory · 105 MB":
+      "Scarica la 1.0.3 per Mac Intel (macOS 11+) · .pkg con AU / VST3 e FCP Factory · 105 MB",
+    "Download 1.0.3 Beta for Windows 10 / 11 · setup with VST3 and FCP Factory · 83 MB":
+      "Scarica la 1.0.3 Beta per Windows 10 / 11 · setup con VST3 e FCP Factory · 83 MB",
+    "Download 1.0.3 Beta for Linux (64 bit) · .tar.gz with VST3, install.sh and FCP Factory · 108 MB":
+      "Scarica la 1.0.3 Beta per Linux (64 bit) · .tar.gz con VST3, install.sh e FCP Factory · 108 MB",
+    /* FCP CORISTA (catalog.json, news.json, messages.json; tools/factory-corista.py) */
+    "Pitch editor for voice, instruments and chords, app and AU / VST3: an assistant finds the key and tunes the notes, then you edit each one by hand. LIVE tunes the microphone. Mac 1.0.2; Windows 1.0.2 Beta; Linux 1.0.2 Beta.":
+      "Editor di intonazione per voce, strumenti e accordi, app e AU / VST3: un assistente trova la tonalità e intona le note, poi ognuna si ritocca a mano. LIVE intona il microfono. Mac 1.0.2; Windows 1.0.2 Beta; Linux 1.0.2 Beta.",
+    "FCP CORISTA is a pitch editor inside your DAW and a standalone app for your audio files. Give it the part: the assistant splits it into notes, finds the key and moves the notes onto the scale, marking the doubtful ones. Then you edit every note by hand: pitch, start, end, position in time, vibrato and drift.":
+      "FCP CORISTA è un editor di intonazione dentro la DAW e un’app autonoma per i tuoi file audio. Dai la parte: l’assistente la divide in note, trova la tonalità e sposta le note sulla scala, segnalando quelle dubbie. Poi ritocchi ogni nota a mano: altezza, inizio, fine, posizione nel tempo, vibrato e oscillazione.",
+    "It works on voices and single-note instruments and on chords, where every note moves on its own. With LIVE it tunes the microphone while you sing, from natural to the hard effect.":
+      "Lavora su voci e strumenti a una nota per volta e sugli accordi, dove ogni nota si sposta da sola. Con LIVE intona il microfono mentre canti, dal naturale all’effetto hard.",
+    "Your audio never leaves your computer. Version 0.3 was tested on Mac in Logic Pro, REAPER and Ableton Live 12; 1.0.2 passed the automatic tests and has not been retested in the DAWs yet. The Windows and Linux versions are Beta and have never been tested on real computers; on Linux the app has the full editor, while the plug-in has no window yet, so in the DAW only LIVE works.":
+      "L’audio non lascia mai il tuo computer. La 0.3 è stata provata su Mac in Logic Pro, REAPER e Ableton Live 12; la 1.0.2 ha superato le prove automatiche e nelle DAW è ancora da riprovare. Le versioni Windows e Linux sono Beta e non sono mai state provate su computer veri; su Linux l’app ha l’editor completo, mentre il plugin non ha ancora la finestra, quindi nella DAW funziona solo LIVE.",
+    "Assistant: finds the key, tunes every note to the scale and marks the ones to check":
+      "Assistente: trova la tonalità, intona ogni nota sulla scala e segnala quelle da controllare",
+    "Every note by hand: pitch, timing, length, split, join, mute, copy and paste":
+      "Ogni nota a mano: altezza, tempo, durata, dividi, unisci, mute, copia e incolla",
+    "Natural, Modern and Hard styles, with Strength, Drift, Vibrato, Glide, Level and Timing":
+      "Stili Natural, Modern e Hard, con Strength, Drift, Vibrato, Glide, Level e Timing",
+    "Chords: every note of a chord is separate (recognition is not perfect: a few notes may need fixing)":
+      "Accordi: ogni nota dell’accordo è separata (il riconoscimento non è perfetto: qualche nota va corretta)",
+    "LIVE: tunes the microphone as you sing, one voice at a time":
+      "LIVE: intona il microfono mentre canti, una voce per volta",
+    "Follows the DAW timeline: bars, meter, tempo changes and loop; no ARA needed":
+      "Segue la timeline della DAW: battute, metro, cambi di tempo e loop; non serve ARA",
+    "Export the tuned part as WAV and the notes as MIDI":
+      "Esporta la parte intonata in WAV e le note in MIDI",
+    "Standalone app: open audio files without a DAW, one window each, and save the session":
+      "App autonoma: apre i file audio senza DAW, una finestra ciascuno, e salva la sessione",
+    "Editing a note":
+      "Il ritocco di una nota",
+    "Chords, note by note":
+      "Accordi, nota per nota",
+    "LIVE with the microphone":
+      "LIVE col microfono",
+    "macOS 11+ (Apple Silicon and Intel): app, AU and VST3. Windows 10/11 64-bit (Beta): app and VST3. Linux 64-bit (Beta): app and VST3 (LIVE only in the DAW)":
+      "macOS 11+ (Apple Silicon e Intel): app, AU e VST3. Windows 10/11 a 64 bit (Beta): app e VST3. Linux a 64 bit (Beta): app e VST3 (nella DAW solo LIVE)",
+    "The app runs on its own; the plug-ins need a DAW that loads AU or VST3 (CORISTA goes first on the track). Mono and stereo":
+      "L’app funziona da sola; i plugin vogliono una DAW che carica AU o VST3 (CORISTA va per primo sulla traccia). Mono e stereo",
+    "An email at first launch (taken from FCP Factory or PRECISION if you already gave it)":
+      "Un’email al primo avvio (la prende da FCP Factory o PRECISION se l’hai già data)",
+    "Free and open source. Attribution to Feliciano Chiriaco stays visible; the names and logos FCP and CORISTA are not licensed as trademarks. The VST3 SDK (Steinberg, MIT) and WebView2 (Microsoft, BSD-3, Windows) keep their licences, included in the plug-ins. Donations to MID SIDE APS are voluntary and unlock nothing.":
+      "Gratuito e open source. L’attribuzione a Feliciano Chiriaco resta visibile; i nomi e i loghi FCP e CORISTA non sono concessi in licenza come marchi. Il VST3 SDK (Steinberg, MIT) e WebView2 (Microsoft, BSD-3, Windows) mantengono le loro licenze, incluse nei plug-in. Le donazioni a MID SIDE APS sono volontarie e non sbloccano niente.",
+    "CORISTA page":
+      "Pagina di CORISTA",
+    "CORISTA · Manual (English)":
+      "CORISTA · Manuale (inglese)",
+    "The assistant, editing the notes, chords, LIVE, shortcuts":
+      "L’assistente, il ritocco delle note, gli accordi, LIVE, le scorciatoie",
+    "CORISTA · Quick guide (English)":
+      "CORISTA · Guida rapida (inglese)",
+    "First steps on one page":
+      "I primi passi in una pagina",
+    "FCP CORISTA 1.0: pitch editor for voice and chords":
+      "FCP CORISTA 1.0: editor di intonazione per voce e accordi",
+    "CORISTA is new free software to tune voices, instruments and chords inside your DAW, or as an app on audio files. Give it the part and the assistant finds the key and tunes the notes; then you edit each one by hand. LIVE tunes the microphone while you sing. For Mac; Windows and Linux in Beta, never tested on real computers (LIVE only on Linux). Manual and quick guide in English and Italian.":
+      "CORISTA è un software gratuito nuovo per intonare voci, strumenti e accordi dentro la DAW, o come app sui file audio. Dai la parte e l’assistente trova la tonalità e intona le note; poi le ritocchi una per una. LIVE intona il microfono mentre canti. Per Mac; Windows e Linux in Beta, mai provati su computer veri (su Linux il plugin nella DAW fa solo LIVE; l’app è completa). Manuale e guida rapida in inglese e italiano.",
+    "New: FCP CORISTA 1.0":
+      "Novità: FCP CORISTA 1.0",
+    "New free software to tune voice, instruments and chords in your DAW or in the app: an assistant finds the key, you edit every note, LIVE tunes the microphone. App and AU/VST3 plug-ins for Mac, Windows and Linux Beta. Download it from the site or from FCP Factory.":
+      "Un software gratuito nuovo per intonare voce, strumenti e accordi nella DAW: un assistente trova la tonalità, tu ritocchi ogni nota, LIVE intona il microfono. App e plugin AU/VST3 per Mac, Windows e Linux Beta. Scaricalo dal sito o da FCP Factory.",
+    "Discover CORISTA":
+      "Scopri CORISTA",
+    "Download 1.0.2 for Apple Silicon Mac (macOS 11+) · .pkg with app, AU / VST3 and FCP Factory · 198 MB":
+      "Scarica la 1.0.2 per Mac Apple Silicon (macOS 11+) · .pkg con app, AU / VST3 e FCP Factory · 198 MB",
+    "Download 1.0.2 for Intel Mac (macOS 11+) · .pkg with app, AU / VST3 and FCP Factory · 210 MB":
+      "Scarica la 1.0.2 per Mac Intel (macOS 11+) · .pkg con app, AU / VST3 e FCP Factory · 210 MB",
+    "Download 1.0.2 Beta for Windows · setup with app, VST3 and FCP Factory · 167 MB":
+      "Scarica la 1.0.2 Beta per Windows · setup con app, VST3 e FCP Factory · 167 MB",
+    "Download 1.0.2 Beta for Linux · .tar.gz with app, VST3 and FCP Factory · 216 MB":
+      "Scarica la 1.0.2 Beta per Linux · .tar.gz con app, VST3 e FCP Factory · 216 MB",
+    /* FCP RESTAURO (catalog.json, news.json, messages.json; tools/factory-restauro.py) */
+    "Audio restoration with an assistant that cleans by itself: an app built around the spectrum, the same editor inside your DAW and 14 live modules, AU / VST3. Voice separation, ready-made chains, everything on your computer. Mac 1.4.2; Windows and Linux 1.4.2 Beta.":
+      "Restauro audio con un assistente che pulisce da solo: app con lo spettro, lo stesso editor dentro la DAW e 14 moduli dal vivo, AU / VST3. Voce separata dal resto, catene pronte, tutto nel tuo computer. Mac 1.4.2; Windows e Linux 1.4.2 Beta.",
+    "FCP RESTAURO cleans damaged recordings: hiss, hum, clicks, mouth noise, clipped peaks, room, wind, breaths, harsh esses. Open a file and press CLEAN IT: the assistant recognises what is playing, measures the damage, tries the settings on your audio and builds the chain by itself, keeping the strongest cleaning that does not lower the body of the voice. You can also write what is wrong, in English or Italian.":
+      "FCP RESTAURO pulisce le registrazioni rovinate: fruscio, ronzio, click, schiocchi di bocca, picchi tagliati, stanza, vento, respiri, esse dure. Apri un file e premi CLEAN IT: l’assistente riconosce che cosa suona, misura i difetti, prova le regolazioni sul tuo audio e costruisce la catena da solo, con la pulizia più forte che non abbassa il corpo della voce. Puoi anche scrivergli che cosa non va, in italiano o in inglese.",
+    "Then you work on the spectrum: select a time, a frequency, a rectangle, or draw with the lasso or the brush, and the module works only in there. The same editor opens inside your DAW: CAPTURE records the track while it plays, and with IN TRACK the project plays the clean version in place of the original.":
+      "Poi lavori sullo spettro: selezioni un tempo, una frequenza, un rettangolo, oppure disegni con il lazo o il pennello, e il modulo agisce solo lì dentro. Lo stesso editor si apre dentro la DAW: CAPTURE registra la traccia mentre suona, e con IN TRACK il progetto suona la versione pulita al posto dell’originale.",
+    "AU and VST3 plug-ins: FCP RESTAURO with the live chain and the spectrum, plus 14 small single modules. Your audio never leaves your computer. Version 1.4.0 was tested in Logic Pro, Ableton Live 12 and REAPER on Apple Silicon; 1.4.2 brings small fixes and has not been retested in the DAWs yet; not yet tested on Intel Macs. Windows and Linux builds are in Beta, not yet tested on real computers.":
+      "Plug-in AU e VST3: FCP RESTAURO con la catena dal vivo e lo spettro, più 14 moduli piccoli staccati. L’audio non lascia mai il tuo computer. La 1.4.0 è stata provata in Logic Pro, Ableton Live 12 e REAPER su Apple Silicon; la 1.4.2 ha piccole correzioni e nelle DAW è ancora da riprovare; su Mac Intel non è ancora provato. Le versioni Windows e Linux sono in Beta, non ancora provate su computer veri.",
+    "Assistant: recognises speech, singing, music and old records, measures the damage and tries every setting on the audio":
+      "Assistente: riconosce parlato, canto, musica e dischi vecchi, misura i difetti e prova ogni regolazione sull’audio",
+    "Write what is wrong in your own words, in English or Italian: you see the chain before it runs":
+      "Scrivi a parole che cosa non va, in italiano o in inglese: vedi la catena prima che parta",
+    "Spectrum with time, frequency, rectangle, lasso and brush selections; outside the selection the sound stays identical":
+      "Spettro con selezioni di tempo, frequenza, rettangolo, lazo e pennello; fuori dalla selezione il suono resta identico",
+    "RETOUCH removes a single sound and fills the hole; FIND ALIKE finds the other sounds like it":
+      "RETOUCH toglie un suono solo e riempie il buco; FIND ALIKE trova gli altri uguali",
+    "Voice Only: a neural network separates the voice from everything else, on your computer":
+      "Voice Only: una rete neurale separa la voce da tutto il resto, nel tuo computer",
+    "Inside the DAW: CAPTURE, clean, IN TRACK, with no exporting and importing back":
+      "Dentro la DAW: CAPTURE, pulisci, IN TRACK, senza esportare e reimportare",
+    "14 live modules as small plug-ins: Clipping, Clicks, Crackle, Mouth Noise, Hum, Plosives, Noise, Less Room, Wind, Breaths, Esses, Tone, Steady Level, Pauses":
+      "14 moduli dal vivo come plugin piccoli: Clipping, Clicks, Crackle, Mouth Noise, Hum, Plosives, Noise, Less Room, Wind, Breaths, Esses, Tone, Steady Level, Pauses",
+    "Lost Highs, Tape Drift, Dropouts, Bleed, Feedback, Guitar Noise, Stretch & Tune, Delivery Level in LUFS and more in the editor":
+      "Nell’editor anche Lost Highs, Tape Drift, Dropouts, Bleed, Feedback, Guitar Noise, Stretch & Tune, Delivery Level in LUFS e altri",
+    "14 ready-made chains and your own; MANY FILES runs the same chain on many files":
+      "14 catene pronte e le tue; MANY FILES passa la stessa catena su tanti file",
+    "The assistant":
+      "L’assistente",
+    "The spectrum inside the DAW":
+      "Lo spettro dentro la DAW",
+    "The single modules":
+      "I moduli staccati",
+    "macOS 11+ (Apple Silicon and Intel). The app works on its own; the plug-ins need a DAW that loads AU or VST3":
+      "macOS 11+ (Apple Silicon e Intel). L’app funziona da sola; per i plugin serve una DAW che carica AU o VST3",
+    "In the DAW the live chain has 335 ms of latency, compensated: use it to clean and mix, not to monitor while recording":
+      "Nella DAW la catena dal vivo ha 335 ms di latenza, compensata: serve per pulire e mixare, non per ascoltarsi mentre si registra",
+    "Windows 10/11 and Linux (Beta): app for WAV, MP3 and FLAC, VST3 plug-in; on Linux the plug-in shows the DAW controls":
+      "Windows 10/11 e Linux (Beta): app per WAV, MP3 e FLAC, plugin VST3; su Linux il plugin mostra i controlli della DAW",
+    "An email at first launch (taken from FCP Factory or PRECISION if you already gave it)":
+      "Un’email al primo avvio (la prende da FCP Factory o PRECISION se l’hai già data)",
+    "Free and open source. Attribution to Feliciano Chiriaco stays visible; the names and logos FCP and RESTAURO are not licensed as trademarks. The VST3 SDK (Steinberg, MIT), Electron (MIT), YAMNet (Google, Apache 2.0) and HTDemucs (Meta, MIT) keep their licences, included in the plug-ins and the app. Donations to MID SIDE APS are voluntary and unlock nothing.":
+      "Gratuito e open source. L’attribuzione a Feliciano Chiriaco resta visibile; i nomi e i loghi FCP e RESTAURO non sono concessi in licenza come marchi. Il VST3 SDK (Steinberg, MIT), Electron (MIT), YAMNet (Google, Apache 2.0) e HTDemucs (Meta, MIT) mantengono le loro licenze, incluse nei plug-in e nell’app. Le donazioni a MID SIDE APS sono volontarie e non sbloccano niente.",
+    "RESTAURO page":
+      "Pagina di RESTAURO",
+    "RESTAURO · Manual (English)":
+      "RESTAURO · Manuale (inglese)",
+    "The assistant, the spectrum and selections, every module, the chains, the DAW and the single plug-ins":
+      "L’assistente, lo spettro e le selezioni, ogni modulo, le catene, la DAW e i plugin staccati",
+    "RESTAURO · Quick guide (English)":
+      "RESTAURO · Guida rapida (inglese)",
+    "First steps in two pages":
+      "I primi passi in due pagine",
+    "FCP RESTAURO 1.4: audio restoration with an assistant":
+      "FCP RESTAURO 1.4: restauro audio con un assistente",
+    "RESTAURO is new software to clean damaged recordings. Open a file and the assistant recognises the sound, measures the damage and builds the chain by itself; then work on the spectrum with lasso and brush, in the app or inside your DAW. It removes hiss, hum, clicks, room and breaths, separates the voice from the music and has 14 modules to use live. Your audio never leaves your computer. For Mac, Windows and Linux (the last two in Beta); manual and quick guide in English and Italian.":
+      "RESTAURO è un software nuovo per pulire le registrazioni rovinate. Apri un file e l’assistente riconosce il suono, misura i difetti e costruisce la catena da solo; poi lavori sullo spettro con lazo e pennello, nell’app o dentro la DAW. Toglie fruscio, ronzio, click, stanza e respiri, separa la voce dalla musica e ha 14 moduli da usare dal vivo. L’audio non lascia mai il tuo computer. Per Mac, Windows e Linux (questi due in Beta); manuale e guida rapida in inglese e italiano.",
+    "New: FCP RESTAURO 1.4":
+      "Novità: FCP RESTAURO 1.4",
+    "New free software to clean damaged recordings: an assistant that builds the chain by itself, a spectrum you work on in the app or inside your DAW, voice separation and 14 live modules, AU and VST3. Download it from the site or from FCP Factory.":
+      "Un software gratuito nuovo per pulire le registrazioni rovinate: un assistente che costruisce la catena da solo, lo spettro su cui lavorare nell’app o dentro la DAW, la voce separata dal resto e 14 moduli dal vivo, AU e VST3. Scaricalo dal sito o da FCP Factory.",
+    "Discover RESTAURO":
+      "Scopri RESTAURO",
+    "Download 1.4.2 for Apple Silicon Mac (macOS 11+) · .pkg with app, AU / VST3 and FCP Factory · 319 MB":
+      "Scarica la 1.4.2 per Mac Apple Silicon (macOS 11+) · .pkg con app, AU / VST3 e FCP Factory · 319 MB",
+    "Download 1.4.2 for Intel Mac (macOS 11+) · .pkg with app, AU / VST3 and FCP Factory · 331 MB":
+      "Scarica la 1.4.2 per Mac Intel (macOS 11+) · .pkg con app, AU / VST3 e FCP Factory · 331 MB",
+    "Download 1.4.2 for Windows (Beta) · setup with app, VST3 and FCP Factory · 258 MB":
+      "Scarica la 1.4.2 per Windows (Beta) · setup con app, VST3 e FCP Factory · 258 MB",
+    "Download 1.4.2 for Linux (Beta) · .tar.gz with app, VST3 and FCP Factory · 309 MB":
+      "Scarica la 1.4.2 per Linux (Beta) · .tar.gz con app, VST3 e FCP Factory · 309 MB",
     'AU · VST3 plug-in':
       'Plug-in AU · VST3',
     'FCP Factory is here': 'È arrivata FCP Factory',
@@ -638,7 +781,7 @@
   };
   /* nomi, termini tecnici e valori che restano uguali (cosi' FL.missing() non li segnala) */
   const KEEP = ['Factory', 'Feliciano Chiriaco Plugins', 'GitHub', 'felicianochiriaco.it', 'felicianochiriaco.it ↗', 'VIXER', 'FLUID', 'FLUID Standalone', 'FLUID Standalone beta',
-    'FCP TouchR Bridge', 'FCP TouchR Bridge beta', 'TouchR Bridge', 'FCP PRECISION', 'PRECISION', 'PRECISION 1.5', 'FCP HOMER', 'HOMER', '📄 HOMER · Manuale (italiano)', '📄 HOMER · Guida rapida (italiano)', 'FCP SATH', 'SATH', 'SATH 1.0', '📄 SATH · Manuale (italiano)', '📄 SATH · Guida rapida (italiano)', 'FCP NASTRO', 'NASTRO', 'NASTRO 1.0', 'NASTRO SCOPE · STEREO', '📄 NASTRO · Manuale (italiano)', '📄 NASTRO · Guida rapida (italiano)', 'FCP DESY', 'DESY', 'DESY 1.0', 'DESY SCOPE', '📄 DESY · Manuale (italiano)', '📄 DESY · Guida rapida (italiano)', 'FCP NAVATA', 'NAVATA', 'NAVATA 1.0', 'SPECTRAL', '📄 NAVATA · Manuale (italiano)', '📄 NAVATA · Guida rapida (italiano)', 'VIRTUAL DAC', 'FCP Factory', 'FCP Remote', 'SMOKE', 'SHAPEZ', 'HUMAN', 'DHRON', 'BODY',
+    'FCP TouchR Bridge', 'FCP TouchR Bridge beta', 'TouchR Bridge', 'FCP PRECISION', 'PRECISION', 'PRECISION 1.5', 'FCP HOMER', 'HOMER', '📄 HOMER · Manuale (italiano)', '📄 HOMER · Guida rapida (italiano)', 'FCP SATH', 'SATH', 'SATH 1.0', '📄 SATH · Manuale (italiano)', '📄 SATH · Guida rapida (italiano)', 'FCP NASTRO', 'NASTRO', 'NASTRO 1.0', 'NASTRO SCOPE · STEREO', '📄 NASTRO · Manuale (italiano)', '📄 NASTRO · Guida rapida (italiano)', 'FCP DESY', 'DESY', 'DESY 1.0', 'DESY SCOPE', '📄 DESY · Manuale (italiano)', '📄 DESY · Guida rapida (italiano)', 'FCP NAVATA', 'NAVATA', 'NAVATA 1.0', 'SPECTRAL', '📄 NAVATA · Manuale (italiano)', '📄 NAVATA · Guida rapida (italiano)', 'FCP CORISTA', 'CORISTA', 'CORISTA 1.0', 'LIVE', '📄 CORISTA · Manuale (italiano)', '📄 CORISTA · Guida rapida (italiano)', 'FCP RESTAURO', 'RESTAURO', 'RESTAURO 1.4', 'CHAINS', '📄 RESTAURO · Manuale (italiano)', '📄 RESTAURO · Guida rapida (italiano)', 'VIRTUAL DAC', 'FCP Factory', 'FCP Remote', 'SMOKE', 'SHAPEZ', 'HUMAN', 'DHRON', 'BODY',
     'Mac', 'Windows', 'Linux', 'PDF', 'English', 'Italiano', 'Tour', 'Mapping', 'Crossings', 'Master EQ', 'GNU AGPL-3.0', 'REAPER 7', 'REAPER + X-Touch', 'Voice protection', 'Passive EQ with RTA', 'Classic clipper',
     'BODY · HUMAN · SHAPEZ · DHRON', 'SMOKE, SHAPEZ, HUMAN, DHRON, BODY', 'On, Solo, lock, P, Level, Blend', 'MIDI Map, Push, OSC, TouchOSC, Ableton, Max, Pure Data, TouchDesigner',
     'Passive EQ, colour comp, Glue, multiband, de-esser, saturation, transients, stereo, clipper, limiter', 'Arp, audio trigger, key zones',

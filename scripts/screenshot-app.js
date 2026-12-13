@@ -12,7 +12,7 @@ function preload(lang) { // finto window.factory: stesse funzioni di preload.js,
 const ok = v => () => Promise.resolve(v), CAT = ${catalog}, NEWS = ${news};
 contextBridge.exposeInMainWorld('factory', { api: 2,
   info: ok({ platform: 'darwin', mode: '', version: '1.0.0' }), catalog: ok(CAT), news: ok(NEWS),
-  installed: ok({ vixer: '2.4.0', fluid: '1.0.0', precision: '1.5.0' }),
+  installed: ok(Object.fromEntries(CAT.products.filter(p => /^(vixer|fluid|precision)$/.test(p.id)).map(p => [p.id, p.version]))),
   email: ok('tester@example.com'), setEmail: ok({ ok: true }), status: ok({ ok: true, known: true, donor: true, products: ['vixer'] }),
   open: ok(true), launch: ok(true), patches: ok({ ok: true, packs: [] }), messages: ok([]), patchGet: ok({ ok: false }) });`;
 }

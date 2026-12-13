@@ -1,6 +1,30 @@
 {
  "items": [
   {
+   "date": "2026-12-13",
+   "title": "Supporters are recognised automatically",
+   "text": "New versions of VIXER, FLUID, PRECISION, DESY, HOMER, NASTRO, NAVATA, SATH, RESTAURO and CORISTA: if your email is in the supporters list, the software notices it by itself when it opens and shows what you support. Sound, controls and projects do not change. Update from FCP Factory or from the site.",
+   "url": "https://felicianochiriaco.it/software.html"
+  },
+  {
+   "date": "2026-12-13",
+   "title": "FCP RESTAURO 1.4: audio restoration with an assistant",
+   "text": "RESTAURO is new software to clean damaged recordings. Open a file and the assistant recognises the sound, measures the damage and builds the chain by itself; then work on the spectrum with lasso and brush, in the app or inside your DAW. It removes hiss, hum, clicks, room and breaths, separates the voice from the music and has 14 modules to use live. Your audio never leaves your computer. For Mac, Windows and Linux (the last two in Beta); manual and quick guide in English and Italian.",
+   "url": "https://felicianochiriaco.it/software-restauro.html"
+  },
+  {
+   "date": "2026-12-13",
+   "title": "FCP CORISTA 1.0: pitch editor for voice and chords",
+   "text": "CORISTA is new free software to tune voices, instruments and chords inside your DAW, or as an app on audio files. Give it the part and the assistant finds the key and tunes the notes; then you edit each one by hand. LIVE tunes the microphone while you sing. For Mac; Windows and Linux in Beta, never tested on real computers (LIVE only on Linux). Manual and quick guide in English and Italian.",
+   "url": "https://felicianochiriaco.it/software-corista.html"
+  },
+  {
+   "date": "2026-12-12",
+   "title": "FCP DESY 1.0.2: the new name in Logic Pro too",
+   "text": "If you had installed the first version, Logic Pro could keep showing the de-esser with its previous name. 1.0.2 makes Logic read the plug-in again, so the list says FCP DESY. The sound, the controls and your projects do not change.",
+   "url": "https://felicianochiriaco.it/software-desy.html"
+  },
+  {
    "date": "2026-12-11",
    "title": "FCP DESY 1.0.1: a new name for the de-esser",
    "text": "The de-esser for vocals is now called DESY, thanks to the person who pointed it out. With 1.0.1, projects you already saved open with the same settings and the installer removes the previous version. Donations and supporters stay valid.",

@@ -35,18 +35,23 @@ const tile = (p, big) => p.icon ? `<div class="tile ic${big ? ' big' : ''}"><img
 const ver = v => v ? (/^\d/.test(v) ? 'v' + v : v) : '';
 // 10/12/2026: "tutti i software FCP" = il server da' anche un software fuori dalla famiglia VIXER (PRECISION, HOMER, ...): succede solo
 // con una donazione da 30 € o per il proprietario (server/Code.gs supCalc_, campo all). Prima si guardava solo 'precision'.
-function allFCP(st) { if (st && typeof st.all === 'boolean') return st.all; /* 10/12/2026: il server dice se e' FCP supporter */ const L = Array.isArray(st && st.products) ? st.products : []; return !!(st && st.donor) && L.some(x => !['vixer', 'fluid', 'shapez', 'dhron', 'body', 'human'].includes(x)); }
-// licenza per prodotto (D-14): la "pagina" dell'email. Solo informativa: non sblocca e non blocca niente.
+function allFCP(st) { if (st && Array.isArray(st.products) && st.products.includes('fcpall')) return true; /* 13/12/2026: gusci vecchi, senza 'all' (server status_) */ if (st && typeof st.all === 'boolean') return st.all; /* 10/12/2026: il server dice se e' FCP supporter */ const L = Array.isArray(st && st.products) ? st.products : []; return !!(st && st.donor) && L.some(x => !['vixer', 'fluid', 'shapez', 'dhron', 'body', 'human'].includes(x)); }
+// scritta del supporter (13/12/2026, Feliciano: solo il cuoricino e "Supporter [tipo] FCP All Access" o l'elenco dei software, senza prezzi)
+function supLabel(st) {
+  const L = Array.isArray(st.products) ? st.products : st.fluidDonor ? ['fluid'] : [], vix = st.donor || L.includes('vixer');
+  const t = (L.find(x => /^tipo[a-z]+$/.test(x)) || '').slice(4), head = 'Supporter ' + (t ? t[0].toUpperCase() + t.slice(1) + ' ' : '') + 'FCP ';
+  if (allFCP(st)) return head + 'All Access';
+  const fam = ['fluid', 'shapez', 'dhron', 'body', 'human'];
+  const own = L.filter(x => x !== 'vixer' && x !== 'fcpall' && !/^tipo/.test(x) && !(vix && fam.includes(x))).map(id => ((S.catalog.products.find(p => p.id === id) || {}).name || (id === 'sissy' ? 'DESY' : id.toUpperCase())).replace(/^FCP[ -]/, ''));
+  const names = (vix ? ['VIXER', 'FLUID'] : []).concat(own.filter((x, i, a) => a.indexOf(x) === i));
+  return names.length ? head + names.join(', ') : '';
+}
+// cuoricino sulla scheda dei software sostenuti. Solo informativo: non sblocca e non blocca niente.
 function lic(p) {
   const st = S.status; if (!S.email || !st || !st.ok || !st.known) return '';
-  // 04/12/2026 (Feliciano): VIXER 20 € con FLUID e motori, ogni altro software 10 €, tutti i software FCP 30 € (come server/Code.gs)
-  const prods = Array.isArray(st.products) ? st.products : st.fluidDonor ? ['fluid'] : [];
-  const all = allFCP(st); // 30 € in una donazione (o il proprietario): tutti i software FCP
-  if (all) return 'FCP supporter ✓ · everything included'; // 10/12/2026 (Feliciano): chi ha tutto e' sostenitore FCP, non "di VIXER"
-  if (p.id === 'vixer') return st.donor ? 'Supporter ✓' : ''; // 11/12/2026: 20 € = sostenitore di VIXER, non FCP supporter
-  const fam = ['fluid', 'shapez', 'dhron', 'body', 'human'].includes(p.id); // inclusi in VIXER (20 €)
-  if (st.donor && fam) return 'Supporter ✓ · with VIXER';
-  return prods.includes(p.id) ? 'Supporter ✓' : '';
+  const L = Array.isArray(st.products) ? st.products : st.fluidDonor ? ['fluid'] : [], vix = st.donor || L.includes('vixer');
+  const fam = ['fluid', 'shapez', 'dhron', 'body', 'human'].includes(p.id);
+  return allFCP(st) || L.includes(p.id) || (vix && (fam || p.id === 'vixer')) ? '♥ Supporter' : '';
 }
 function card(p) {
   const inst = S.installed[p.id], l = lic(p);
@@ -63,16 +68,14 @@ function card(p) {
 // stato sostenitore (D-14): solo informativo, non sblocca e non blocca niente
 function statusBox() {
   const b = $('#status'); b.className = 'status';
-  const set = (cls, t, s, btn) => { if (cls) b.classList.add(cls); b.innerHTML = `<i class="dot"></i><div><b>${esc(t)}</b><span>${esc(s)}</span></div>${btn || ''}`; };
+  const set = (cls, t, s, btn) => { if (cls) b.classList.add(cls); b.innerHTML = `${cls === 'donor' ? '<i style="font-style:normal;font-size:20px;color:var(--ember)">♥</i>' : '<i class="dot"></i>'}<div><b>${esc(t)}</b>${s ? `<span>${esc(s)}</span>` : ''}</div>${btn || ''}`; };
   if (!S.email) return set('', 'Not signed in', 'Sign in with your email to use FCP Factory.', '<button class="out" id="signIn">Sign in</button>'); // 03/12/2026: email obbligatoria
   const st = S.status;
   if (!st) return set('', 'Checking ' + S.email + '…', '');
   if (!st.ok) return set('', S.email, st.error === 'unknown_action' ? 'Supporter status not available yet (server update pending).' : st.error === 'offline' ? 'Offline: supporter status not available. Downloads still work.' : 'Supporter status not available.');
-  if (!st.known) return set('', 'This email is not in the FCP list yet', 'Download VIXER or FLUID from the site with this email, or start one of the apps with it.', '<button class="out" data-open="site">Open the site</button>');
-  if (allFCP(st)) return set('donor', 'FCP supporter — every FCP software included', 'Thank you for supporting MID SIDE APS.'); // 30 € in una donazione
-  if (st.donor) return set('donor', 'VIXER supporter — VIXER and FLUID included', 'Thank you for supporting MID SIDE APS.', '<button class="out" data-open="support">Support</button>'); // 20 €
-  const own = (Array.isArray(st.products) ? st.products : st.fluidDonor ? ['fluid'] : []).map(id => (S.catalog.products.find(p => p.id === id) || { name: id.toUpperCase() }).name);
-  if (own.length) return set('donor', 'Supporter of ' + own.join(', '), 'Thank you for supporting MID SIDE APS.', '<button class="out" data-open="support">Support</button>'); // 11/12/2026: "supporter PRECISION, SATH..."
+  if (!st.known) return set('', 'This email is not in the FCP list yet', 'Download any FCP software from the site with this email, or start one of the apps with it.', '<button class="out" data-open="site">Open the site</button>');
+  const label = supLabel(st);
+  if (label) return set('donor', label, '');
   return set('', 'Free user', 'Every FCP software is free and complete. Donations go to MID SIDE APS.', '<button class="out" data-open="support">Support</button>');
 }
 
