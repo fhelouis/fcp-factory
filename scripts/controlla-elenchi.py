@@ -52,7 +52,11 @@ for n in ('catalog.json', 'messages.json', 'news.json'):
         if isinstance(x, dict): [w(v) for v in x.values()]
         elif isinstance(x, list): [w(v) for v in x]
         elif isinstance(x, str): elenchi(x, 'Factory ' + n)
-    if os.path.exists(os.path.join(A, n)): w(json.load(open(os.path.join(A, n), encoding='utf-8')))
+    if not os.path.exists(os.path.join(A, n)): continue
+    j = json.load(open(os.path.join(A, n), encoding='utf-8'))
+    if n == 'news.json':  # 16/12: le notizie vecchie sono storia (quella del 13/12 elenca le versioni uscite quel giorno): si controllano solo le ultime
+        u = max(x.get('date', '') for x in j['items']); j = [x for x in j['items'] if x.get('date', '') == u]
+    w(j)
 d = os.path.join(V, '..', '_SOCIAL', 'DIDASCALIE.md')
 if os.path.exists(d):
     t = open(d, encoding='utf-8').read(); elenchi(t, 'DIDASCALIE.md')

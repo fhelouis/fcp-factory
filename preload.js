@@ -3,9 +3,10 @@
 const { contextBridge, ipcRenderer } = require('electron');
 const call = ch => (...a) => ipcRenderer.invoke(ch, ...a);
 contextBridge.exposeInMainWorld('factory', {
-  api: 2,
+  api: 3,
   info: call('fx-info'), catalog: call('fx-catalog'), news: call('fx-news'), installed: call('fx-installed'),
   email: call('fx-email'), setEmail: call('fx-set-email'), status: call('fx-status'),
   open: call('fx-open'), launch: call('fx-launch'),
-  patches: call('fx-patches'), messages: call('fx-messages'), patchGet: call('fx-patch-get')
+  patches: call('fx-patches'), messages: call('fx-messages'), patchGet: call('fx-patch-get'),
+  remote: call('fx-remote'), remoteOpen: call('fx-remote-open') // api 3: FCP Remote di VIXER e FLUID su questo computer
 });

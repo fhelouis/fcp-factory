@@ -2,7 +2,7 @@
 <html lang="en"><head><meta charset="utf-8">
 <!-- FCP Factory · interfaccia. Pubblicata su https://felicianochiriaco.it/factory/ (si aggiorna in remoto con FileZilla) e inclusa
      nell'app come copia offline. Sorgente unica: VIXER/FCP-FACTORY-app/app/ (copiata sul sito con scripts/sync-sito.py). -->
-<meta name="fcp-factory-ui" content="2026-12-03b">
+<meta name="fcp-factory-ui" content="2026-12-14">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://felicianochiriaco.it; connect-src 'none'">
 <title>FCP Factory</title><link rel="stylesheet" href="style.css"></head>
 <body>
@@ -13,7 +13,7 @@
     <div class="name"><b>Factory</b><small>Feliciano Chiriaco Plugins</small></div>
   </div>
   <nav><button data-v="soft" class="on">Software</button><button data-v="patches">Patches</button><button data-v="docs">Documentation</button><button data-v="tuts">Tutorials</button><button data-v="github">GitHub</button><button data-v="news">News</button><button data-v="settings">Settings</button></nav>
-  <div class="hacts"><button class="ghost spotb" id="spotBtn" title="Search everything (⌘K / Ctrl+K)">⌕ Search <kbd>⌘K</kbd></button><button class="site" id="siteBtn" title="Open felicianochiriaco.it in your browser">felicianochiriaco.it ↗</button></div>
+  <div class="hacts"><button class="ghost spotb" id="spotBtn" title="Search everything (⌘K / Ctrl+K)">⌕ Search <kbd>⌘K</kbd></button><button class="ghost" id="guideBtn" title="Open the guide">?</button><button class="site" id="siteBtn" title="Open felicianochiriaco.it in your browser">felicianochiriaco.it ↗</button></div>
   <div id="acct" class="acct"></div>
 </header>
 <div id="offline" class="offline" hidden>Offline copy: news and the latest software list will update when you are online.</div>
@@ -44,6 +44,7 @@
   <section id="docs" class="view" hidden>
     <h2>Documentation</h2>
     <p class="intro">Manuals and guides of the FCP software, in English and Italian. The videos are in Tutorials.</p>
+    <div class="rmbox" data-rm="all"></div>
     <div id="docL" class="plist"></div>
   </section>
   <section id="tuts" class="view" hidden>
@@ -66,6 +67,7 @@
 <div id="spot" class="spot" hidden><div class="spotbox" role="dialog" aria-label="Search">
   <input id="spotQ" type="search" placeholder="Search software, patches, manuals, extensions, news, settings…" autocomplete="off" spellcheck="false">
   <div id="spotR" class="spotr"></div><div class="spoth">↑↓ choose · Enter open · Esc close</div></div></div>
+<script src="guide.js"></script>
 <script src="lang.js"></script>
 <script src="factory.js"></script>
 </body></html>

@@ -126,3 +126,16 @@ body[data-detail] #detail .gal img{border:1px solid color-mix(in srgb,var(--b1) 
 .msg[data-brand]:not([data-brand=""]) b{color:var(--b1)}
 .msg[data-brand]:not([data-brand=""]) button[data-url]{background:var(--bg2);color:var(--bink)}
 .card[data-id] .badge.inst{border-color:var(--b1);color:var(--b1)}
+
+/* 14/12/2026: FCP Remote (Documentazione e schede di VIXER e FLUID): link e QR di questo computer */
+.rmbox{margin:0 0 22px;max-width:900px}.rmapp{background:var(--ink);border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin-top:10px}.rmapp p{margin:6px 0 0;color:#D8D2CA}
+.rmh{display:flex;align-items:center;gap:10px;flex-wrap:wrap}.rmh b{font-size:16px}.rmh small{color:var(--stone)}.rmh button{margin-left:auto}
+.rmst{font:700 10px Inter,sans-serif;letter-spacing:.06em;text-transform:uppercase;padding:3px 8px;border-radius:20px;border:1px solid var(--line);color:var(--stone)}.rmst.on{border-color:#8FCB7A;color:#8FCB7A}
+.rmhow{margin:8px 0 0;padding-left:20px;color:#D8D2CA}.rmnets{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}.rmnets button{padding:5px 11px;font-size:12px}.rmnets button.on{border-color:var(--amber);color:var(--amber)}
+.rmpages{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,350px),1fr));gap:12px;margin-top:12px}
+.rmpage{display:flex;gap:14px;align-items:flex-start;min-width:0}.rmpage>div{min-width:0;display:flex;flex-direction:column;gap:6px;align-items:flex-start}.rmpage span{color:#D8D2CA;font-size:13px}
+.rmqr{width:148px;height:148px;background:#fff;border-radius:8px;padding:4px;flex:none;image-rendering:pixelated}
+.rmlink{color:var(--amber);font:12px ui-monospace,monospace;word-break:break-all;user-select:text}
+/* FCP Remote tra i software: colori del suo logo e un tastone */
+[data-id="remote"]{--b1:#5DC8FF;--b2:#E8A935;--bn0:#0D0D10;--bn1:#14242e;--bink:#0D0D10;--bg2:linear-gradient(100deg,var(--b1),var(--b2))}
+.card .rmbig{min-height:52px;font-size:16px;font-weight:700;background:var(--bg2);color:var(--bink);width:100%}

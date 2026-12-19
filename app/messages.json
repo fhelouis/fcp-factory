@@ -25,10 +25,24 @@
     "precision"
    ],
    "until": "2027-03-28",
-   "title": "New: FCP CORISTA 1.0",
+   "title": "New: FCP CORISTA 1.1",
    "text": "New free software to tune voice, instruments and chords in your DAW or in the app: an assistant finds the key, you edit every note, LIVE tunes the microphone. App and AU/VST3 plug-ins for Mac, Windows and Linux Beta. Download it from the site or from FCP Factory.",
    "url": "https://felicianochiriaco.it/software-corista.html",
    "button": "Discover CORISTA"
+  },
+  {
+   "id": "2026-12-17-sciame",
+   "products": [
+    "factory",
+    "vixer",
+    "fluid",
+    "precision"
+   ],
+   "until": "2027-03-31",
+   "title": "New: FCP SCIAME 0.2.1",
+   "text": "A new free plug-in, AU and VST3: a granular swarm you set with words, play with the XY pad and with Push, and a sampler instrument for MIDI and MPE. Download it from the site or from FCP Factory.",
+   "url": "https://felicianochiriaco.it/software-sciame.html",
+   "button": "Discover SCIAME"
   },
   {
    "id": "2026-12-11-desy101",

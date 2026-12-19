@@ -65,6 +65,15 @@ function card(p) {
     <p>${esc(p.tagline)}</p>${l ? `<div class="lic">${esc(l)}</div>` : ''}<div class="acts">${acts}</div></div>`;
 }
 
+/* FCP Remote tra i software (14/12/2026, Feliciano: "metti un tastone tra i software"): non e' un programma da scaricare, sta dentro VIXER e FLUID. Il tastone porta
+   al riquadro di Documentation (link e QR, o come trovarli); sta subito dopo VIXER e FLUID. */
+function remoteCard() {
+  const run = ['vixer', 'fluid'].filter(id => S.installed[id]).map(id => `<button class="out" data-run="${id}">${esc('Open ' + (id === 'vixer' ? 'VIXER' : 'FLUID'))}</button>`).join('');
+  return `<div class="card available" data-id="remote"><div class="top"><div class="tile ic"><img src="icons/remote.svg" alt=""></div><div><h3>FCP Remote</h3><div class="meta">iPhone · Android · iPad · Mac · Windows · Linux</div></div>
+    <span style="margin-left:auto" class="badge">Inside VIXER and FLUID</span></div><p>VIXER and FLUID from your phone, a tablet or another computer: a web page on your network, nothing to install.</p>
+    <button class="rmbig" data-rmgo="1">${F.remote ? 'Link and QR code' : 'Connect your phone'}</button><div class="acts">${run}<button class="ghost" data-url="https://felicianochiriaco.it/software-vixer.html#remote">Details</button></div></div>`;
+}
+
 // stato sostenitore (D-14): solo informativo, non sblocca e non blocca niente
 function statusBox() {
   const b = $('#status'); b.className = 'status';
@@ -81,7 +90,8 @@ function statusBox() {
 
 function render() {
   const ps = S.catalog.products;
-  $('#avail').innerHTML = ps.filter(p => p.state === 'available').map(card).join('');
+  const av = ps.filter(p => p.state === 'available'), last = av.reduce((n, p, i) => p.id === 'vixer' || p.id === 'fluid' ? i : n, -1);
+  $('#avail').innerHTML = av.map((p, i) => card(p) + (i === last ? remoteCard() : '')).join('');
   $('#coming').innerHTML = ps.filter(p => p.state !== 'available').map(card).join(''); applyFilter('soft');
   /* 03/12 (Feliciano): l'email non si mostra in alto ne' nel titolo; resta solo in Settings › Account */
   $('#acct').innerHTML = S.email ? `<button class="ghost" id="signOut">Sign out</button>` : '';
@@ -96,7 +106,7 @@ async function refreshStatus() { S.status = null; delete document.body.dataset.s
    ricerca, messaggi e sezioni) e non c'e' modo di saltarlo; anche il guscio senza email non da' catalogo, patch ne' avvio delle app. */
 function showLogin(on) { if (on) { document.body.dataset.gate = '1'; spotClose(); ['soft', 'detail', 'patches', 'docs', 'tuts', 'github', 'news', 'settings'].forEach(k => { $('#' + k).hidden = true; }); $('#login').hidden = false; $('#email').focus(); }
   else { delete document.body.dataset.gate; $('#login').hidden = true; } }
-function view(v) { if (!S.email) return showLogin(true); if (v !== 'detail') { $('#dBody').innerHTML = ''; delete document.body.dataset.detail; } document.querySelectorAll('nav button').forEach(b => b.classList.toggle('on', b.dataset.v === v)); ['soft', 'detail', 'patches', 'docs', 'tuts', 'github', 'news', 'settings'].forEach(k => { $('#' + k).hidden = k !== v; }); $('#login').hidden = true; if (v === 'patches') return loadPatches(); if (v === 'settings') renderSettings(); }
+function view(v) { if (!S.email) return showLogin(true); if (v !== 'detail') { $('#dBody').innerHTML = ''; delete document.body.dataset.detail; } document.querySelectorAll('nav button').forEach(b => b.classList.toggle('on', b.dataset.v === v)); ['soft', 'detail', 'patches', 'docs', 'tuts', 'github', 'news', 'settings'].forEach(k => { $('#' + k).hidden = k !== v; }); $('#login').hidden = true; if (v === 'patches') return loadPatches(); if (v === 'settings') renderSettings(); if (v === 'docs') renderRemote(); }
 
 // tendine per prodotto (Patches, Documentation): l'ordine segue il catalogo, i prodotti nuovi compaiono da soli
 const LABELS = { VIXER: 'VIXER', FLUID: 'FLUID', TOUCHR: 'FCP TouchR Bridge', FCP: 'All FCP software', VIRTUALDAC: 'VIRTUAL DAC' };
@@ -158,6 +168,7 @@ function spotIndex() {
   (S.news || []).forEach(n => add('News', n.title, n.text, () => view('news')));
   [['Patches', 'patches'], ['Documentation', 'docs'], ['Tutorials', 'tuts'], ['GitHub', 'github'], ['News', 'news'], ['Settings', 'settings'], ['Software', 'soft']].forEach(([t, v]) => add('Section', t, 'Go to ' + t, () => view(v)));
   [['Account · sign in / sign out', 'email login supporter licenza'], ['Patch downloads folder', 'cartella patches'], ['Messages from Feliciano', 'messaggi'], ['Search shortcut ⌘K', 'spotlight cerca']].forEach(([t, kw]) => add('Settings', t, 'FCP Factory settings', () => view('settings'), kw));
+  add('FCP Remote', 'FCP Remote · link and QR code', 'VIXER and FLUID from a phone, a tablet or another computer', () => view('docs'), 'telecomando telefono tablet touch fluid mixer qr link indirizzo iphone android');
   add('Website', 'felicianochiriaco.it', 'Open Feliciano Chiriaco’s website', () => F.open('https://felicianochiriaco.it/'), 'sito home site');
   return I;
 }
@@ -212,6 +223,7 @@ async function showDetail(id) {
       <div class="acts">${p.state === 'available' ? `<button data-dl="${esc(p.id)}">Download</button>` : ''}${inst ? `<button class="out" data-run="${esc(p.id)}">Open</button>` : ''}${btn(p.page, 'Web page')}</div></div></div>`
     + (d.images.length ? `<div class="gal">${d.images.map(i => `<figure><img src="${esc(i.src)}" alt="${esc(i.caption)}" loading="lazy"><figcaption>${esc(i.caption)}</figcaption></figure>`).join('')}</div>` : '')
     + sec('About', d.about.map(t => `<p>${esc(t)}</p>`).join('') + (d.features.length ? `<ul>${d.features.map(f => `<li>${esc(f)}</li>`).join('')}</ul>` : ''))
+    + (p.id === 'vixer' || p.id === 'fluid' ? `<div class="rmbox" data-rm="${p.id}"></div>` : '')
     + sec('Video tutorials', d.tutorials.map(t => `<div class="prow"><div><b>▶ ${esc(t.title)}</b><span>${esc(t.what)}</span></div>${t.url ? btn(t.url, 'Watch', '') : '<span class="badge">Coming soon</span>'}</div>`).join(''))
     + sec('Manuals and guides', S.catalog.docs.filter(x => x.kind !== 'video' && (prod(x.product).toLowerCase() === (d.patches || p.id).toLowerCase() || prod(x.product).toLowerCase() === p.id)).map(x => `<div class="prow"><div><b>${x.kind === 'video' ? '▶' : '📄'} ${esc(x.title)}</b><span>${esc(x.what)}</span></div>${btn(x.url, x.kind === 'video' ? 'Watch' : 'Open', '')}</div>`).join(''))
     + sec('Extensions', d.extensions.map(x => `<div class="prow"><div><b>${esc(x.name)}</b><span>${esc(x.what)}</span></div>${btn(x.url, 'More')}</div>`).join(''))
@@ -221,11 +233,39 @@ async function showDetail(id) {
     + sec('Source code', d.code.map(c => btn(c.url, c.title || 'Source code')).join(' '))
     + sec('Links', d.links.map(x => btn(x.url, x.title)).join(' '));
   $('#dBody').querySelectorAll('.gal img').forEach(i => { i.onerror = () => { i.parentNode.hidden = true; }; }); // immagine assente (offline): si nasconde
-  document.body.dataset.detail = p.id;
+  document.body.dataset.detail = p.id; renderRemote();
   if (d.patches && F.patches) { const r = await F.patches(), box = $('#dPatches'); if (!box) return;
     const ps = r.ok ? r.packs.filter(x => prod(x.product || 'VIXER') === d.patches) : [];
     box.innerHTML = ps.length ? ps.map(x => `<div class="prow" data-p="${esc(x.id)}"><div><b>${esc(x.name)}</b><span>${esc(x.what)}</span></div><em class="pst"></em><button data-patch="${esc(x.id)}">Download</button></div>`).join('') : '<p class="intro">Not available offline.</p>'; }
 }
+/* FCP Remote (14/12/2026): link e QR del telecomando di VIXER e FLUID aperti su questo computer. Ogni computer e ogni rete ha il suo indirizzo: li da' il
+   guscio (api 3), che li chiede all'app accesa. Due pagine: tutti i controlli e FLUID Touch (l'immagine di FLUID sotto le dita). Si rilegge ogni 4 s
+   finche' il riquadro si vede: cosi' compare da solo quando si accende FCP Remote o si collega un cavo. Guscio vecchio: spiega dove trovarli nell'app. */
+const RMT = { t: 0, sig: {}, net: {}, busy: false };
+const okR = u => typeof u === 'string' && /^http:\/\/[a-z0-9.-]{1,80}:\d{4,5}\/\?k=[a-z0-9]{6}(&p=touch)?$/i.test(u) ? u : '';
+const okQ = u => typeof u === 'string' && /^data:image\/svg\+xml;base64,[A-Za-z0-9+/=]+$/.test(u) ? u : '';
+const rmHow = n => `<ol class="rmhow"><li>${esc('Open ' + n + ' on this computer.')}</li><li>Turn on ⚙ Settings › FCP Remote.</li><li>The link and the QR code appear here by themselves.</li></ol>`;
+function rmApp(a) {
+  const inst = S.installed[a.id], run = inst ? `<button class="out" data-run="${esc(a.id)}">${esc('Open ' + a.name)}</button>` : '';
+  if (a.state === 'old') return `<div class="rmapp"><div class="rmh"><b>${esc(a.name)}</b><em class="rmst on">On</em></div><p>FCP Remote is on, but this version does not give its link to FCP Factory: update it, or use the link and the QR code in ⚙ Settings › FCP Remote.</p></div>`;
+  if (a.state !== 'on') return `<div class="rmapp"><div class="rmh"><b>${esc(a.name)}</b><em class="rmst">Off</em>${run}</div>${rmHow(a.name)}</div>`;
+  const N = (a.nets || []).filter(n => okR(n.url) && okR(n.touch)); if (!N.length) return `<div class="rmapp"><div class="rmh"><b>${esc(a.name)}</b><em class="rmst on">On</em></div><p>No network found: connect this computer to a Wi-Fi or a cable.</p></div>`;
+  const n = N.find(x => x.name === RMT.net[a.id]) || N[0];
+  const page = (t, d, u, q) => `<div class="rmpage">${okQ(q) ? `<img class="rmqr" src="${esc(q)}" alt="QR">` : ''}<div><b>${esc(t)}</b><span>${esc(d)}</span><a href="#" class="rmlink" data-rmopen="${esc(u)}" data-noi18n>${esc(u)}</a><button data-rmopen="${esc(u)}">Open on this computer</button></div></div>`;
+  return `<div class="rmapp" data-app="${esc(a.id)}"><div class="rmh"><b>${esc(a.name)}</b><em class="rmst on">On</em>${a.clients ? `<small>${esc(a.clients + (a.clients > 1 ? ' devices connected' : ' device connected'))}</small>` : ''}</div>
+    ${N.length > 1 ? `<div class="rmnets">${N.map(x => `<button class="ghost${x === n ? ' on' : ''}" data-rmnet="${esc(a.id)}" data-n="${esc(x.name)}">${esc(x.name)}</button>`).join('')}</div>` : ''}
+    <div class="rmpages">${page('FCP Remote · all controls', 'Mixer, presets, macros, keyboards and a live preview of the output.', n.url, n.qr)}${page('FLUID Touch', 'The image of FLUID under your fingers: play it as you do with the mouse.', n.touch, n.touchQr)}</div></div>`;
+}
+async function renderRemote(force) {
+  const B = [...document.querySelectorAll('.rmbox')].filter(b => b.offsetParent || force); if (!B.length || RMT.busy) return; RMT.busy = true;
+  let L = null; try { if (F.remote) L = await F.remote(); } catch (e) {} RMT.busy = false; RMT.last = L;
+  const head = '<h2 class="gh">FCP Remote</h2><p class="intro">VIXER and FLUID from a phone, a tablet or another computer on the same network, with nothing to install. The link belongs to this computer and to its network: scan the QR code with the phone, or click the link to open it here.</p>';
+  B.forEach(b => { const w = b.dataset.rm; let h;
+    if (!Array.isArray(L)) h = '<h2 class="gh">FCP Remote</h2><p class="intro">VIXER and FLUID from a phone, a tablet or another computer on the same network, with nothing to install.</p><div class="rmapp"><ol class="rmhow"><li>Open VIXER or FLUID on this computer.</li><li>Turn on ⚙ Settings › FCP Remote.</li><li>Phone or tablet: scan the QR code you see there. Computer: type the address in the browser.</li></ol><p>The link is different on every computer and every network. On the same network it stays the same, also after an update: save it.</p></div>';
+    else { let A = L.filter(a => w === 'all' || a.id === w); if (w === 'all') { const on = A.filter(a => a.state !== 'off'), ins = A.filter(a => S.installed[a.id]); A = on.length ? on : ins.length ? ins : A.slice(0, 1); } h = head + A.map(rmApp).join(''); }
+    if (b.__h !== h) { b.__h = h; b.innerHTML = h; } });
+}
+setInterval(() => renderRemote(), 4000);
 // documentazione e GitHub: dati in catalog.json (si aggiornano dal sito); i link esterni passano da felicianochiriaco.it/go/...
 function renderDocs() {
   /* 03/12: Documentation = manuali e guide; Tutorials = video (uno per argomento; senza url = segnaposto In arrivo, con il suo id) */
@@ -249,7 +289,10 @@ async function loadMessages() {
 
 document.addEventListener('click', async e => {
   const t = e.target.closest('button,a'); if (!t) return;
-  if (t.dataset.dl) { const p = S.catalog.products.find(x => x.id === t.dataset.dl); if (p) dlStart(p); }
+  if (t.dataset.rmgo) { view('docs'); scrollTo(0, 0); }
+  else if (t.dataset.rmopen) { e.preventDefault(); if (F.remoteOpen) F.remoteOpen(t.dataset.rmopen); }
+  else if (t.dataset.rmnet) { RMT.net[t.dataset.rmnet] = t.dataset.n; renderRemote(); }
+  else if (t.dataset.dl) { const p = S.catalog.products.find(x => x.id === t.dataset.dl); if (p) dlStart(p); }
   else if (t.dataset.run) F.launch(t.dataset.run);
   else if (t.dataset.detail) showDetail(t.dataset.detail);
   else if (t.id === 'dBack') view('soft');
@@ -289,3 +332,25 @@ async function loadAll() { // dati dei software: solo dopo l'accesso (03/12/2026
   if (S.email) { await loadAll(); refreshStatus(); } else showLogin(true); // senza email: solo la schermata di accesso, non si salta
   document.body.dataset.ready = '1';
 })();
+
+// ---------- guida a riquadri della prima apertura (guide.js, uguale in tutti i software FCP): dopo l'email, una volta sola.
+// La pagina arriva dal sito: anche le Factory gia' installate la ricevono (guide.js e' nella copia di scripts/sync-sito.py).
+if (window.FCPGuide) {
+  FCPGuide.init({
+    accent: 'var(--amber, #E8A935)', lang: () => window.FL && FL.lang === 'it' ? 'it' : 'en', delay: 1500,
+    load: () => { try { return localStorage.getItem('fcpFactoryGuide'); } catch (e) { return null; } },
+    save: v => { try { localStorage.setItem('fcpFactoryGuide', v); } catch (e) {} },
+    busy: () => document.body.dataset.ready !== '1' || document.body.dataset.gate === '1' || !S.email || !$('#spot').hidden,
+    steps: [
+      { sel: null, t: ['Welcome to FCP Factory', 'Benvenuto in FCP Factory'],
+        x: ['All FCP software in one place: install it, keep it up to date and find patches, manuals and tutorials. The ? button opens this guide again.',
+            'Tutti i software FCP in un solo posto: installali, tienili aggiornati e trova patch, manuali e tutorial. Il pulsante ? riapre questa guida.'] },
+      { sel: 'header nav', t: ['Sections', 'Sezioni'], x: ['Software, Patches, Documentation, Tutorials, GitHub, News and Settings.', 'Software, Patch, Documentazione, Tutorial, GitHub, Novita\' e Impostazioni.'] },
+      { sel: '#avail', t: ['The software', 'I software'], x: ['Each card installs, updates or opens a program. Click the name for the details, the manuals and the versions.', 'Ogni scheda installa, aggiorna o apre un programma. Clic sul nome per i dettagli, i manuali e le versioni.'] },
+      { sel: '#coming', t: ['Coming soon', 'In arrivo'], x: ['The next FCP software, still in the works.', 'I prossimi software FCP, ancora in lavorazione.'] },
+      { sel: '#spotBtn', t: ['Search', 'Cerca'], x: ['Finds software, patches, manuals and videos (⌘K or Ctrl+K).', 'Trova software, patch, manuali e video (⌘K o Ctrl+K).'] },
+      { sel: '#acct', t: ['Your account', 'Il tuo account'], x: ['Your email and your supporter status.', 'La tua email e il tuo stato di supporter.'] }
+    ]
+  });
+  const gb = document.getElementById('guideBtn'); if (gb) gb.onclick = () => FCPGuide.open();
+}

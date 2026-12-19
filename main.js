@@ -14,7 +14,7 @@ const { pathToFileURL } = require('url');
 
 app.setName('FCP Factory');
 if (process.env.FCP_USERDATA) app.setPath('userData', process.env.FCP_USERDATA); // solo test: profilo separato
-const SHELL_API = 2; // versione delle funzioni offerte alla pagina (la pagina remota la legge con factory.api)
+const SHELL_API = 3; // versione delle funzioni offerte alla pagina (la pagina remota la legge con factory.api)
 const BASE = process.env.FCP_FACTORY_URL || 'https://felicianochiriaco.it/factory/'; // interfaccia remota (finisce con /)
 const PATCHES = process.env.FCP_FACTORY_PATCHES || 'https://felicianochiriaco.it/download/patches/';
 const SERVER = process.env.FCP_FACTORY_SERVER || 'https://script.google.com/macros/s/AKfycbzcNs9qtD67_cmCjNOPdhsZIZLbBZHByu_RTJFM9QLEScBsRMWdf1kpXIr1FefgTRA/exec';
@@ -118,6 +118,30 @@ function launch(id) {
   global.__opened.push('app:' + p.appName); if (!NOOPEN) shell.openPath(a); return true;
 }
 
+// FCP Remote (14/12/2026, Feliciano: "sulla Factory metti il link... e il QR code"): indirizzi e QR del telecomando di VIXER e FLUID aperti su QUESTO
+// computer. Chiave e porta sono in remote.json nella cartella dati dell'app; l'app risponde su 127.0.0.1 a /info (VIXER 2.4.2, FLUID 1.0.2 in su).
+// Niente esce dal computer. La pagina riceve solo testo, indirizzi http controllati e QR come immagini; si apre solo un indirizzo di questo elenco.
+const REMOTE_APPS = [['vixer', 'VIXER', 'FCP-VIXER'], ['fluid', 'FLUID', 'FCP-FLUID']];
+const REMOTE_DIR = () => process.env.FCP_REMOTE_DIR || app.getPath('appData');
+const remoteUrls = new Set();
+const okRemote = u => typeof u === 'string' && /^http:\/\/[a-z0-9.-]{1,80}:\d{4,5}\/\?k=[a-z0-9]{6}(&p=touch)?$/i.test(u);
+const qrImg = s => typeof s === 'string' && s.length < 60000 && s.startsWith('<svg ') ? 'data:image/svg+xml;base64,' + Buffer.from(s).toString('base64') : '';
+async function remoteOne([id, name, dir]) {
+  let c = null; try { c = JSON.parse(fs.readFileSync(path.join(REMOTE_DIR(), dir, 'remote.json'), 'utf8')); } catch (e) {}
+  if (!c || !/^[a-z0-9]{6}$/.test(c.key || '')) return { id, name, state: 'off' };
+  const port = Number.isInteger(c.port) && c.port >= 1024 && c.port <= 65535 ? c.port : 8770, ctrl = new AbortController(), t = setTimeout(() => ctrl.abort(), 1500);
+  try {
+    const r = await fetch(`http://127.0.0.1:${port}/info?k=${c.key}`, { signal: ctrl.signal });
+    if (r.status === 404) return { id, name, state: 'old' }; // acceso, ma di una versione senza /info
+    const j = r.ok ? await r.json() : null; if (!j || j.app !== 'fcp-remote') return { id, name, state: 'off' };
+    const nets = (Array.isArray(j.nets) ? j.nets : []).slice(0, 12).filter(n => n && okRemote(n.url) && okRemote(n.touch)).map(n => ({ name: String(n.name || '').slice(0, 40), kind: /^[a-z]{1,10}$/.test(n.kind || '') ? n.kind : 'other', url: n.url, touch: n.touch, qr: qrImg(n.qr), touchQr: qrImg(n.touchQr) }));
+    nets.forEach(n => { remoteUrls.add(n.url); remoteUrls.add(n.touch); });
+    return { id, name, state: 'on', clients: Math.max(0, +j.clients || 0), nets };
+  } catch (e) { return { id, name, state: 'off' }; } finally { clearTimeout(t); }
+}
+const remote = () => Promise.all(REMOTE_APPS.map(remoteOne));
+function remoteOpen(u) { if (!okRemote(u) || !remoteUrls.has(u)) return false; global.__opened.push(u); if (!NOOPEN) shell.openExternal(u); return true; }
+
 ipcMain.handle('fx-info', guard(() => ({ api: SHELL_API, version: app.getVersion(), mode: global.__mode, platform: process.platform })));
 ipcMain.handle('fx-catalog', guard(async () => { if (!signed()) return { products: [] }; const c = await remoteOr('catalog.json'); if (c && c.products) CATALOG = c; return CATALOG; }));
 ipcMain.handle('fx-news', guard(async () => !signed() ? { items: [] } : (await remoteOr('news.json')) || { items: [] }));
@@ -141,6 +165,8 @@ ipcMain.handle('fx-messages', guard(async () => { // messaggi di Feliciano per F
   return (j.messages || []).filter(m => m && m.id && (!m.products || m.products.includes('factory')) && (!m.until || String(m.until) >= today)).slice(0, 3)
     .map(m => ({ id: String(m.id), title: String(m.title || ''), text: String(m.text || ''), url: okUrl(m.url || '') ? m.url : '', button: String(m.button || 'Open') }));
 }));
+ipcMain.handle('fx-remote', guard(() => signed() ? remote() : []));
+ipcMain.handle('fx-remote-open', guard(u => signed() && remoteOpen(String(u || ''))));
 ipcMain.handle('fx-patches', guard(() => signed() ? patches() : { ok: false, error: 'no_email' }));
 ipcMain.handle('fx-patch-get', guard(id => signed() ? patchGet(String(id || '')) : { ok: false, error: 'no_email' }));
 
