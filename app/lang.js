@@ -514,8 +514,8 @@
     "Download 1.0.2 Beta for Linux (64 bit) · .tar.gz with VST3, install.sh and FCP Factory · 108 MB":
       "Scarica la 1.0.2 Beta per Linux (64 bit) · .tar.gz con VST3, install.sh e FCP Factory · 108 MB",
     /* 11/12/2026: FCP NAVATA 1.0 (catalog.json, news.json, messages.json; tools/factory-navata.py) */
-    "Convolution and algorithmic reverb, AU / VST3, with an app to measure real spaces: 34 rooms, nine types, eleven MACHINES, HYBRID, tape ECHO and SPECTRAL, zero latency, up to 7.1.4 and Ambisonics. Mac 1.0.2; Windows and Linux 1.0.2 Beta.":
-      "Riverbero a convoluzione e algoritmico, AU / VST3, con un’app per misurare gli spazi veri: 34 stanze, nove tipi, undici MACHINE, HYBRID, ECHO a nastro e SPECTRAL, latenza zero, fino al 7.1.4 e all’Ambisonics. Mac 1.0.2; Windows e Linux 1.0.2 Beta.",
+    "Convolution and algorithmic reverb, AU / VST3, with an app to measure real spaces: 34 rooms, nine types, eleven MACHINES, HYBRID, tape ECHO and SPECTRAL, zero latency, up to 7.1.4 and Ambisonics. Mac 1.1.0; Windows and Linux 1.1.0 Beta.":
+      "Riverbero a convoluzione e algoritmico, AU / VST3, con un’app per misurare gli spazi veri: 34 stanze, nove tipi, undici MACHINE, HYBRID, ECHO a nastro e SPECTRAL, latenza zero, fino al 7.1.4 e all’Ambisonics. Mac 1.1.0; Windows e Linux 1.1.0 Beta.",
     "FCP NAVATA is a reverb with two souls. ROOMS · IR is a zero-latency convolution reverb: 34 spaces measured and rebuilt by NAVATA, from a vocal booth to a cathedral, your own measurements and any audio file dropped on the window. ALGORITHMS is an algorithmic reverb with nine types and eleven MACHINES, the characters of the digital reverbs that made history. HYBRID plays them together.":
       "FCP NAVATA è un riverbero con due anime. STANZE · IR è un riverbero a convoluzione senza latenza: 34 spazi misurati e ricostruiti da NAVATA, dalla cabina vocale alla cattedrale, le tue misure e qualsiasi file audio trascinato sulla finestra. ALGORITMI è un riverbero algoritmico con nove tipi e undici MACHINE, i caratteri dei riverberi digitali che hanno fatto la storia. HYBRID li suona insieme.",
     "With the NAVATA app you measure a real space, a church, a theatre, your own room: it plays a sweep through your speakers, records it with your microphones and computes the impulse response, with a verdict on the quality of the measurement. The MEASURE A SPACE button in the plug-in opens it, and the measurement lands in the room list.":
@@ -548,8 +548,8 @@
       "Le undici MACHINE",
     "macOS 11+ (Apple Silicon and Intel), a DAW that loads AU or VST3; to measure: an audio interface, a speaker and one or two microphones":
       "macOS 11+ (Apple Silicon e Intel), una DAW che carica AU o VST3; per misurare: una scheda audio, una cassa e uno o due microfoni",
-    "NAVATA 1.0.2 Beta: Windows 10 / 11 (64 bit, WebView2) or Linux (64 bit, glibc 2.28+), VST3 and measurement app":
-      "NAVATA 1.0.2 Beta: Windows 10 / 11 (64 bit, WebView2) o Linux (64 bit, glibc 2.28+), VST3 e app di misura",
+    "NAVATA 1.1.0 Beta: Windows 10 / 11 (64 bit, WebView2) or Linux (64 bit, glibc 2.28+), VST3 and measurement app":
+      "NAVATA 1.1.0 Beta: Windows 10 / 11 (64 bit, WebView2) o Linux (64 bit, glibc 2.28+), VST3 e app di misura",
     "An email at first launch (taken from FCP Factory or PRECISION if you already gave it)":
       "Un’email al primo avvio (la prende da FCP Factory o PRECISION se l’hai già data)",
     "Free and open source. Attribution to Feliciano Chiriaco stays visible; the names and logos FCP and NAVATA are not licensed as trademarks. The VST3 SDK (Steinberg, MIT), Electron (MIT), miniaudio (MIT-0) and, on Windows, Microsoft WebView2 (Microsoft terms) keep their licences, included in the plug-ins and the app. Donations to MID SIDE APS are voluntary.":
@@ -574,14 +574,14 @@
       "Un nuovo plug-in gratuito, AU e VST3: un riverbero a convoluzione e algoritmico con 34 stanze, undici MACHINE, HYBRID, ECHO e SPECTRAL, e un’app per misurare i tuoi spazi. Scaricalo dal sito o da FCP Factory.",
     "Discover NAVATA":
       "Scopri NAVATA",
-    "Download 1.0.2 for Apple Silicon Mac (macOS 11+) · .pkg with AU / VST3, app and FCP Factory · 198 MB":
-      "Scarica la 1.0.2 per Mac Apple Silicon (macOS 11+) · .pkg con AU / VST3, app e FCP Factory · 198 MB",
-    "Download 1.0.2 for Intel Mac (macOS 11+) · .pkg with AU / VST3, app and FCP Factory · 210 MB":
-      "Scarica la 1.0.2 per Mac Intel (macOS 11+) · .pkg con AU / VST3, app e FCP Factory · 210 MB",
-    "Download 1.0.2 Beta for Windows 10 / 11 · setup with VST3, app and FCP Factory · 165 MB":
-      "Scarica la 1.0.2 Beta per Windows 10 / 11 · setup con VST3, app e FCP Factory · 165 MB",
-    "Download 1.0.2 Beta for Linux (64 bit) · .tar.gz with VST3, app, install.sh and FCP Factory · 217 MB":
-      "Scarica la 1.0.2 Beta per Linux (64 bit) · .tar.gz con VST3, app, install.sh e FCP Factory · 217 MB",
+    "Download 1.1.0 for Apple Silicon Mac (macOS 11+) · .pkg with AU / VST3, app and FCP Factory · 198 MB":
+      "Scarica la 1.1.0 per Mac Apple Silicon (macOS 11+) · .pkg con AU / VST3, app e FCP Factory · 198 MB",
+    "Download 1.1.0 for Intel Mac (macOS 11+) · .pkg with AU / VST3, app and FCP Factory · 211 MB":
+      "Scarica la 1.1.0 per Mac Intel (macOS 11+) · .pkg con AU / VST3, app e FCP Factory · 211 MB",
+    "Download 1.1.0 Beta for Windows 10 / 11 · setup with VST3, app and FCP Factory · 165 MB":
+      "Scarica la 1.1.0 Beta per Windows 10 / 11 · setup con VST3, app e FCP Factory · 165 MB",
+    "Download 1.1.0 Beta for Linux (64 bit) · .tar.gz with VST3, app, install.sh and FCP Factory · 217 MB":
+      "Scarica la 1.1.0 Beta per Linux (64 bit) · .tar.gz con VST3, app, install.sh e FCP Factory · 217 MB",
     /* 10/12/2026: FCP DESY 1.0 (catalog.json, news.json, messages.json; DESY/tools/factory-desy.py) */
     "FCP DESY 1.0.2: the new name in Logic Pro too":
       "FCP DESY 1.0.2: il nome nuovo anche in Logic Pro",
@@ -704,6 +704,16 @@
       "SCIAME · Guida rapida (inglese)",
     "Six steps, the macros and what to know in two pages":
       "Sei passi, le macro e cosa sapere in due pagine",
+    "FCP NAVATA 1.1: one place, many positions":
+      "FCP NAVATA 1.1: un luogo, tante posizioni",
+    "The positions measured in the same place keep their real differences in level and time (PLACE), or the impulse plays exactly as measured. SPLIT divides it into direct sound, reflections and tail. You choose how to read 4-channel files, and in Ambisonics the early reflections have a direction. Everything new starts switched off: projects made with 1.0 sound the same. Update from FCP Factory or from the site.":
+      "Le posizioni misurate nello stesso luogo conservano le differenze vere di livello e di tempo (PLACE), oppure l’impulso suona esattamente come è stato misurato. SPLIT lo divide in diretto, riflessioni e coda. Scegli come leggere i file a 4 canali, e in Ambisonics le prime riflessioni hanno una direzione. Le novità partono spente: i progetti fatti con la 1.0 suonano uguali. Si aggiorna da FCP Factory o dal sito.",
+    "IR: PLACE and SPLIT":
+      "IR: PLACE e SPLIT",
+    "PLACE: the positions measured in the same place keep their real differences in level and time; AS MEASURED plays the impulse exactly as it is":
+      "PLACE: le posizioni misurate nello stesso luogo conservano le differenze vere di livello e di tempo; AS MEASURED suona l’impulso esattamente com’è",
+    "SPLIT: direct sound, reflections and tail with their own level and delay; 4-channel files read as True Stereo, AmbiX, FuMa or Quad":
+      "SPLIT: diretto, riflessioni e coda con livello e ritardo propri; file a 4 canali letti come True Stereo, AmbiX, FuMa o Quad",
     "A guide in every plug-in, and RESTAURO follows the DAW grid":
       "Una guida in ogni plugin, e RESTAURO segue la griglia della DAW",
     "New versions of DESY, HOMER, SATH, NASTRO, NAVATA, SCIAME, RESTAURO, CORISTA and PRECISION, while VIXER and FLUID stay the same: a short guide shows each area the first time you open them (the ? button opens it again), and news messages appear only in the first window you open. Inside the DAW, the SPECTRUM page of RESTAURO now shows the bars and beats of your project. Update from FCP Factory or from the site.":
@@ -872,7 +882,7 @@
   };
   /* nomi, termini tecnici e valori che restano uguali (cosi' FL.missing() non li segnala) */
   const KEEP = ['FCP Remote', 'FLUID Touch', 'Wi-Fi', 'Ethernet', 'iPhone USB', 'Android USB', 'VPN', 'QR', 'Factory', 'Feliciano Chiriaco Plugins', 'GitHub', 'felicianochiriaco.it', 'felicianochiriaco.it ↗', 'VIXER', 'FLUID', 'FLUID Standalone', 'FLUID Standalone beta',
-    'FCP TouchR Bridge', 'FCP TouchR Bridge beta', 'TouchR Bridge', 'FCP PRECISION', 'PRECISION', 'PRECISION 1.5', 'FCP HOMER', 'HOMER', '📄 HOMER · Manuale (italiano)', '📄 HOMER · Guida rapida (italiano)', 'FCP SATH', 'SATH', 'SATH 1.0', '📄 SATH · Manuale (italiano)', '📄 SATH · Guida rapida (italiano)', 'FCP NASTRO', 'NASTRO', 'NASTRO 1.0', 'NASTRO SCOPE · STEREO', '📄 NASTRO · Manuale (italiano)', '📄 NASTRO · Guida rapida (italiano)', 'FCP DESY', 'DESY', 'DESY 1.0', 'DESY SCOPE', '📄 DESY · Manuale (italiano)', '📄 DESY · Guida rapida (italiano)', 'FCP NAVATA', 'NAVATA', 'NAVATA 1.0', 'SPECTRAL', '📄 NAVATA · Manuale (italiano)', '📄 NAVATA · Guida rapida (italiano)', 'FCP CORISTA', 'CORISTA', 'CORISTA 1.0', 'LIVE', '📄 CORISTA · Manuale (italiano)', '📄 CORISTA · Guida rapida (italiano)', 'FCP RESTAURO', 'RESTAURO', 'RESTAURO 1.4', 'CHAINS', '📄 RESTAURO · Manuale (italiano)', '📄 RESTAURO · Guida rapida (italiano)', 'FCP SCIAME', 'SCIAME', 'SCIAME 0.2.0', 'FCP SCIAME Instrument', '📄 SCIAME · Manuale (italiano)', '📄 SCIAME · Guida rapida (italiano)', 'SCIAME 0.2.1', 'CORISTA 1.1', 'VIRTUAL DAC', 'FCP Factory', 'FCP Remote', 'SMOKE', 'SHAPEZ', 'HUMAN', 'DHRON', 'BODY',
+    'FCP TouchR Bridge', 'FCP TouchR Bridge beta', 'TouchR Bridge', 'FCP PRECISION', 'PRECISION', 'PRECISION 1.5', 'FCP HOMER', 'HOMER', '📄 HOMER · Manuale (italiano)', '📄 HOMER · Guida rapida (italiano)', 'FCP SATH', 'SATH', 'SATH 1.0', '📄 SATH · Manuale (italiano)', '📄 SATH · Guida rapida (italiano)', 'FCP NASTRO', 'NASTRO', 'NASTRO 1.0', 'NASTRO SCOPE · STEREO', '📄 NASTRO · Manuale (italiano)', '📄 NASTRO · Guida rapida (italiano)', 'FCP DESY', 'DESY', 'DESY 1.0', 'DESY SCOPE', '📄 DESY · Manuale (italiano)', '📄 DESY · Guida rapida (italiano)', 'FCP NAVATA', 'NAVATA', 'NAVATA 1.0', 'NAVATA 1.1', 'SPECTRAL', '📄 NAVATA · Manuale (italiano)', '📄 NAVATA · Guida rapida (italiano)', 'FCP CORISTA', 'CORISTA', 'CORISTA 1.0', 'LIVE', '📄 CORISTA · Manuale (italiano)', '📄 CORISTA · Guida rapida (italiano)', 'FCP RESTAURO', 'RESTAURO', 'RESTAURO 1.4', 'CHAINS', '📄 RESTAURO · Manuale (italiano)', '📄 RESTAURO · Guida rapida (italiano)', 'FCP SCIAME', 'SCIAME', 'SCIAME 0.2.0', 'FCP SCIAME Instrument', '📄 SCIAME · Manuale (italiano)', '📄 SCIAME · Guida rapida (italiano)', 'SCIAME 0.2.1', 'CORISTA 1.1', 'VIRTUAL DAC', 'FCP Factory', 'FCP Remote', 'SMOKE', 'SHAPEZ', 'HUMAN', 'DHRON', 'BODY',
     'Mac', 'Windows', 'Linux', 'PDF', 'English', 'Italiano', 'Tour', 'Mapping', 'Crossings', 'Master EQ', 'GNU AGPL-3.0', 'REAPER 7', 'REAPER + X-Touch', 'Voice protection', 'Passive EQ with RTA', 'Classic clipper',
     'BODY · HUMAN · SHAPEZ · DHRON', 'SMOKE, SHAPEZ, HUMAN, DHRON, BODY', 'On, Solo, lock, P, Level, Blend', 'MIDI Map, Push, OSC, TouchOSC, Ableton, Max, Pure Data, TouchDesigner',
     'Passive EQ, colour comp, Glue, multiband, de-esser, saturation, transients, stereo, clipper, limiter', 'Arp, audio trigger, key zones',

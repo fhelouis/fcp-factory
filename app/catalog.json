@@ -320,9 +320,9 @@
   {
    "id": "navata",
    "name": "FCP NAVATA",
-   "tagline": "Convolution and algorithmic reverb, AU / VST3, with an app to measure real spaces: 34 rooms, nine types, eleven MACHINES, HYBRID, tape ECHO and SPECTRAL, zero latency, up to 7.1.4 and Ambisonics. Mac 1.0.2; Windows and Linux 1.0.2 Beta.",
+   "tagline": "Convolution and algorithmic reverb, AU / VST3, with an app to measure real spaces: 34 rooms, nine types, eleven MACHINES, HYBRID, tape ECHO and SPECTRAL, zero latency, up to 7.1.4 and Ambisonics. Mac 1.1.0; Windows and Linux 1.1.0 Beta.",
    "state": "available",
-   "version": "1.0.2",
+   "version": "1.1.0",
    "appName": "FCP NAVATA",
    "page": "https://felicianochiriaco.it/software-navata.html",
    "plugin": true,
@@ -345,6 +345,8 @@
     "features": [
      "ROOMS · IR: 34 rooms of the NAVATA library in seven families, your measurements, your IR folder and any WAV dropped on the window",
      "IR Decay from ×0.25 to ×2: the measured room longer or shorter, each band keeping its shape",
+     "PLACE: the positions measured in the same place keep their real differences in level and time; AS MEASURED plays the impulse exactly as it is",
+     "SPLIT: direct sound, reflections and tail with their own level and delay; 4-channel files read as True Stereo, AmbiX, FuMa or Quad",
      "ALGORITHMS: Hall, Plate, Room, Chamber, Church, Ambience, Spring, Non-Lin, Reverse",
      "Eleven MACHINES with the character of classic digital reverbs, and the CLEAN / VINTAGE / LO-FI era on the reverb only",
      "HYBRID: a measured room and an algorithm together, in parallel or the room inside the algorithm",
@@ -356,25 +358,29 @@
     ],
     "images": [
      {
-      "src": "https://felicianochiriaco.it/img/navata/navata-window-en.jpg",
-      "caption": "NAVATA 1.0"
+      "src": "https://felicianochiriaco.it/img/navata/navata-window-en.jpg?v=110",
+      "caption": "NAVATA 1.1"
      },
      {
-      "src": "https://felicianochiriaco.it/img/navata/navata-rooms-en.jpg",
+      "src": "https://felicianochiriaco.it/img/navata/navata-rooms-en.jpg?v=110",
       "caption": "ROOMS · IR"
      },
      {
-      "src": "https://felicianochiriaco.it/img/navata/navata-machines-en.jpg",
+      "src": "https://felicianochiriaco.it/img/navata/navata-ir-en.jpg?v=110",
+      "caption": "IR: PLACE and SPLIT"
+     },
+     {
+      "src": "https://felicianochiriaco.it/img/navata/navata-machines-en.jpg?v=110",
       "caption": "The eleven MACHINES"
      },
      {
-      "src": "https://felicianochiriaco.it/img/navata/navata-spectral-en.jpg",
+      "src": "https://felicianochiriaco.it/img/navata/navata-spectral-en.jpg?v=110",
       "caption": "SPECTRAL"
      }
     ],
     "requirements": [
      "macOS 11+ (Apple Silicon and Intel), a DAW that loads AU or VST3; to measure: an audio interface, a speaker and one or two microphones",
-     "NAVATA 1.0.2 Beta: Windows 10 / 11 (64 bit, WebView2) or Linux (64 bit, glibc 2.28+), VST3 and measurement app",
+     "NAVATA 1.1.0 Beta: Windows 10 / 11 (64 bit, WebView2) or Linux (64 bit, glibc 2.28+), VST3 and measurement app",
      "An email at first launch (taken from FCP Factory or PRECISION if you already gave it)"
     ],
     "license": {
@@ -404,19 +410,19 @@
       "url": "https://felicianochiriaco.it/doc/FCP-NAVATA_Guida-Rapida.pdf"
      },
      {
-      "title": "Download 1.0.2 for Apple Silicon Mac (macOS 11+) · .pkg with AU / VST3, app and FCP Factory · 198 MB",
+      "title": "Download 1.1.0 for Apple Silicon Mac (macOS 11+) · .pkg with AU / VST3, app and FCP Factory · 198 MB",
       "url": "https://drive.usercontent.google.com/download?id=1H4fHqT9dZPkj80L3UTVzJNNOW56I96NK&export=download&confirm=t"
      },
      {
-      "title": "Download 1.0.2 for Intel Mac (macOS 11+) · .pkg with AU / VST3, app and FCP Factory · 210 MB",
+      "title": "Download 1.1.0 for Intel Mac (macOS 11+) · .pkg with AU / VST3, app and FCP Factory · 211 MB",
       "url": "https://drive.usercontent.google.com/download?id=18jdTtln4Tob6SAgO9yJdBl1S4a4Y-c02&export=download&confirm=t"
      },
      {
-      "title": "Download 1.0.2 Beta for Windows 10 / 11 · setup with VST3, app and FCP Factory · 165 MB",
+      "title": "Download 1.1.0 Beta for Windows 10 / 11 · setup with VST3, app and FCP Factory · 165 MB",
       "url": "https://drive.usercontent.google.com/download?id=1L82TGasTy_6uvQEqcVoiFHbSvevo_b8T&export=download&confirm=t"
      },
      {
-      "title": "Download 1.0.2 Beta for Linux (64 bit) · .tar.gz with VST3, app, install.sh and FCP Factory · 217 MB",
+      "title": "Download 1.1.0 Beta for Linux (64 bit) · .tar.gz with VST3, app, install.sh and FCP Factory · 217 MB",
       "url": "https://drive.usercontent.google.com/download?id=1atHrmDlwJUmI2wxuCTxkPVSPuF_NJvGy&export=download&confirm=t"
      }
     ]

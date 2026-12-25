@@ -1,6 +1,12 @@
 {
  "items": [
   {
+   "date": "2026-12-25",
+   "title": "FCP NAVATA 1.1: one place, many positions",
+   "text": "The positions measured in the same place keep their real differences in level and time (PLACE), or the impulse plays exactly as measured. SPLIT divides it into direct sound, reflections and tail. You choose how to read 4-channel files, and in Ambisonics the early reflections have a direction. Everything new starts switched off: projects made with 1.0 sound the same. Update from FCP Factory or from the site.",
+   "url": "https://felicianochiriaco.it/software-navata.html"
+  },
+  {
    "date": "2026-12-19",
    "title": "A guide in every plug-in, and RESTAURO follows the DAW grid",
    "text": "New versions of DESY, HOMER, SATH, NASTRO, NAVATA, SCIAME, RESTAURO, CORISTA and PRECISION, while VIXER and FLUID stay the same: a short guide shows each area the first time you open them (the ? button opens it again), and news messages appear only in the first window you open. Inside the DAW, the SPECTRUM page of RESTAURO now shows the bars and beats of your project. Update from FCP Factory or from the site.",
